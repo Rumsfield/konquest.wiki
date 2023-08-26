@@ -11,7 +11,7 @@ Both town lords and knights can apply shields and armors, when enabled. A town's
 
 **Note** that town shields and armor persist over server restarts. Shields continue to count down even while the server is offline. Armor block counts remain the same while the server is offline.
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/shield/town_header_both.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/shield/town_header_both.png)
 
 *Town Shield/Armor bar display with both armor and shields active*
 
@@ -22,11 +22,11 @@ Town Shields protect towns from all enemy damage for a period of time. Shields c
 * `core.towns.shields_add` - Allow players to apply shields while a town's shield is already active, increasing the countdown timer.
 * `core.towns.max_shields` - The maximum limit of the shield countdown timer, in seconds.
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/shield/menu_page_shield.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/shield/menu_page_shield.png)
 
 *Town Shield menu options*
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/shield/town_header_shield.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/shield/town_header_shield.png)
 
 *Town Shield/Armor bar display with only shields active*
 
@@ -38,11 +38,11 @@ Town Armor protects towns from all enemy damage for a limited number of block br
 * `core.towns.armor_add` - Allow players to apply more armor while a town's armor is already active, increasing the armor points.
 * `core.towns.max_armor` - The maximum limit of the armor points, in blocks.
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/shield/menu_page_armor.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/shield/menu_page_armor.png)
 
 *Town Armor menu options*
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/shield/town_header_armor.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/shield/town_header_armor.png)
 
 *Town Shield/Armor bar display with only armor active*
 
