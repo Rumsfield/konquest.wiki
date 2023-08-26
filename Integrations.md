@@ -35,6 +35,13 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
 * `core.integration.map_options.enable_sanctuaries` - Render sanctuaries on the web-based map view.
 * `core.integration.map_options.enable_ruins` - Render ruins on the web-based map view.
 
+### Custom Map Colors
+Every town and capital area in a kingdom are displayed on the web map using a default random color. More technically, the color is derived from the letters of the kingdom's name. Players can use commands to override the colors used for kingdoms on the web map. The color can be a named preset (e.g. red, blue, purple, etc.), or it can be a hex value (e.g. #00ffb5).
+* When core.yml option `core.kingdoms.web_color_admin_only: true`, only players with admin permissions may use the [command](Commands#k-admin-kingdom-menucreatedestroyaddkickrenameadminwebcolor-kingdom-name) **/k admin kingdom webcolor (name) (color)** to change the web map color.
+* When core.yml option `core.kingdoms.web_color_admin_only: false`, the admin command still works, but now players without admin permissions who are the kingdom master may also use the [command](Commands#k-kingdom-menucreateinvitekickrenametemplateswebcolor-template-name) **/k kingdom webcolor (color)** to change the web map color.
+
+To reset the color back to the default name-based color, use "default" instead of a color value: **/k kingdom webcolor default**.
+
 ## DiscordSRV
 [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and vice-versa. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
 
