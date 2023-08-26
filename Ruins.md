@@ -62,6 +62,7 @@ Managing ruins is done entirely through the **/k admin ruin** command. You can c
 4. Build structures within the ruin.
 5. Set critical blocks.
 6. Set spawn blocks (optional).
+7. Place loot chests (optional).
 
 ### 1 Find a Location
 * Go to a location to place the ruin. This can be in any world. Your player location will be the center of the new ruin.
@@ -98,3 +99,7 @@ Managing ruins is done entirely through the **/k admin ruin** command. You can c
 * Click in the air when you are finished.
 * If you wish to re-set the spawn blocks, use the same command again and click on the blocks you want.
 * If you want to remove all spawns, use the same command again but then click in the air to cancel.
+
+### 7 Place Loot Chests (optional)
+* Any chest (single or double) that you place within the Ruin territory will become a Ruin Loot chest. See details above.
+* Simply place chests at the desired locations, or break chests that you want to remove from the Ruin.
