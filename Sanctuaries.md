@@ -1,7 +1,7 @@
 # Sanctuary Setup
 This page explains the details of Sanctuary territories, and how to set them up.
 
-A Sanctuary is an area of claimed land that does not belong to any kingdom or barbarians. The **primary purpose** of a Sanctuary is to contain [Monument Templates](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates) within its claimed land. It can have any number of Monument Templates, or none at all. A Sanctuary is a highly customizable territory that could be used as a general player spawn, or as a specialized PvP arena. Sanctuaries have [property flags](https://github.com/Rumsfield/konquest-doc/wiki/Properties) that can be changed via the properties.yml config file or using the [admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-nameall-flagreset-value) command.
+A Sanctuary is an area of claimed land that does not belong to any kingdom or barbarians. The **primary purpose** of a Sanctuary is to contain [Monument Templates](https://github.com/Rumsfield/konquest/wiki/Monument-Templates) within its claimed land. It can have any number of Monument Templates, or none at all. A Sanctuary is a highly customizable territory that could be used as a general player spawn, or as a specialized PvP arena. Sanctuaries have [property flags](https://github.com/Rumsfield/konquest/wiki/Properties) that can be changed via the properties.yml config file or using the [admin flag](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-nameall-flagreset-value) command.
 
 ### Travel & Names
 Each Sanctuary must have a unique name, just like a kingdom or a town. Players may travel to a Sanctuary by name, using the **/k travel** command, unless its `TRAVEL` property flag is false. Players can always use the travel command inside of any Sanctuary to teleport to other territories.
@@ -10,7 +10,7 @@ Each Sanctuary must have a unique name, just like a kingdom or a town. Players m
 New Sanctuaries can be created in almost any world, even worlds listed in the `core.world_blacklist` list, but not in worlds listed in the `core.world_ignorelist` list.
 
 ## How to Set Up
-Creating new Sanctuaries is very easy. Sanctuaries are managed using the [admin sanctuary](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-sanctuary-createremoverename-sanctuary-name) command.
+Creating new Sanctuaries is very easy. Sanctuaries are managed using the [admin sanctuary](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-sanctuary-createremoverename-sanctuary-name) command.
 
 ### Create a New Sanctuary
 1. Go to a location in the world of your choice that you want the Sanctuary to be.
@@ -28,7 +28,7 @@ Creating new Sanctuaries is very easy. Sanctuaries are managed using the [admin 
     * If there are no other available Monument Templates, all Kingdoms will not be able to settle or capture towns until a new template is created.
 
 ## Properties
-Sanctuaries have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
+Sanctuaries have [properties](https://github.com/Rumsfield/konquest/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
 
 Use the command `/k admin flag sanctuary (name)` to list all current property flag settings. The flags are:
 * TRAVEL
