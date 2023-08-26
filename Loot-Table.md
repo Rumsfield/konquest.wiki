@@ -1,5 +1,5 @@
 # Monument Loot Table
-This table shows the default item drops for monument loot chests. Konquest will periodically (`core.monuments.loot_refresh`) place a number (`core.monuments.loot_count`) of items from this table into each monument loot chest. The loot table is configurable, and defined in the [loot.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#lootyml) configuration file. The probability of an entry being picked is equal to its weight divided by the sum of all entry's weights, times 100. For example, Gold Ingot with weight of 4 has a 100*(4/150) = 2.67%.
+This table shows the default item drops for monument loot chests. Konquest will periodically (`core.monuments.loot_refresh`) place a number (`core.monuments.loot_count`) of items from this table into each monument loot chest. The loot table is configurable, and defined in the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) configuration file. The probability of an entry being picked is equal to its weight divided by the sum of all entry's weights, times 100. For example, Gold Ingot with weight of 4 has a 100*(4/150) = 2.67%.
 
 
 | Item | Amount | Weight |
