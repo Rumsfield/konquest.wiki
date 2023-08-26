@@ -1,15 +1,15 @@
 Table of Contents
-* [Konquest Core Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#konquest-core-concepts)
-* [Gameplay Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#gameplay-concepts)
-  * [Getting Started with Kingdoms](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#getting-started-with-kingdoms)
-  * [Settling a Town](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#settling-a-town)
-  * [Claiming Land](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#claiming-land)
-  * [Upgrading Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#upgrading-towns)
-  * [Iron Golem Protection](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#iron-golem-protection)
-  * [Monument Loot](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#monument-loot)
-  * [Raiding Enemy Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#raiding-enemy-towns)
-  * [Defending Friendly Towns](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#defending-friendly-towns)
-  * [Offline Raiding](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#offline-raiding)
+* [Konquest Core Concepts](#konquest-core-concepts)
+* [Gameplay Concepts](#gameplay-concepts)
+  * [Getting Started with Kingdoms](#getting-started-with-kingdoms)
+  * [Settling a Town](#settling-a-town)
+  * [Claiming Land](#claiming-land)
+  * [Upgrading Towns](#upgrading-towns)
+  * [Iron Golem Protection](#iron-golem-protection)
+  * [Monument Loot](#monument-loot)
+  * [Raiding Enemy Towns](#raiding-enemy-towns)
+  * [Defending Friendly Towns](#defending-friendly-towns)
+  * [Offline Raiding](#offline-raiding)
 
 # Konquest Core Concepts
 This plugin is focused on teams (kingdoms) of players claiming territory and fighting other teams for control over all territory. The diagram below shows all major plugin concepts and how they relate to each other.
@@ -21,7 +21,7 @@ This plugin is focused on teams (kingdoms) of players claiming territory and fig
 * **Towns** are the main focus of claimed territory. Kingdom members can settle (create) multiple towns using economy currency. Towns are composed of a group of claimed land chunks. Players can claim more land to grow the size of a town. Towns include many other features, but the _key concept_ for towns is that there is a **Monument** located in their center chunk. This monument is copied from the kingdom's chosen **Monument Template**.
 * **Capitals** are special towns that are created when a kingdom is made. The capital also has a monument. When the capital is captured by an enemy kingdom, the original kingdom is destroyed along with its remaining towns. There are extra protections for capitals in the plugin configuration.
 * **Monuments** are structures within every town & capital that are copied from their kingdom's chosen monument template when the town is settled. Monuments cannot be edited **by their kingdom members**. They contain critical blocks (obsidian by default), that when broken by enemy kingdom players, result in the capture of the town. Upon town capture, the monument is replaced with the monument template from the attacker's kingdom, and the town territory transfers ownership.
-* **Favor** is the name that Konquest gives the server's economy currency. Favor is used to perform various actions within Konquest, but the plugin offers few methods for earning Favor. That is left up to server admins using their choice of [economy plugin](https://github.com/Rumsfield/konquest-doc/wiki/Economy).
+* **Favor** is the name that Konquest gives the server's economy currency. Favor is used to perform various actions within Konquest, but the plugin offers few methods for earning Favor. That is left up to server admins using their choice of [economy plugin](https://github.com/Rumsfield/konquest/wiki/Economy).
 * **Barbarians** are players that belong to no kingdom. By default, new players are barbarians before they join a kingdom. Barbarians cannot settle towns or claim land. They can however place beds in order to create a personal camp that offers chest protection. When a barbarian destroys the critical blocks of a town monument, the town is destroyed and erased from the world.
 * **Sanctuaries** are regions of the world that are claimed by admins, and are usually safe areas that players can travel to. The main purpose of a sanctuary is to contain monument templates that are built by admins. Sanctuary territory flag properties can be modified to allow building, pvp, travel, and more.
 * **Ruins** are special territories created by admins which contain critical blocks (obsidian by default) and Ruin Golem spawn points. Players can fight the Ruin Golem entities and destroy the critical blocks for a reward in Favor and/or Exp.
@@ -42,7 +42,7 @@ An alternative to players making their own kingdoms with the **/k kingdom create
 
 Tutorial Quests, or directives, are an introductory guide to the major gameplay aspects of Konquest. There are 10 quests which players may complete for favor rewards. Each page of the book is a different quest. Players may view the Tutorial Quest Book at any time with the **/k quest** command. These quests may be disabled in the configuration (`core.directive_quests`). Players must have the appropriate `konquest.directive.*` permissions to have access to each directive/quest.
 
-![directives](https://github.com/Rumsfield/konquest-doc/blob/main/img/tutorial_quest_diagram.png)
+![directives](https://github.com/Rumsfield/konquest/blob/main/img/tutorial_quest_diagram.png)
 
 ### Settling a Town
 Any player which is not a Barbarian may settle a new town with the **/k settle (name)** command. New towns must be settled far enough away from other towns and sanctuaries, but not too far away. This also applies to kingdom capitals when creating a kingdom. There are several criteria for successfully settling:
@@ -55,7 +55,7 @@ Any player which is not a Barbarian may settle a new town with the **/k settle (
 
 A new town will spawn a copy of the kingdom’s Monument Template in the center, and claim a small area of chunks around it (`core.towns.init_radius`). The more towns a player settles or is lord of, the higher the cost will be for the next settlement (`core.favor.cost_settle_increment`). Players cannot remove towns, nor move the town monument once it's been placed.
 
-![town chunks](https://github.com/Rumsfield/konquest-doc/blob/main/img/konquest_chunks.png)
+![town chunks](https://github.com/Rumsfield/konquest/blob/main/img/konquest_chunks.png)
 
 _Example chunk grid showing a Town with 9 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 
@@ -73,7 +73,7 @@ Towns **DO NOT** prevent enemies from modifying blocks within claimed land. This
 ### Claiming Land
 The Minecraft world is divided into areas of land called chunks. A chunk is a 16x16 block area, and can be visualized by pressing F3+G in-game. These chunks are the areas of land which can be claimed as parts of towns. By default, all chunks in the world are "The Wild" and unclaimed. Any player can claim land for any town in their own kingdom. When a player is standing in an adjacent wild chunk, the **/k claim** command will add the chunk to that town’s area. Players must spend favor to claim chunks (`core.favor.cost_claim`).
 
-![Town claimed chunks](https://github.com/Rumsfield/konquest-doc/blob/main/img/konquest_chunks_2.png)
+![Town claimed chunks](https://github.com/Rumsfield/konquest/blob/main/img/konquest_chunks_2.png)
 
 _Example chunk grid showing a Town with 17 claimed chunks (green) and monument in the center (M). Acceptable new claims shown in yellow._
 
@@ -82,9 +82,9 @@ Note that the Monument is still considered the Town center, even if the claimed 
 The **/k map** command will print a text map in the chat box of nearby chunk status. Gray “-” means unclaimed wilderness. Green-colored symbols are friendly claims, and red-colored symbols are enemy claims. Using **/k map far** will print a larger map. Using **/k map auto** will print a new map when the player enters a new chunk. The map also includes a proximity value in the bottom-right, which is the distance in chunks to the center of the nearest territory. If that is an enemy town, it will be colored red, and green for a friendly town, else gray. 
 
 ### Upgrading Towns
-There are a [variety of upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades) which town lords can purchase for their towns. Each upgrade offers an improvement or bonus mechanic to an individual town. Upgrades have a favor cost, plus a population requirement. A town's population is equal to the number of residents, including the town lord and knights. Some upgrades have multiple levels, where each level must be purchased prior to the next. Town lords use the **/k town (town) upgrade** command to open an inventory GUI menu which lists the available town upgrades, shown below.
+There are a [variety of upgrades](https://github.com/Rumsfield/konquest/wiki/Town-Upgrades) which town lords can purchase for their towns. Each upgrade offers an improvement or bonus mechanic to an individual town. Upgrades have a favor cost, plus a population requirement. A town's population is equal to the number of residents, including the town lord and knights. Some upgrades have multiple levels, where each level must be purchased prior to the next. Town lords use the **/k town (town) upgrade** command to open an inventory GUI menu which lists the available town upgrades, shown below.
 
-![town upgrade menu](https://github.com/Rumsfield/konquest-doc/blob/main/img/town_upgrade_menu.png)
+![town upgrade menu](https://github.com/Rumsfield/konquest/blob/main/img/town_upgrade_menu.png)
 
 Each item lists a description, cost and population requirement. Clicking on an item attempts to apply the upgrade to the town. Applied upgrades will be shown in the town info message using **/k info (town)**. If, at some point in the future, a town loses residents and a purchased upgrade no longer meets the population requirement, that upgrade will automatically down-grade to a lower level until it's disabled. Increasing the population of the town will re-enable the upgrade, and re-purchasing it is not necessary.
 
@@ -120,4 +120,4 @@ There are several mechanics which prevent your towns from being raided while you
   * `core.kingdoms.no_enemy_edit_offline_warmup` - Set a time in seconds until a kingdom is protected after there are not enough online players.
   * `core.kingdoms.no_enemy_edit_offline_minimum` - Set the minimum number of online players until a kingdom is protected.
 
-* **Town Watch upgrade** is a town upgrade which makes a town un-raidable unless some amount of its residents are online. This mechanic is not default on all towns because not all towns are worth protecting. Some players may settle towns only as waypoints, or may abandon their towns. Having this mechanic as a town upgrade encourages players to choose which towns to protect and shapes the world in a more player-driven manner. See the [Town Upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades#town-watch) page for more details.
+* **Town Watch upgrade** is a town upgrade which makes a town un-raidable unless some amount of its residents are online. This mechanic is not default on all towns because not all towns are worth protecting. Some players may settle towns only as waypoints, or may abandon their towns. Having this mechanic as a town upgrade encourages players to choose which towns to protect and shapes the world in a more player-driven manner. See the [Town Upgrades](https://github.com/Rumsfield/konquest/wiki/Town-Upgrades#town-watch) page for more details.
