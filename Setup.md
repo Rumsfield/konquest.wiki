@@ -1,6 +1,7 @@
 > Updated for version 0.12.1
+
 # Konquest Setup Guide
-This page outlines the steps necessary to use Konquest on a Spigot or Paper server. You should have completed the first-time installation steps on the [Home](https://github.com/Rumsfield/konquest-doc/wiki#first-time-installation) page, and included Vault and your desired economy plugin on your server. This guide will continue assuming the default core.yml configuration file.
+This page outlines the steps necessary to use Konquest on a Spigot or Paper server. You should have completed the first-time installation steps on the [Home](https://github.com/Rumsfield/konquest/wiki#first-time-installation) page, and included Vault and your desired economy plugin on your server. This guide will continue assuming the default core.yml configuration file.
 
 The overall steps for setup are:
 1. Create a sanctuary territory
@@ -10,7 +11,7 @@ The overall steps for setup are:
 5. Save & repeat as desired
 
 ### Allowed worlds
-By default, all worlds are allowed to have kingdoms except for those worlds listed in the world blacklist. This list is specified in the [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.world_blacklist`. When `core.world_blacklist_reverse` is set to **false**, world names in the list cannot contain kingdoms or towns. Else, if `core.world_blacklist_reverse` is **true**, then only the world names in the list can contain kingdoms and towns. Note that these worlds can still contain Sanctuaries, Monument Templates, and Ruins.
+By default, all worlds are allowed to have kingdoms except for those worlds listed in the world blacklist. This list is specified in the [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml) config option `core.world_blacklist`. When `core.world_blacklist_reverse` is set to **false**, world names in the list cannot contain kingdoms or towns. Else, if `core.world_blacklist_reverse` is **true**, then only the world names in the list can contain kingdoms and towns. Note that these worlds can still contain Sanctuaries, Monument Templates, and Ruins.
 ```
 core:
   world_blacklist:
@@ -62,7 +63,7 @@ core.world_ignorelist:
 
 ![](https://user-images.githubusercontent.com/13357300/235399968-b3c677fa-d47f-492b-8604-d3cb83ad09b4.png)
 
-* Build the monument structure on the plot. It must contain at least 12 obsidian blocks (configurable in core.yml), and may optionally include chests. See the [Monument Template](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates) guide for more details and tips. Some guidelines for building monuments:
+* Build the monument structure on the plot. It must contain at least 12 obsidian blocks (configurable in core.yml), and may optionally include chests. See the [Monument Template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates) guide for more details and tips. Some guidelines for building monuments:
   * Separate the spawn area from the critical block area. Players will teleport into the monument when there's a raid, and you don't want defenders spawning on top of attackers trying to break the critical blocks. Either split the area in half, like in the example image, or build multiple levels with the spawn area above the critical block area.
   * Provide multiple entry points to the critical block area. You don't want to make it too difficult for the attackers.
   * Keep in mind that attackers can break any monument block, but defenders cannot. Neither group can place blocks.
@@ -71,7 +72,7 @@ core.world_ignorelist:
 ![](https://user-images.githubusercontent.com/13357300/235400378-01510aaf-22c7-4450-a407-7153b10e929d.png)
 ![](https://user-images.githubusercontent.com/13357300/235400402-2d086a43-f3ac-453a-9202-ea8febb10966.png)
 
-* In the example images, the structure uses half of the area for the spawn (bedrock block) and includes two single-chests as [loot chests](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table). Inside of the structure in the other half of the plot are 12 critical (obsidian) blocks.
+* In the example images, the structure uses half of the area for the spawn (bedrock block) and includes two single-chests as [loot chests](https://github.com/Rumsfield/konquest/wiki/Loot-Table). Inside of the structure in the other half of the plot are 12 critical (obsidian) blocks.
 
 ## 4. Create a Monument Template
 * Once the structure is built, place a block in an upper corner of the plot. This will be used to help define the template region. In the example images, these are the gold blocks.
