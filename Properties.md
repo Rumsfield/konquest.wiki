@@ -1,6 +1,6 @@
 > Updated for version 0.12.0
 # Konquest Property Flags
-Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-name-flag-value).
+Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-name-flag-value).
 
 The following flag-holders have property flags:
 * Kingdoms
@@ -15,7 +15,7 @@ If you make a change to the `properties.yml` file and want to apply those file s
 1. Reload Konquest with "/k admin reload".
 2. Use the flag sub-command on the desired type(s) of flag-holder: "/k admin flag kingdom all reset", "/k admin flag sanctuary all reset", etc.
 
-See the [configuration page](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#propertiesyml) for what the contents of `properties.yml` looks like.
+See the [configuration page](https://github.com/Rumsfield/konquest/wiki/Configuration#propertiesyml) for what the contents of `properties.yml` looks like.
 
 ## All Properties
 Here are all of the available property flags in Konquest.
