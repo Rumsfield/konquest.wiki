@@ -4,7 +4,7 @@
 
 [Official Discord](https://discord.gg/mTgtdrznB9)
 
-[Konquest API Javadoc](https://rumsfield.github.io/konquest-doc/)
+[Konquest API Javadoc](https://rumsfield.github.io/konquest/)
 
 # Plugin Summary
 Konquest is a team-based land claiming and territory control plugin for survival Minecraft. Groups of players are organized into kingdoms, which can be created by players on the fly or by admins during server setup. A kingdom controls towns in the game world, and has a primary town that acts as the capital. Players can settle multiple towns in the world and control which kingdom members can build in town land. Towns are regions of the world that belong to a kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned block structure called a **Monument**. If players from an enemy kingdom destroy the critical parts of the **Monument**, the town is captured by the attacker’s kingdom. Every kingdom and player has a score which is based on the number of towns, claimed land and economy.
@@ -75,8 +75,4 @@ Konquest version 0.11.0 changes a lot of features and internal data related to k
 As of Konquest version 0.4.1, the plugin uses [bStats](https://bstats.org/) to gather anonymous statistics about your server using open-source software. This helps provide insight into how Konquest is being used and aids in the future development of the plugin. To disable bStats metrics gathering, open the file /plugins/bStats/config.yml in your server directory and set `enabled: false`.
 
 The Konquest bStats statistics page is [here](https://bstats.org/plugin/bukkit/Konquest/11980). Only servers using version 0.4.1 or newer will contribute to the statistics page.
-
-## This plugin is in BETA and has been written from scratch, so expect there to be bugs and issues.
-I have chosen to keep the source code for this plugin on a private repository for now. That may change in the future.
-Please use the [Issues](https://github.com/Rumsfield/konquest-doc/issues) tracker of this repository to submit any bugs, problems or feature requests. Thank you.
 
