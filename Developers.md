@@ -1,7 +1,7 @@
 # Konquest API
 Include the Konquest JAR as a reference library in your plugin's project. There is no Maven repository or anything like that set up yet.
 
-Refer to the [Javadoc](https://rumsfield.github.io/konquest-doc/) for API details.
+Refer to the [Javadoc](https://rumsfield.github.io/konquest/) for API details.
 
 ## Using the API
 In your plugin, get an instance of the KonquestAPI class to access the rest of the API methods. For example:
