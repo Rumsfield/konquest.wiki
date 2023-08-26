@@ -1,4 +1,4 @@
-![Konquest](https://github.com/Rumsfield/konquest-doc/blob/main/img/logo/konquest_banner.png)
+![Konquest](https://github.com/Rumsfield/konquest/blob/main/img/logo/konquest_banner.png)
 
 [Official Spigot Link](https://www.spigotmc.org/resources/konquest.92220/)
 
@@ -9,12 +9,12 @@
 # Plugin Summary
 Konquest is a team-based land claiming and territory control plugin for survival Minecraft. Groups of players are organized into kingdoms, which can be created by players on the fly or by admins during server setup. A kingdom controls towns in the game world, and has a primary town that acts as the capital. Players can settle multiple towns in the world and control which kingdom members can build in town land. Towns are regions of the world that belong to a kingdom, and are composed of an area of chunks. The center chunk of every town contains a special server-spawned block structure called a **Monument**. If players from an enemy kingdom destroy the critical parts of the **Monument**, the town is captured by the attacker’s kingdom. Every kingdom and player has a score which is based on the number of towns, claimed land and economy.
 
-Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts) page.
+Plugin concepts, configuration, commands and more details are broken out into their own wiki pages, which can be accessed in the navigation pane to the right. Next, see the [Concepts](https://github.com/Rumsfield/konquest/wiki/Concepts) page.
 
-For frequently asked questions, see [FAQ](https://github.com/Rumsfield/konquest-doc/wiki/FAQ).
+For frequently asked questions, see [FAQ](https://github.com/Rumsfield/konquest/wiki/FAQ).
 
 ## Versions
-The [latest](https://github.com/Rumsfield/konquest-doc/wiki/History) Konquest version only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work. Konquest is only a Spigot plugin, and **is not designed to work with mods like Fabric**.
+The [latest](https://github.com/Rumsfield/konquest/wiki/History) Konquest version only supports the following Spigot/Paper versions. Other server versions have not been tested and are not guaranteed to work. Konquest is only a Spigot plugin, and **is not designed to work with mods like Fabric**.
 | Minecraft Version | Works with Konquest |
 | --- | --- |
 1.16.5 | Yes
@@ -33,7 +33,7 @@ Hard Dependencies - You must have these!
 | --- | --- |
 [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastSuccessfulBuild/) | Latest
 [Vault](https://www.spigotmc.org/resources/vault.34315/) | 1.7.3
-Any [economy](https://github.com/Rumsfield/konquest-doc/wiki/Economy) plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) | Latest
+Any [economy](https://github.com/Rumsfield/konquest/wiki/Economy) plugin which uses Vault (like [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)) | Latest
 
 Soft Dependencies - Optional add-ons
 | Plugin | Recommended Version |
@@ -51,14 +51,14 @@ Soft Dependencies - Optional add-ons
 2. Ensure that all **hard dependencies** listed above are also included in the "plugins" folder.
 3. Run the server, then stop the server. Konquest will create its default configuration files in the "plugins/Konquest" folder.
 4. Edit the core.yml and upgrades.yml configuration files to your liking. Then start the server again.
-5. Follow the [Konquest Setup Guide](https://github.com/Rumsfield/konquest-doc/wiki/Setup) page on how to set up your kingdoms on the server.
+5. Follow the [Konquest Setup Guide](https://github.com/Rumsfield/konquest/wiki/Setup) page on how to set up your kingdoms on the server.
 
 ### A Note on Server Online-Mode
 **Konquest has only been tested with `online-mode` set to TRUE.** The server's `online-mode` setting in [server.properties](https://minecraft.fandom.com/wiki/Server.properties#Java_Edition_2) **must not change** once the Konquest plugin has been installed and players have joined the server. Konquest keeps track of players by their UUID, and the `online-mode` setting affects how UUIDs are provided.
 * When `online-mode` is set to true, a player's UUID is fetched from their Mojang account and is always the same.
 * When `online-mode` is set to false, a player's UUID is newly generated based on their current name. When a player changes their name, their offline UUID changes too. The offline UUID is always different than the online Mojang UUID.
 
-**When `online-mode` is changed after Konquest is installed and players have already joined, the [data storage files](https://github.com/Rumsfield/konquest-doc/wiki/Configuration) become corrupted. You must then shut down the server and delete the plugins/Konquest folder. Upon server start, Konquest will create new default files.**
+**When `online-mode` is changed after Konquest is installed and players have already joined, the [data storage files](https://github.com/Rumsfield/konquest/wiki/Configuration) become corrupted. You must then shut down the server and delete the plugins/Konquest folder. Upon server start, Konquest will create new default files.**
 
 ## Installing Updates
 1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
