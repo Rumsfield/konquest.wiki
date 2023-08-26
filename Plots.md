@@ -11,7 +11,7 @@ The town lord and knights can create plots of land within a town. A plot...
   * green when you are a member of plot
   * orange when you are not a member
 
-The town plots feature can be disabled with the Konquest [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) config option `core.plots.enable` set to false. **Setting this option to false will erase all town plots stored in the plugin data files.**
+The town plots feature can be disabled with the Konquest [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml) config option `core.plots.enable` set to false. **Setting this option to false will erase all town plots stored in the plugin data files.**
 
 ## Town Plot Protections
 * Enemies do not see plot borders and ignore plot protections.
@@ -37,14 +37,14 @@ The plot editor menu is used to create, edit and delete town plots. The town lor
   * Delete plot button (red /)
   * Edit plot button (book and quill)
 
-![](https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_1_open_menu.png)
+![](https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_1_open_menu.png)
 _Plot menu view after opening with "/k town (name) plots" command_
 
 ### Map pan
 Click the stone buttons to move the map view around.
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_2_root_monument.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_2_root_monument.png" width="50%"/>
 </p>
 
 ### Create a plot
@@ -53,26 +53,26 @@ Click the stone buttons to move the map view around.
 3. Click on the light-green Town Land slots for the new plot:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_3_create_land.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_3_create_land.png" width="50%"/>
 </p>
 
 4. Click on the enchanted book "Finish" button when all desired chunks are selected
 5. Click on all town residents to add as members to the new plot:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_4_create_player.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_4_create_player.png" width="50%"/>
 </p>
 
 6. Click on the enchanted book "Finish" button when all desired players are selected:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_5_create_finish.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_5_create_finish.png" width="50%"/>
 </p>
 
 Opening the plot menu again will show the new plot as a colored area:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_6_open_menu_new.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_6_open_menu_new.png" width="50%"/>
 </p>
 
 ### Edit a plot
@@ -81,7 +81,7 @@ Opening the plot menu again will show the new plot as a colored area:
 3. Click on an existing colored plot to edit:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_7_edit_choose.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_7_edit_choose.png" width="50%"/>
 </p>
 
 4. Choose from a list of edit options,
@@ -92,17 +92,17 @@ Opening the plot menu again will show the new plot as a colored area:
     * Remove player (skeleton skull) - _Click on plot member heads to remove from the plot_
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_8_edit_options.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_8_edit_options.png" width="50%"/>
 </p>
 
 5. For example, when choosing "Add land", the chosen plot land turns into glass panes and you can click on the light-green town land to add it to the plot.
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_9_edit_add_land.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_9_edit_add_land.png" width="50%"/>
 </p>
 
 6. When finished adding land, click the enchanted book "Finish" button:
 
 <p align="left">
-  <img src="https://github.com/Rumsfield/konquest-doc/blob/main/img/plot/plot_10_edit_finish.png" width="50%"/>
+  <img src="https://github.com/Rumsfield/konquest/blob/main/img/plot/plot_10_edit_finish.png" width="50%"/>
 </p>
