@@ -1,7 +1,7 @@
 ### Plugin Info
-* [:house: Home](https://github.com/Rumsfield/konquest-doc/wiki)
-* [:books: Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts)
-* [:sparkles: Features](https://github.com/Rumsfield/konquest-doc/wiki/Features)
+* [:house: Home](./wiki)
+* [:books: Concepts](./wiki/Concepts)
+* [:sparkles: Features](./wiki/Features)
   * [:rage3: Barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians)
   * [:busts_in_silhouette: Kingdoms](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms)
   * [:european_castle: Towns](https://github.com/Rumsfield/konquest-doc/wiki/Towns)
