@@ -1,20 +1,20 @@
 This page covers all details about towns in Konquest. On this page...
-1. [Overview](https://github.com/Rumsfield/konquest-doc/wiki/Towns#overview)
-2. [Town Features](https://github.com/Rumsfield/konquest-doc/wiki/Towns#town-features)
-3. [Settling Towns](https://github.com/Rumsfield/konquest-doc/wiki/Towns#settling-towns)
-4. [Residency](https://github.com/Rumsfield/konquest-doc/wiki/Towns#residency)
-5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Towns#management)
-6. [Capturing Towns](https://github.com/Rumsfield/konquest-doc/wiki/Towns#capturing-towns)
-7. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Towns#properties)
+1. [Overview](#overview)
+2. [Town Features](#town-features)
+3. [Settling Towns](#settling-towns)
+4. [Residency](#residency)
+5. [Management](#management)
+6. [Capturing Towns](#capturing-towns)
+7. [Properties](#properties)
 
 ## Overview
-A Town is an area of claimed land with a Monument in the game world. Players create new towns for their kingdom with the command `/k settle (name)`. Kingdoms start with a special town, called the Capital, that has extra immunity conditions. When the capital is captured, the [kingdom is removed](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-conquering). When a town is captured, it changes ownership to the attacking player's kingdom, which then has access to all chests and containers within town land.
+A Town is an area of claimed land with a Monument in the game world. Players create new towns for their kingdom with the command `/k settle (name)`. Kingdoms start with a special town, called the Capital, that has extra immunity conditions. When the capital is captured, the [kingdom is removed](https://github.com/Rumsfield/konquest/wiki/Kingdoms#kingdom-conquering). When a town is captured, it changes ownership to the attacking player's kingdom, which then has access to all chests and containers within town land.
 
 ## Town Features
 The main purpose of towns is to claim chunks of land in the world, which protect access to chests and containers, among other things. Players claim more land for the nearest town with the command `/k claim`. If `core.towns.allow_unclaim: true`, the town lord can unclaim chunks of land from a town with command `/k unclaim`.
 
 ### The Monument
-Every kingdom uses a [monument template](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates), which is a structure that gets copied into every new town to become the Town Monument. The chunk that contains the Monument has special features:
+Every kingdom uses a [monument template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates), which is a structure that gets copied into every new town to become the Town Monument. The chunk that contains the Monument has special features:
 * Friendly kingdom members cannot break or place any blocks.
 * Chests will produce random loot for the town lord and knights, periodically set by `core.monuments.loot_refresh`.
 * Contains the travel point for the town, where players will teleport to by using the `/k travel` command.
@@ -22,7 +22,7 @@ Every kingdom uses a [monument template](https://github.com/Rumsfield/konquest-d
 * When all of the critical blocks (default obsidian, `core.monuments.critical_block`) have been destroyed, the town is captured for the enemy kingdom, and the attacking player becomes the new town lord.
 * When an enemy breaks blocks in the Monument and then stops attacking, the monument will automatically re-generate after some time set by `core.monuments.damage_regen`.
 
-Monument loot chests are included in the monument template by admins. When the town lord or knights open a loot chest within the monument, random loot is added based on [this configurable table](https://github.com/Rumsfield/konquest-doc/wiki/Loot-Table). The loot chest is a game mechanic that's intended to incentivize players to settle multiple towns and claim more land for their kingdom. It can also make the survival gameplay aspect easier if the loot frequently provides materials that are slow to obtain normally, putting greater emphasis on attacking enemy towns.
+Monument loot chests are included in the monument template by admins. When the town lord or knights open a loot chest within the monument, random loot is added based on [this configurable table](https://github.com/Rumsfield/konquest/wiki/Loot-Table). The loot chest is a game mechanic that's intended to incentivize players to settle multiple towns and claim more land for their kingdom. It can also make the survival gameplay aspect easier if the loot frequently provides materials that are slow to obtain normally, putting greater emphasis on attacking enemy towns.
 
 ### Travel
 Any kingdom member, or player in an allied kingdom, can travel to a town with the `/k travel` command. This teleports the player to the travel point within the town monument. There is a setting for travel warmup time, where the player must hold still before travel or else it gets cancelled, set by `core.travel.cancel_on_move` and `core.travel.warmup`. Any kingdom member may travel to a town, but they still need to be added as a resident to build in it if the town is closed. During an attack, players that travel to a town when critical blocks are being destroyed can receive a reward in Favor, set by `core.favor.rewards.defend_raid`. **The important aspect of travel is that any kingdom member can come to any town to help defend it from attackers.**
@@ -40,7 +40,7 @@ Closed | Only residents | Only residents | Only residents | All kingdom, trade, 
 ## Settling Towns
 Once a player is a member of a kingdom, they can create new towns with the `/k settle (name)` command. Players can settle more than one town, but the cost increases for each town they settle (`core.favor.towns.cost_settle_increment`). There are constraints on the location for new towns, like ground flatness and distance from other towns. Towns must always be settled on the highest blocks of the chunk, and never underground or in caves. Towns cannot be created over water or lava, or in the Nether.
 
-For more details on how to settle towns and the constraints for creating new towns, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#settling-a-town) page.
+For more details on how to settle towns and the constraints for creating new towns, see the [Concepts](https://github.com/Rumsfield/konquest/wiki/Concepts#settling-a-town) page.
 
 ## Residency
 If a player wants to build in a town, they need to join it as a resident. When a player settles a new town, they automatically become the lord of that town. There are 3 levels of residency in towns:
@@ -101,17 +101,17 @@ Only the town lord and knights can use the Town Management Menu, by specifying a
 ### Town Plots
 _Grass Block Icon, Knights & Lord_
 
-The claimed land of a town can be divided up into plots where only specific residents are allowed to build and open chests. If `core.plots.ignore_knights: true`, then knights can always build and use chests in any town plot. The town lord always ignores plot protections. For more details, see the [Town Plots](https://github.com/Rumsfield/konquest-doc/wiki/Plots) page.
+The claimed land of a town can be divided up into plots where only specific residents are allowed to build and open chests. If `core.plots.ignore_knights: true`, then knights can always build and use chests in any town plot. The town lord always ignores plot protections. For more details, see the [Town Plots](https://github.com/Rumsfield/konquest/wiki/Plots) page.
 
 ### Shields & Armor
 _Shield and Diamond Chestplate Icons, Knights & Lord_
 
-Players can pay for added protection in towns using Favor. Shields protect from all attacks for a limited time. Armor protects from block breaks for a limited number of blocks. Both shields and armor are purchased through the Town Management Menu. For more details, see the [Shields & Armor](https://github.com/Rumsfield/konquest-doc/wiki/Shields-&-Armor) page.
+Players can pay for added protection in towns using Favor. Shields protect from all attacks for a limited time. Armor protects from block breaks for a limited number of blocks. Both shields and armor are purchased through the Town Management Menu. For more details, see the [Shields & Armor](https://github.com/Rumsfield/konquest/wiki/Shields-&-Armor) page.
 
 ### Upgrades
 _Golden Apple Icon, Lord_
 
-Town upgrades improve various things about a town, like the amount of items dropped from animals to the quality of enchanting recipes. If the setting `core.towns.capture_upgrades: true`, then towns keep upgrades when they are captured by other kingdoms, else the upgrades are removed. Upgrades require an initial cost in favor, and also a continued population to stay active. If a town no longer has enough population to meet an upgrade's requirement, the upgrade will down-grade to the previous level, or become disabled if there is no lower level. For more details, see the [Upgrades](https://github.com/Rumsfield/konquest-doc/wiki/Town-Upgrades) page.
+Town upgrades improve various things about a town, like the amount of items dropped from animals to the quality of enchanting recipes. If the setting `core.towns.capture_upgrades: true`, then towns keep upgrades when they are captured by other kingdoms, else the upgrades are removed. Upgrades require an initial cost in favor, and also a continued population to stay active. If a town no longer has enough population to meet an upgrade's requirement, the upgrade will down-grade to the previous level, or become disabled if there is no lower level. For more details, see the [Upgrades](https://github.com/Rumsfield/konquest/wiki/Town-Upgrades) page.
 
 ### Town Options
 _Paper Icon, Lord_
@@ -139,10 +139,10 @@ Note that the specializations "NONE" and "NITWIT" will not do anything, and give
 For example, for a default value `core.towns.discount_percent` = 50 and specialization of librarian, if the first trade was originally 24 paper for 1 emerald, the discounted trade would be 24 x (50/100) = **12 paper** for 1 emerald. **The librarian must be located within town land that has the librarian specialization.**
 
 ## Capturing Towns
-When players attack an enemy town, they can break blocks within claimed land, but cannot access chests or kill farm animals. In order to capture the town for their kingdom, they must go to the **Monument** and destroy all (default 12) critical (default obsidian) blocks. The player that destroys the last critical block captures the town for their kingdom, and becomes the town's new lord. For more details on town attacks, raiding and protections, see the [Concepts](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#raiding-enemy-towns) page.
+When players attack an enemy town, they can break blocks within claimed land, but cannot access chests or kill farm animals. In order to capture the town for their kingdom, they must go to the **Monument** and destroy all (default 12) critical (default obsidian) blocks. The player that destroys the last critical block captures the town for their kingdom, and becomes the town's new lord. For more details on town attacks, raiding and protections, see the [Concepts](https://github.com/Rumsfield/konquest/wiki/Concepts#raiding-enemy-towns) page.
 
 ## Properties
-Towns have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
+Towns have [properties](https://github.com/Rumsfield/konquest/wiki/Properties#all-properties) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
 
 Use the commands `/k admin flag town (name)` and `/k admin flag capital (name)` to list all current property flag settings. The flags are:
 * CAPTURE
