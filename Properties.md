@@ -1,6 +1,6 @@
 > Updated for version 0.12.0
 # Konquest Property Flags
-Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-name-flag-value).
+Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](Commands#k-admin-flag-name-flag-value).
 
 The following flag-holders have property flags:
 * Kingdoms
@@ -15,7 +15,7 @@ If you make a change to the `properties.yml` file and want to apply those file s
 1. Reload Konquest with "/k admin reload".
 2. Use the flag sub-command on the desired type(s) of flag-holder: "/k admin flag kingdom all reset", "/k admin flag sanctuary all reset", etc.
 
-See the [configuration page](https://github.com/Rumsfield/konquest/wiki/Configuration#propertiesyml) for what the contents of `properties.yml` looks like.
+See the [configuration page](Configuration#propertiesyml) for what the contents of `properties.yml` looks like.
 
 ## All Properties
 Here are all of the available property flags in Konquest.
@@ -23,14 +23,14 @@ Here are all of the available property flags in Konquest.
 ### Property Flags for all territories
 | Flag Name | Description | Applies To |
 | --- | --- | --- |
-TRAVEL	|		Allow travel to this territory. | Capital, Town, Sanctuary
 PVP	|		Allow player damage inside of the claimed land. | Capital, Town, Sanctuary, Ruin
 PVE	|		Allow entity damage inside of the claimed land. | Capital, Town, Sanctuary, Ruin
-BUILD	|		Allow block edits inside of the claimed land. | Capital, Town, Sanctuary
 USE	|		Allow using blocks inside of the claimed land. | Capital, Town, Sanctuary, Ruin
 CHEST	|		Allow using containers inside of the claimed land. | Capital, Town, Sanctuary, Ruin
-MOBS	|		Allow mobs to spawn inside of the claimed land. | Capital, Town, Sanctuary
 PORTALS	|		Allow players to use portals within the territory. | Capital, Town, Sanctuary, Ruin
+TRAVEL	|		Allow travel to this territory. | Capital, Town, Sanctuary
+BUILD	|		Allow block edits inside of the claimed land. | Capital, Town, Sanctuary
+MOBS	|		Allow mobs to spawn inside of the claimed land. | Capital, Town, Sanctuary
 SHOP    |		Allow players to create shops. | Capital, Town, Sanctuary
 ENTER	|		Allow players to enter the claimed land of the territory. | Sanctuary, Ruin
 EXIT	|		Allow players to exit the claimed land of the territory. | Sanctuary, Ruin
