@@ -1,5 +1,5 @@
 # Konquest Accomplishments
-This is the list of accomplishments and their prefixes which are unlocked with stats. Accomplishments are grouped into the same category as [stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats), and are unlocked when the category level meets the requirement. A category level is the sum of each of that category's stat * weight.
+This is the list of accomplishments and their prefixes which are unlocked with stats. Accomplishments are grouped into the same category as [stats](https://github.com/Rumsfield/konquest/wiki/Stats), and are unlocked when the category level meets the requirement. A category level is the sum of each of that category's stat * weight.
 
 ### Royalty
 | Accomplishment | Prefix | Level Requirement |
