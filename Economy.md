@@ -21,7 +21,7 @@ You may find that Konquest requires a lot of money to do things like settling to
 
 ## Do chest shops work with Konquest?
 Chest shop plugins offer ways for players to turn chests into their own shops for selling or buying items with other players. This is currently the list of chest shop plugins which Konquest supports:
-* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-17-ready-multi-currency.62575/) - [`core.integration.quickshop = true`](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml)
+* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-17-ready-multi-currency.62575/) - [`core.integration.quickshop = true`](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml)
 
 Chest shops pose a problem with Konquest, because they can only be accessed by their owner (typically). This can be a problem because when a town is captured, all of the chests within should be available to the raiders. However, if some of those chests are shops, then raiders are effectively locked out. Also, if chest shops are made outside of towns in The Wild, then only the owner can potentially access them. This could be abused by using chest shops as unraidable containers.
 
