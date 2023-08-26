@@ -1,12 +1,42 @@
+> Updated for 1.0.0
+
 # Ruins Setup
 This page explains how to set up ruin territories on your server. A ruin is like a town, but it does not have a monument and does not belong to any kingdom. Ruins have the following properties:
 * Composed of claimed land chunks, which appear as gray/white on the map.
 * No player can edit blocks within ruin territory.
+* Contain any number of chests, which spawn random loot for players to take.
 * Contain any number of critical blocks, located anywhere within the ruin territory.
 * Contain any number of spawn blocks, which act as the spawn points for Ruin Golems, located anywhere within the ruin territory.
 * Spawn Ruin Golems for each spawn block when a player enters the ruin.
 * Target all Ruin Golems to players who interact with a critical block.
 * Give a favor and experience reward to all players inside the ruin when the last critical block is destroyed.
+* Reset after a configured time to be captured again.
+
+## Ruin Loot
+As an admin in [bypass mode](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-bypass), you can place any number of single or double chests inside of a Ruin. Every chest within Ruin land will provide random loot to players that open it. The loot is configurable, from the `ruins` section of the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) config file. The default loot table is shown below.
+
+### Default Ruin Loot Table
+
+| Item | Amount | Weight |
+| --- | --- | --- |
+| **Items** |
+| Gold Block| 5 | 5 |
+| Blaze Rod| 12 | 4 |
+| Diamond Block| 3 | 2 |
+| Lead| 1 | 4 |
+| Poppy| 1 | 6 |
+| **Potions** |
+| Potion of Swiftness II | 1 | 4 |
+| Potion of Healing II | 1 | 6 |
+| Potion of Invisibility (Extended) | 1 | 3 |
+| Potion of Water Breathing (Extended) | 1 | 3 |
+| **Enchanted Books** |
+| Mending | 1 | 2 |
+| Efficiency III | 1 | 4 |
+| Luck of the Sea III | 1 | 3 |
+| Projectile Protection I | 1 | 4 |
+
+Once a chest has been opened, the loot will not re-generate until after the ruin has been captured by destroying all of the critical blocks. Then, once the capture cooldown timer has finished and the critical blocks regenerate, the loot chests will spawn more loot.
 
 ## Ruin Golems
 Ruin Golems are Iron Golem entities which have been modified by the Konquest plugin. They have the following characteristics:
@@ -20,7 +50,7 @@ Ruin Golems are Iron Golem entities which have been modified by the Konquest plu
 * Consumes other monsters in close proximity.
 
 ## Configuration
-The properties of ruins can be configured in the core.yml config file. See the [Configuration](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml) page, in core.yml section core.ruins.*.
+The properties of ruins can be configured in the core.yml config file. See the [Configuration](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml) page, in core.yml section core.ruins.*.
 
 ## How to Set Up
 Managing ruins is done entirely through the **/k admin ruin** command. You can create ruins in any world on the server, including The End and Nether. The overall steps to creating a ruin are as follows:
