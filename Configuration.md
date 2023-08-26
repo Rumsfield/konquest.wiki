@@ -1,4 +1,5 @@
-> Updated for version 0.11.0
+> Updated for version 1.0.0
+
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
 * data folder
@@ -52,7 +53,7 @@ core:
 **If you switch database types, data will not be transferred from one database to the other.** For example, if a server running Konquest with SQLite already had players join and increased their stats, and then the database type switched to MySQL, all of the player data would be reset. Players would have to re-join kingdoms and all stats/directives would be cleared to 0. If you wish to transfer data between SQL database types (e.g. SQLite to MySQL) then you are responsible for figuring out how to do that.
 
 ## core.yml
-See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page for details on all core options.
+See the [Core](https://github.com/Rumsfield/konquest/wiki/Core) wiki page for details on all core options.
 
 ## upgrades.yml
 ```
@@ -128,7 +129,7 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 # Instructions: There are 3 categories of loot: items, potions and enchanted_books. Modify, add or remove entries
 #    from each category. You may remove all entries from a category. The format is:
 # 
-#   loot:
+#   loot/ruins:
 #     items:
 #       <MATERIAL>:                 # Must be from this list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 #         amount: <integer>         # The number of items in the stack
@@ -147,6 +148,8 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 # calculated by the weight of the individual entry divided by the sum of all weights. For example, in this default
 # table, GOLD_INGOT has a weight of 4, and the sum of all weights is 150, so the percent probability of GOLD_INGOT
 # is (4/150) * 100 = 2.67%. Entries with larger weights are more likely to be chosen as loot.
+#
+# The total weight for the loot section's items/potions/enchanted_books is independent from the ruins section's total weight.
 #
 # /!\ DO NOT MODIFY VERSION /!\
 ```
@@ -176,27 +179,37 @@ See the [Core](https://github.com/Rumsfield/konquest-doc/wiki/Core) wiki page fo
 # Admins can change the values of these properties in-game.
 # 
 # Properties for territories
-#  TRAVEL       Allow travel to this territory
-#  PVP          Allow player damage
-#  PVE          Allow entity damage
-#  BUILD        Allow block edits
-#  USE          Allow using blocks
-#  CHEST        Allow using containers
-#  MOBS         Allow mobs to spawn
-#  PORTALS      Allow players to use portals
-#  ENTER        Allow players to enter
-#  EXIT         Allow players to exit
+#	TRAVEL			Allow travel to this territory
+#	PVP			Allow player damage
+#	PVE			Allow entity damage
+#	BUILD			Allow block edits
+#	USE			Allow using blocks
+#       CHEST			Allow using containers
+#	MOBS			Allow mobs to spawn
+#	PORTALS			Allow players to use portals
+#	ENTER			Allow players to enter
+#	EXIT			Allow players to exit
+#       SHOP                    Allow players to create shops
 # 
 # Properties specifically for towns/capitals
-#  CAPTURE      Allow this town to be captured
-#  CLAIM        Allow players to claim land
-#  UNCLAIM      Allow players to unclaim land
-#  UPGRADE      Allow players to upgrade this town
-#  PLOTS        Allow players to set town plots
+#	CAPTURE			Allow this town to be captured
+#	CLAIM			Allow players to claim land
+#	UNCLAIM			Allow players to unclaim land
+#	UPGRADE			Allow players to upgrade this town
+#	PLOTS			Allow players to set town plots
 # 
 # Properties for kingdoms
-#  PEACEFUL     Make this kingdom only peaceful
-#  GOLEMS       Enable iron golems to attack enemies
+#	PEACEFUL		Make this kingdom only peaceful
+#	GOLEMS			Enable iron golems to attack enemies
+#
+# Properties for membership
+#       JOIN			Allow players to join
+#       LEAVE			Allow players to leave
+#       PROMOTE			Allow promotion of players
+#       DEMOTE			Allow demotion of players
+#       TRANSFER		Allow ownership transfer
+#
+# Remember to use the "/k admin reload" command after modifying this file if the server is running.
 # 
 # /!\ DO NOT MODIFY VERSION /!\
 ```
