@@ -1,4 +1,5 @@
-> Updated for version 0.12.0
+> Updated for version 1.0.0
+
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with /k <command>. Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
 
@@ -28,8 +29,8 @@ Enables flight when in friendly territory. If you leave your kingdom land, the f
 ### **/k help [(page)]**
 Prints all commands, arguments and descriptions into chat.
 
-### **/k info [(kingdom)|(town)|(player)]**
-Display info about different things. Use no argument for info on your own Kingdom. Else provide the name of a Kingdom, Town or player.
+### **/k info [player|kingdom|capital|town|ruin|sanctuary <name>]**
+Display info about different things. Use no argument for info on your own Kingdom. Else provide the category of info and the name of the target.
 
 ### **/k kingdom [menu|create|invite|kick|rename|templates|webcolor] [(template)] [(name)]**
 Manage a kingdom.
@@ -125,7 +126,7 @@ Force the given town to be captured by the given kingdom, just like if a player 
 Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild. Use "/k admin claim undo" to remove the claimed land for the previous claim command, up to 10 times.
 
 ### **/k admin flag kingdom|capital|town|sanctuary|ruin (name)|all [(flag)|reset] [(value)]**
-Sets the given property flag to the specified value. See the [property flags page](https://github.com/Rumsfield/konquest-doc/wiki/Properties) for details.
+Sets the given property flag to the specified value. See the [property flags page](https://github.com/Rumsfield/konquest/wiki/Properties) for details.
 * **/k admin flag kingdom|capital|town|sanctuary|ruin (name)|all**: Lists all property flags for the given territory/kingdom, or gives a summary of all territories.
 * **/k admin flag kingdom|capital|town|sanctuary|ruin (name) (flag)|reset**: Returns the current value of the given flag for the given territory/kingdom, or resets all flags to values from the current properties.yml file.
 * **/k admin flag kingdom|capital|town|sanctuary|ruin (name) (flag) (value)**: Sets a new value for the given flag for the given territory/kingdom.
