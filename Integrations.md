@@ -9,7 +9,7 @@ The Konquest plugin optionally integrates with other plugins to offer added feat
 ### Custom Region Flags
 | Flag Name | Description |
 | --- | --- |
-`konquest-claim` | Allow or deny any chunk within the region to be **claimed(( as a part of any Konquest territory (towns, capitals, etc).
+`konquest-claim` | Allow or deny any chunk within the region to be **claimed** as a part of any Konquest territory (towns, capitals, etc).
 `konquest-unclaim` | Allow or deny any chunk within the region to be **unclaimed** from any Konquest territory (towns, capitals, etc).
 `konquest-travel-enter` | Allow or deny all players to teleport **into** the region using Konquest's [travel command](https://github.com/Rumsfield/konquest/wiki/Commands#k-travel-townkingdomsanctuarycapitalhomewildcamp).
 `konquest-travel-exit` | Allow or deny all players to teleport **out of** the region using Konquest's [travel command](https://github.com/Rumsfield/konquest/wiki/Commands#k-travel-townkingdomsanctuarycapitalhomewildcamp).
