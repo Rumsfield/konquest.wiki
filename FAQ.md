@@ -2,15 +2,15 @@
 Check this page for answers to commonly asked questions.
 
 **Troubleshooting**
-1. [No Konquest commands are working](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#no-konquest-commands-are-working)
-2. [How to check that Konquest is loading correctly](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-to-check-that-konquest-is-loading-correctly)
+1. [No Konquest commands are working](#no-konquest-commands-are-working)
+2. [How to check that Konquest is loading correctly](#how-to-check-that-konquest-is-loading-correctly)
 
 **About Konquest**
-1. [Can players make kingdoms?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#can-players-make-kingdoms)
-2. [Can a player be the king/queen of a kingdom?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#can-a-player-be-the-kingqueen-of-a-kingdom)
-3. [Is this plugin open source?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#is-this-plugin-open-source)
-4. [How do I get favor/money?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-do-i-get-favormoney)
-5. [How does X work?](https://github.com/Rumsfield/konquest-doc/wiki/FAQ#how-does-x-work)
+1. [Can players make kingdoms?](#can-players-make-kingdoms)
+2. [Can a player be the king/queen of a kingdom?](#can-a-player-be-the-kingqueen-of-a-kingdom)
+3. [Is this plugin open source?](#is-this-plugin-open-source)
+4. [How do I get favor/money?](#how-do-i-get-favormoney)
+5. [How does X work?](#how-does-x-work)
 
 ## Troubleshooting
 
@@ -19,7 +19,7 @@ Check this page for answers to commonly asked questions.
 * The chat box doesn't recognize any "/k" commands?
 * An "internal error" message is returned for every Konquest command?
 
-**Solution**: The most likely explanation is that the Konquest plugin did not enable correctly when the server started. This is probably due to missing or outdated dependency plugins. Make sure that you have all of the [hard dependencies](https://github.com/Rumsfield/konquest-doc/wiki#dependencies) installed on your server.
+**Solution**: The most likely explanation is that the Konquest plugin did not enable correctly when the server started. This is probably due to missing or outdated dependency plugins. Make sure that you have all of the [hard dependencies](https://github.com/Rumsfield/konquest/wiki#dependencies) installed on your server.
 
 ### How to check that Konquest is loading correctly
 **Questions**
@@ -146,12 +146,12 @@ Loading libraries, please wait...
 Yes, as of version 0.11.0, players can create their own kingdoms by using the command **/k kingdom create (template) (name)**.
 
 ### Can a player be the king/queen of a kingdom?
-Yes, as of version 0.11.0, that role is called the Kingdom Master, which is the leader of a kingdom. The kingdom master can promote/demote officers and control how the kingdom operates. When players create kingdoms and conquer enemy kingdoms, they gain [Royalty](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments#royalty) stats and unlock chat name prefix titles, like King and Queen.
+Yes, as of version 0.11.0, that role is called the Kingdom Master, which is the leader of a kingdom. The kingdom master can promote/demote officers and control how the kingdom operates. When players create kingdoms and conquer enemy kingdoms, they gain [Royalty](https://github.com/Rumsfield/konquest/wiki/Accomplishments#royalty) stats and unlock chat name prefix titles, like King and Queen.
 
 ### Is this plugin open source?
 No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
 
-There is, however, a well-documented [API Javadoc](https://rumsfield.github.io/konquest-doc/) for developers to use to integrated their own plugins with Konquest.
+There is, however, a well-documented [API Javadoc](https://rumsfield.github.io/konquest/) for developers to use to integrated their own plugins with Konquest.
 
 ### How do I get favor/money?
 Konquest uses other plugins that provide an economy/currency. Favor is simply what Konquest calls money. Konquest can give players some favor as rewards for directive quests, but this is not a sustainable way to earn money. You have to use the methods provided by the _other_ plugin that provides the economy currency, like EssentialsX, to earn money. This could be with a command or by selling blocks to admin shops. Konquest links to these other economy plugins and withdraws money as favor to do things like settle towns.
