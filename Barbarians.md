@@ -3,11 +3,11 @@ Barbarians are the default group of players. Every new player is a barbarian bef
 
 ## Appearance and Relationships
 Barbarian players appear as yellow, and are enemies, to every other player, even other barbarians. Barbarians may attack any other player. However, they are limited in some Konquest features:
-* Cannot gain any [stats](https://github.com/Rumsfield/konquest-doc/wiki/Stats)
-* Cannot apply any [accomplishment prefixes](https://github.com/Rumsfield/konquest-doc/wiki/Accomplishments)
+* Cannot gain any [stats](https://github.com/Rumsfield/konquest/wiki/Stats)
+* Cannot apply any [accomplishment prefixes](https://github.com/Rumsfield/konquest/wiki/Accomplishments)
 * Cannot settle towns
 
-Barbarians can optionally attack towns (`core.towns.barbarians_destroy` in [core.yml](https://github.com/Rumsfield/konquest-doc/wiki/Configuration#coreyml)). When a Barbarian attacks a town and destroys the last monument critical block, the town is destroyed and the monument and all land claims are removed.
+Barbarians can optionally attack towns (`core.towns.barbarians_destroy` in [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml)). When a Barbarian attacks a town and destroys the last monument critical block, the town is destroyed and the monument and all land claims are removed.
 
 ## Camps and Clans
 ### Camps
