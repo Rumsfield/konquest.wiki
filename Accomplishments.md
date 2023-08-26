@@ -1,6 +1,8 @@
 # Konquest Accomplishments
 This is the list of accomplishments and their prefixes which are unlocked with stats. Accomplishments are grouped into the same category as [stats](https://github.com/Rumsfield/konquest/wiki/Stats), and are unlocked when the category level meets the requirement. A category level is the sum of each of that category's stat * weight.
 
+The display names of each accomplishment prefix can be changed in the default `lang/english.yml` [language](Language) file. This can allow for translations to different languages, or just alternative names for each prefix (e.g. Peasant -> N00b).
+
 ### Royalty
 | Accomplishment | Prefix | Level Requirement |
 | --- | --- | --- |
