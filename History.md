@@ -6,7 +6,7 @@ This is the change log for every public release of Konquest.
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
 * **Change Notes:**
-* Code repository update: Konquest is now open-source, and the wiki has moved to the new repository.
+  * Code repository update: Konquest is now open-source, and the wiki has moved to the new repository.
   * General Improvements
     * Added WorldGuard support with custom region flags: konquest-claim, konquest-unclaim, konquest-travel-enter, konquest-travel-exit.
     * Added capture cooldown timer to Ruin territory bars.
