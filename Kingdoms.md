@@ -1,12 +1,12 @@
 This page covers all details about kingdoms in Konquest. On this page...
-1. [Overview](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#overview)
-2. [Kingdom Types](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#kingdom-types)
-3. [Membership](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#membership)
-4. [Protection](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#protection)
-5. [Management](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#management)
-6. [Diplomacy](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#diplomacy)
-7. [Payments](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#payments)
-8. [Properties](https://github.com/Rumsfield/konquest-doc/wiki/Kingdoms#properties)
+1. [Overview](#overview)
+2. [Kingdom Types](#kingdom-types)
+3. [Membership](#membership)
+4. [Protection](#protection)
+5. [Management](#management)
+6. [Diplomacy](#diplomacy)
+7. [Payments](#payments)
+8. [Properties](#properties)
 
 ## Overview
 A Kingdom is a group of players that has a Capital and many Towns, which are used to claim land in the world. Kingdom members can travel (teleport) to any town in the kingdom, but they can only build in towns where they are a resident. Once a player joins a kingdom, they still need to be added as a resident to the capital or other towns in order to build in claimed land. Players cannot attack other towns in their kingdom, they can only attack towns in enemy kingdoms at war.
@@ -41,7 +41,7 @@ The type and behavior of a kingdom can be viewed in-game through the kingdom inf
 The default gameplay is for players to create their own **Standard Player** kingdoms where the creator becomes the kingdom master, and the kingdoms members can pvp and attack other kingdoms through diplomacy. Admins can create **Standard Admin** or **Peaceful Admin** kingdoms in the server if they want to set up fixed kingdoms for players to join.
 
 ## Membership
-By default, players belong to no kingdom and are [barbarians](https://github.com/Rumsfield/konquest-doc/wiki/Barbarians). Players may become a member of a kingdom by creating their own or joining an existing one. Kingdoms have 3 types of membership:
+By default, players belong to no kingdom and are [barbarians](https://github.com/Rumsfield/konquest/wiki/Barbarians). Players may become a member of a kingdom by creating their own or joining an existing one. Kingdoms have 3 types of membership:
 1. Member - Joins the kingdom.
 2. Officer - Member gets promoted by master.
 3. Master - Created the kingdom, or transferred by previous master.
@@ -53,7 +53,7 @@ Officer | Yes | Yes | Yes | Yes | No | No | No | No | No |
 Master  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 
 ### Creating a Kingdom
-If core.yml setting `core.kingdoms.create_admin_only: false`, players can create their own kingdoms using command `/k kingdom create (template) (name)`. There must be at least 1 valid [monument template](https://github.com/Rumsfield/konquest-doc/wiki/Setup) available to choose from when creating a kingdom. Once the kingdom is created, the player becomes the kingdom master. Creating a new kingdom also creates a new Capital territory (similar to a Town) with land claims and a [Monument](https://github.com/Rumsfield/konquest-doc/wiki/Concepts#konquest-core-concepts).
+If core.yml setting `core.kingdoms.create_admin_only: false`, players can create their own kingdoms using command `/k kingdom create (template) (name)`. There must be at least 1 valid [monument template](https://github.com/Rumsfield/konquest/wiki/Setup) available to choose from when creating a kingdom. Once the kingdom is created, the player becomes the kingdom master. Creating a new kingdom also creates a new Capital territory (similar to a Town) with land claims and a [Monument](https://github.com/Rumsfield/konquest/wiki/Concepts#konquest-core-concepts).
 
 ### Joining a Kingdom
 Players use the **Kingdom Menu** to join and list kingdoms, using command `/k kingdom` or `/k kingdom menu`. The menu contents change depending on your current kingdom. By default, new players are Barbarians and have no kingdom. The menu will always contain a top row with at least 4 pages:
@@ -80,7 +80,7 @@ If `core.kingdoms.allow_exile_switch: false`, then players cannot change kingdom
 There are cooldown timers for joining and leaving kingdoms, set by `core.kingdoms.join_cooldown` and `core.kingdoms.exile_cooldown` respectively. Players cannot repeatedly join or leave kingdoms within the cooldown times in seconds from these settings. This setting can be used to prevent players from frequently joining and leaving kingdoms, possible with intent to grief.
 
 ### Per-Kingdom Join Permissions
-If `core.kingdoms.per_kingdom_join_permissions: true`, then every player needs a unique [permission](https://github.com/Rumsfield/konquest-doc/wiki/Permissions) node in order to join every kingdom. The permission is `konquest.join.(kingdom)`, where (kingdom) must match the kingdom's name. For example, a player needs to have the permission `konquest.join.rome` in order to join a kingdom named Rome. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
+If `core.kingdoms.per_kingdom_join_permissions: true`, then every player needs a unique [permission](https://github.com/Rumsfield/konquest/wiki/Permissions) node in order to join every kingdom. The permission is `konquest.join.(kingdom)`, where (kingdom) must match the kingdom's name. For example, a player needs to have the permission `konquest.join.rome` in order to join a kingdom named Rome. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
 
 ### Offline Player Pruning
 When `core.kingdoms.offline_timeout_days` is greater than 0, Konquest periodically checks for players that have been offline for more than the amount of days given by the setting. If a player has been offline for too long, their camp is removed if they are a Barbarian, else they get pruned from their kingdoms or towns, depending on `core.kingdoms.offline_timeout_exile`.
@@ -124,7 +124,7 @@ When the player is only a member, only the first menu row is visible. When the p
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/8ec52f08-7cfd-4b80-8629-8286264c93bb)
 
 ### Monument Template
-When a kingdom is created, it must use an available [monument template](https://github.com/Rumsfield/konquest-doc/wiki/Monument-Templates). The kingdom master can later change the template in the kingdom menu, shown below. Changing the template costs favor. The kingdom capital and all towns have a Monument structure that is copied from the template. Changing the template will update the Monument in the capital and all towns of the kingdom.
+When a kingdom is created, it must use an available [monument template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates). The kingdom master can later change the template in the kingdom menu, shown below. Changing the template costs favor. The kingdom capital and all towns have a Monument structure that is copied from the template. Changing the template will update the Monument in the capital and all towns of the kingdom.
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/54a0aa58-7952-45e5-8ec9-26a868f69f34)
 
@@ -215,7 +215,7 @@ Bonus = ((0.25 * 200) + (0.1 * 50)) * (50/100) = 27.5
 ```
 
 ## Properties
-Kingdoms have [properties](https://github.com/Rumsfield/konquest-doc/wiki/Properties#property-flags-only-for-kingdoms) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest-doc/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
+Kingdoms have [properties](https://github.com/Rumsfield/konquest/wiki/Properties#property-flags-only-for-kingdoms) that are set by admins using the [/k admin flag](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-flag-kingdomcapitaltownsanctuaryruin-name-flag-value) command. Here's a summary of all properties.
 
 Use the command `/k admin flag kingdom (name)` to list all current property flag settings.
 
