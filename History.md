@@ -1,7 +1,8 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
-## [1.1.0](https://github.com/Rumsfield/konquest/releases/tag/v1.1.0)
+## 1.1.0
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.1.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.2
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
@@ -13,7 +14,8 @@ This is the change log for every public release of Konquest.
     * Added config option to switch capital suffix into a prefix.
     * Added config options to limit the maximum number of towns that a kingdom may settle. This does not limit the number of towns that a kingdom can capture from enemy kingdoms.
 
-## [1.0.0](https://github.com/Rumsfield/konquest/releases/tag/v1.0.0)
+## 1.0.0
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.0.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.1
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
