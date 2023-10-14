@@ -55,6 +55,8 @@ Master  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 ### Creating a Kingdom
 If core.yml setting `core.kingdoms.create_admin_only: false`, players can create their own kingdoms using command `/k kingdom create (template) (name)`. There must be at least 1 valid [monument template](https://github.com/Rumsfield/konquest/wiki/Setup) available to choose from when creating a kingdom. Once the kingdom is created, the player becomes the kingdom master. Creating a new kingdom also creates a new Capital territory (similar to a Town) with land claims and a [Monument](https://github.com/Rumsfield/konquest/wiki/Concepts#konquest-core-concepts).
 
+The capital of a kingdom is a special town that is named after the kingdom, with a suffix defined by config option `core.kingdoms.capital_suffix`. This suffix can be changed into a prefix by setting option `core.kingdoms.capital_prefix_swap` to `true`. The capital is placed at the player's location when they create the kingdom, using the same placement rules as towns.
+
 ### Joining a Kingdom
 Players use the **Kingdom Menu** to join and list kingdoms, using command `/k kingdom` or `/k kingdom menu`. The menu contents change depending on your current kingdom. By default, new players are Barbarians and have no kingdom. The menu will always contain a top row with at least 4 pages:
 1. Join an existing kingdom (saddle)
