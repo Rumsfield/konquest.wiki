@@ -29,7 +29,7 @@ Granting this permission makes all compass items in a player's inventory point t
 ### Discount
 | Permission | Description |
 | --- | --- |
-| konquest.discount.<X> | Applies a X% discount to all Favor withdraws, 0 < X < 100
+| konquest.discount.\<X\> | Applies a X% discount to all Favor withdraws, 0 < X < 100
 
 This permission is disabled by default. Granting this permission to players will reduce the cost of everything in Konquest by the percentage number you use. For example, if a player has the permission `konquest.discount.50`, and it costs 200 favor to settle a new town, then it will only cost that player 50% of the cost, or 100 favor. The number X must be between 0 and 100, or the discount won't work. A value of 0 means there is no discount, and a value of 100 means everything is free.
 
