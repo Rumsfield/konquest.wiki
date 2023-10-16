@@ -19,3 +19,8 @@ generic:
 You can make your own language files for custom translations by copying an included file (e.g. english.yml) and renaming it. Then, set the `language` option to the custom file name in **core.yml**. Custom language files cannot add or remove any messages, only edit existing ones. All messages must also contain the original number of `%s` placeholders.
 
 If you create a language translation YML file, please consider sharing it to be included as a built-in language option for a future Konquest version.
+
+### Checking your language file for errors
+Before using your custom language file, use online tools to check the YML file for errors.
+* [YAML Parser](https://yaml-online-parser.appspot.com/) will show any errors or wrong formats.
+* [YAML Checker](https://yamlchecker.com/) will show any bad syntax.
