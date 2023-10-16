@@ -43,7 +43,7 @@ Multiple permissions groups can have this permission and use different percentag
 ### Custom Prefix
 | Permission | Description |
 | --- | --- |
-| konquest.prefix.<label> | Grants access to a custom prefix, as defined by labels in prefix.yml
+| konquest.prefix.\<label\> | Grants access to a custom prefix, as defined by labels in prefix.yml
 
 Players can choose a prefix title for their names in chat with `/k prefix` when core.yml option `core.accomplishment_prefix: true`. The last pages of the prefix menu have [custom prefixes](https://github.com/Rumsfield/konquest/wiki/Features#custom-prefixes), which can cost favor and require permissions to use. Custom prefixes are defined in the [prefix.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#prefixyml) file in the `plugins/Konquest` folder.
 
