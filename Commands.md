@@ -24,7 +24,7 @@ Claim a chunk for the adjacent Town. Use no arguments to claim only the chunk in
 Display your current amount of Favor. Also displays the various costs of Konquest commands.
 
 ### **/k fly**
-Enables flight when in friendly territory. If you leave your kingdom land, the flying will be disabled and you will be teleported to the ground.
+Enables flight. You must be in survival mode, and inside friendly territory. If you leave your kingdom land, the flying will be disabled and you will be teleported to the ground.
 
 ### **/k help [(page)]**
 Prints all commands, arguments and descriptions into chat.
