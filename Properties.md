@@ -1,4 +1,4 @@
-> Updated for version 0.12.0
+> Updated for version 1.2.0
 # Konquest Property Flags
 Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](Commands#k-admin-flag-name-flag-value).
 
@@ -34,6 +34,7 @@ MOBS	|		Allow mobs to spawn inside of the claimed land. | Capital, Town, Sanctua
 SHOP    |		Allow players to create shops. | Capital, Town, Sanctuary
 ENTER	|		Allow players to enter the claimed land of the territory. | Sanctuary, Ruin
 EXIT	|		Allow players to exit the claimed land of the territory. | Sanctuary, Ruin
+ARENA	|		Allow players to PvP any other player, regardless of kingdom relationship. | Sanctuary, Ruin
 
 ### Property Flags only for towns & capitals
 | Flag Name | Description | Applies To |
