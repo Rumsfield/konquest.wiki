@@ -1,4 +1,4 @@
-> Updated for version 1.0.0
+> Updated for version 1.2.0
 
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with /k <command>. Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
@@ -32,7 +32,7 @@ Prints all commands, arguments and descriptions into chat.
 ### **/k info [player|kingdom|capital|town|ruin|sanctuary <name>]**
 Display info about different things. Use no argument for info on your own Kingdom. Else provide the category of info and the name of the target.
 
-### **/k kingdom [menu|create|invite|kick|rename|templates|webcolor] [(template)] [(name)]**
+### **/k kingdom [menu|create|join|exile|invite|kick|rename|templates|webcolor] [(template)] [(name)]**
 Manage a kingdom.
 * **/k kingdom** or **/k kingdom menu**: Opens the kingdom management menu, where you can:
   * Join other kingdoms
@@ -48,6 +48,8 @@ Manage a kingdom.
   * Change your kingdom's monument template (master only)
   * Disband your kingdom and remove all towns (master only)
 * **/k kingdom create (template) (name)**: Create a new kingdom using a monument template
+* **/k kingdom join (name)**: Request to join another kingdom
+* **/k kingdom exile**: Leave your current kingdom to become a barbarian
 * **/k kingdom invite (name)**: Invites a player to join your kingdom
 * **/k kingdom kick (name)**: Removes a player from your kingdom
 * **/k kingdom rename (name)**: Changes the name of your kingdom
@@ -78,7 +80,7 @@ Generate an unexplored map centered on the nearest enemy Town. This may cost Fav
 ### **/k stats**
 Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock.
 
-### **/k town [(town)] [menu|invite|kick|lord|rename] [(name)]**
+### **/k town [(town)] [menu|join|leave|invite|kick|lord|rename] [(name)]**
 Manages towns which the player has access to.
 * **/k town**: Opens the general town membership menu, where you can:
   * Join other towns in your kingdom
@@ -101,6 +103,8 @@ Manages towns which the player has access to.
     * Enemy Redstone - Allow enemy kingdom members to use redstone switches and doors
   * Purchase Town Upgrades (lord only)
   * Purchase a Town Specialization to grant villager trade discounts for a single profession (lord only)
+* **/k town (town) join**: Request to join a town in your kingdom.
+* **/k town (town) leave**: Leave a town and stop being a resident.
 * **/k town (town) invite (player)**: Invite a Kingdom member to become a Resident of the Town. The other player must accept. (knights/lord only)
 * **/k town (town) kick (player)**: Kick a Resident from the Town. (knights/lord only)
 * **/k town (town) lord**: Claim Lordship of a town if it is partially or fully abandoned.
@@ -159,8 +163,8 @@ Manage monument templates inside of Sanctuary territories.
 ### **/k admin reload**
 Reloads plugin configuration files and updates the plugin with their current settings.
 
-### **/k admin ruin create|remove|rename|criticals|spawns [(ruin)] [(name)]**
-Manage Ruin territories in any world. Create, remove or rename Ruins by name, or set the Critical and Spawn block locations within a specific Ruin.
+### **/k admin ruin create|remove|rename|reset|criticals|spawns [(ruin)] [(name)]**
+Manage Ruin territories in any world. Create, remove, rename or reset Ruins by name, or set the Critical and Spawn block locations within a specific Ruin. Resetting a Ruin will re-generate all critical blocks, re-spawn all Ruin Golems, and makes it ready to be captured.
 
 ### **/k admin sanctuary create|remove|rename (sanctuary) [(name)]**
 Manage Sanctuary territories in any world. Create, remove or rename Sanctuaries by name.
