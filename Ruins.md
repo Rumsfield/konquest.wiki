@@ -15,6 +15,10 @@ This page explains how to set up ruin territories on your server. A ruin is like
 ## Ruin Loot
 As an admin in [bypass mode](https://github.com/Rumsfield/konquest/wiki/Commands#k-admin-bypass), you can place any number of single or double chests inside of a Ruin. Every chest within Ruin land will provide random loot to players that open it. The loot is configurable, from the `ruins` section of the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) config file. The default loot table is shown below.
 
+There are two ways that players can open loot chests inside Ruins.
+1. When core.yml setting `core.ruins.loot_after_capture: true`, players can only open loot chests **after** destroying all critical blocks, during the capture cooldown period. Once the capture cooldown time is over, the loot chests reset and cannot be opened until the Ruin is captured again.
+2. When core.yml setting `core.ruins.loot_after_capture: false`, players can open loot chests **before** destroying all critical blocks, while they are capturing it. The loot chests will reset only after the Ruin has been captured and the capture cooldown timer finishes.
+
 The probability of an entry being picked is equal to its weight divided by the sum of all entry's weights, times 100. For example, the default table has a total weight of 50, and the Mending enchanted book with weight of 2 has a 100*(2/50) = 4% chance of spawning.
 
 ### Default Ruin Loot Table
