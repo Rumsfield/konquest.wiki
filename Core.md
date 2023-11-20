@@ -1,4 +1,4 @@
-> Updated for version 1.1.0
+> Updated for version 1.2.0
 
 # core.yml Configuration
 
@@ -7,7 +7,7 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 * [LEGACY] means a setting is not used in the current version, but still exists to support backwards compatibility with previous Konquest versions.
 * [EXPERIMENTAL] means a setting is new and has had limited testing, use with caution.
 
-```
+```YAML
 # (*) Language file selection, must match a file name in the /lang folder (e.g. english for lang/english.yml)
 language: english
 
@@ -583,6 +583,9 @@ core:
 
     # Number of loot items to appear in ruin loot chests (integer >= 0)
     loot_count: 2
+
+    # Only fill loot chests after the ruin has been captured during capture cooldown period (true/false)
+    loot_after_capture: true
     
   # //// CORE.FAVOR \\\\
   favor:
