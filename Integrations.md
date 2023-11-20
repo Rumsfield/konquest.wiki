@@ -1,4 +1,4 @@
-> Updated for 1.0.0
+> Updated for 1.2.0
 
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
@@ -13,6 +13,7 @@ The Konquest plugin optionally integrates with other plugins to offer added feat
 `konquest-unclaim` | Allow or deny any chunk within the region to be **unclaimed** from any Konquest territory (towns, capitals, etc).
 `konquest-travel-enter` | Allow or deny all players to teleport **into** the region using Konquest's [travel command](https://github.com/Rumsfield/konquest/wiki/Commands#k-travel-townkingdomsanctuarycapitalhomewildcamp).
 `konquest-travel-exit` | Allow or deny all players to teleport **out of** the region using Konquest's [travel command](https://github.com/Rumsfield/konquest/wiki/Commands#k-travel-townkingdomsanctuarycapitalhomewildcamp).
+`konquest-arena` | Allow or deny players to PvP with any other player, regardless of kingdom relationship.
 
 ## QuickShop & ChestShop
 [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) and [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) are chest shop plugins which allow players to make customs shops to buy/sell their items for favor. Only the shop owner may access the contents of the associated chest. Konquest can integrate with QuickShop (`core.integration.quickshop`) and ChestShop (`core.integration.chestshop`) to offer the following features:
