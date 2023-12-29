@@ -1,4 +1,4 @@
-> Updated for version 1.2.0
+> Updated for version 1.3.0
 
 # core.yml Configuration
 
@@ -249,6 +249,9 @@ core:
     
     # Whether to cancel a travel warmup if the player moves to another block (true/false)
     cancel_on_move: true
+
+    # Whether to cancel a travel warmup if the player takes any damage (true/false)
+    cancel_on_damage: true
     
   # //// CORE.KINGDOMS \\\\
   kingdoms:
