@@ -1,6 +1,20 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 1.3.0
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.3.0)
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+  * Added support for Minecraft 1.20.4.
+  * Minor Improvements
+    * Updated Spigot API to latest 1.20.4 version.
+    * Added core.yml option core.travel.cancel_on_damage to stop travel warmups when the player takes any damage.
+    * Added Chinese (Traditional) and Russian language files.
+  * Bug Fixes
+    * Placeholder %konquest_top_land_*% now counts capital land in addition to town land.
+
 ## 1.2.0
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.2.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.2
