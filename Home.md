@@ -38,13 +38,13 @@ Any [economy](https://github.com/Rumsfield/konquest/wiki/Economy) plugin which u
 Soft Dependencies - Optional add-ons
 | Plugin | Recommended Version |
 | --- | --- |
-[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) | Latest
-[ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) | Latest
-[LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | Latest
+[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) | 5.1.*
+[ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) | 3.12.*
+[LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | 5.4.*
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Latest
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | Latest
-[BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) | Latest
-[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Latest
+[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | 3.4.*
+[BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) | 2.6.*
+[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | 1.27.*
 
 ## First-Time Installation
 1. Download the current plugin JAR file from the Spigot resource page and place it into the server's "plugins" folder.
