@@ -80,7 +80,7 @@ core.world_ignorelist:
 
 ![](https://user-images.githubusercontent.com/13357300/235400940-ae8a7cd9-d924-48f5-96e3-1a53122df8fd.png)
 
-* Click on the lower corner opposite of the upper corner block. Particles will display the cuboid region based on your movement. They are colored orange when a dimension is too short, and red when too long. Green means just right.
+* **Left-Click** on the lower corner opposite of the upper corner block. Particles will display the cuboid region based on your movement. They are colored orange when a dimension is too short, and red when too long. Green means just right.
 
 ![](https://user-images.githubusercontent.com/13357300/235401123-db6d0c29-e4d4-4d5c-bc85-72484c99de09.png)
 
@@ -92,11 +92,11 @@ core.world_ignorelist:
 
 ![](https://user-images.githubusercontent.com/13357300/235401321-7bf7a469-1480-4c8c-ae7f-6f5e35e9e501.png)
 
-* When the particles are green, click on the upper corner block. The particles should now be stuck in place.
+* When the particles are green, **Left-Click** on the upper corner block. The particles should now be stuck in place.
 
 ![](https://user-images.githubusercontent.com/13357300/235401553-ad4b70fa-9ddd-4049-96ef-721cb1839822.png)
 
-* Click on the block for the travel/spawn point of the monument. In the example image, the bedrock block in the grass is the travel point.
+* **Left-Click** on the block for the travel/spawn point of the monument. In the example image, the bedrock block in the grass is the travel point.
 
 ![](https://user-images.githubusercontent.com/13357300/235401686-0334a92a-6cb8-4aed-853b-0b4d508ad624.png)
 
