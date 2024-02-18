@@ -1,5 +1,44 @@
 # Konquest API
-Include the Konquest JAR as a reference library in your plugin's project. There is no Maven repository or anything like that set up yet.
+To include the Konquest API in your project, add the following code. The latest versions can be found on the [releases page](https://github.com/Rumsfield/konquest/releases) and use tag names with the format `v#.#.#`. The API is published to the [JitPack](https://jitpack.io) repository.
+
+### Maven
+Add these lines to the `dependencies` section of your POM:
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.github.Rumsfield</groupId>
+        <artifactId>konquest</artifactId>
+        <version>v1.3.1</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+Add these lines to your Gradle build script:
+
+**Groovy DSL**
+```groovy
+repositories {
+    maven("https://jitpack.io")
+}
+
+dependencies {
+    implementation 'com.github.Rumsfield:konquest:v1.3.1'
+}
+```
+
+**Kotlin DSL**
+```gradle.kts
+repositories {
+    maven("https://jitpack.io")
+}
+
+dependencies {
+    implementation("com.github.Rumsfield:konquest:v1.3.1")
+}
+```
 
 Refer to the [Javadoc](https://rumsfield.github.io/konquest/) for API details.
 
