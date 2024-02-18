@@ -149,9 +149,9 @@ Yes, as of version 0.11.0, players can create their own kingdoms by using the co
 Yes, as of version 0.11.0, that role is called the Kingdom Master, which is the leader of a kingdom. The kingdom master can promote/demote officers and control how the kingdom operates. When players create kingdoms and conquer enemy kingdoms, they gain [Royalty](https://github.com/Rumsfield/konquest/wiki/Accomplishments#royalty) stats and unlock chat name prefix titles, like King and Queen.
 
 ### Is this plugin open source?
-No, the source code for Konquest is private. Once the plugin beta is over and most features are completed, then this plugin will probably become open source.
+Yes, all of the plugin source code is available on GitHub: https://github.com/Rumsfield/konquest
 
-There is, however, a well-documented [API Javadoc](https://rumsfield.github.io/konquest/) for developers to use to integrated their own plugins with Konquest.
+There is also a well-documented [API Javadoc](https://rumsfield.github.io/konquest/) for developers to use to integrated their own plugins with Konquest.
 
 ### How do I get favor/money?
 Konquest uses other plugins that provide an economy/currency. Favor is simply what Konquest calls money. Konquest can give players some favor as rewards for directive quests, but this is not a sustainable way to earn money. You have to use the methods provided by the _other_ plugin that provides the economy currency, like EssentialsX, to earn money. This could be with a command or by selling blocks to admin shops. Konquest links to these other economy plugins and withdraws money as favor to do things like settle towns.
