@@ -213,3 +213,17 @@ See the [Core](https://github.com/Rumsfield/konquest/wiki/Core) wiki page for de
 # 
 # /!\ DO NOT MODIFY VERSION /!\
 ```
+
+## commands.yml
+```
+# Custom Commands
+# Instructions: Put your own custom commands to be executed during specific events.
+# Do not include a slash "/" in the command string.
+# Use these tags in the commands:
+#   %PLAYER% - the player's name
+#
+# For example, for a command that gives the player 5 gold ingots when they kill a Ruin golem:
+# ruin_golem_kill: 'give %PLAYER% gold_ingot 5'
+#
+# /!\ DO NOT MODIFY VERSION /!\
+```
