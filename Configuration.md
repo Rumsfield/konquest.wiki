@@ -1,4 +1,4 @@
-> Updated for version 1.0.0
+> Updated for version 1.4.0
 
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
@@ -8,6 +8,7 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
   * _ruins.yml_ - Data storage for ruin info. DO NOT MODIFY
   * _sanctuaries.yml_ - Data storage for sanctuary and monument template info. DO NOT MODIFY
   * _KonquestDatabase.db_ - Data storage for player info, including stats, directives and other player data. Used when `core.database.connection` is set to "sqlite". DO NOT MODIFY
+* **commands.yml** - Custom commands to run for in-game events.
 * **core.yml** - Main plugin configuration settings.
 * **loot.yml** - Monument loot table.
 * **prefix.yml** - Custom prefix list.
