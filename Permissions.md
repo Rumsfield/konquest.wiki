@@ -1,4 +1,4 @@
-> Updated for version 0.12.0
+> Updated for version 1.4.0
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
@@ -52,6 +52,7 @@ konquest.compass | Compass points to nearest enemy town | Default
 konquest.join.\<kingdom\> | Allows players to join \<kingdom\>, when core.yml option `core.kingdoms.per_kingdom_join_permissions` is true. For example, to join the kingdom Rome, players would need permission "konquest.join.rome". | OP
 konquest.discount.\<X\> | Applies a X% discount to all Favor withdraws, 0 < X < 100 | None
 konquest.prefix.\<label\> | Grants access to a custom prefix, as defined by labels in prefix.yml | None
+konquest.chatcolor | Allows players to use color format codes in chat messages | None
 
 ## Command Permissions
 | Node | Description | Default Access
