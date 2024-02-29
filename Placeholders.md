@@ -1,4 +1,4 @@
-> Updated for version 0.12.0
+> Updated for version 1.4.0
 # Konquest Placeholders
 Konquest acts as a Placeholders Expansion with the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. This page lists all available placeholders in Konquest. You must include the PlaceholderAPI plugin JAR in your server's plugins folder to use these placeholders.
 
@@ -35,10 +35,12 @@ Example hologram:
 %konquest_residencies% | Number of player's total residencies, including lordships
 %konquest_score% | Player's score value
 %konquest_territory% | Player's current location territory type [WILD,CAPITAL,TOWN,CAMP,RUIN,NEUTRAL,OTHER]
-%konquest_towns_all% | Comma-separated list of all player's town names
-%konquest_towns_knight% | Comma-separated list of only player's knight town names
-%konquest_towns_lord% | Comma-separated list of only player's lord town names
-%konquest_towns_resident% | Comma-separated list of only player's resident town names
+%konquest_num_town_all% | Number of player's lord-only towns
+%konquest_num_town_knight% | Number of player's knight towns
+%konquest_num_town_lord% | Number of player's lord towns
+%konquest_num_town_resident% | Number of player's resident towns
+%konquest_timer_loot% | Time until monument loot refreshes
+%konquest_timer_payment% | Time until kingdom payment refreshes
 
 ## Player Relational Placeholders
 
@@ -47,6 +49,7 @@ Example hologram:
 %rel_konquest_relation% | The type of relationship between two players (enemy, friendly, etc)
 %rel_konquest_relation_color% | The primary color of the relationship between two players, put before other text to change its color
 %rel_konquest_relation2_color% | The secondary color of the relationship between two players, put before other text to change its color
+%rel_konquest_kingdom_webcolor% | The kingdom web color of the target player
 
 ## Kingdom Leaderboard Placeholders
 
