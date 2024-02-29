@@ -81,11 +81,12 @@ Konquest tracks stats per-player, from things like towns settled and land claime
 Players can apply custom prefixes to their name in chat. These prefixes are defined in [prefix.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#prefixyml). Each prefix has a label, name and cost, as well as requires a permission to use (`konquest.prefix.<label>`). The name is what appears in chat and supports color/formatting codes. The cost can be 0 (free) or other positive number. Once a player with valid permissions purchases a custom prefix, it is unlocked and can be applied at any time. Custom prefixes can be applied using the "/k prefix" command.
 
 ### Custom Chat Format
-The `core.chat.message` option in [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml) is used to define what player chat messages look like. The message string uses built-in placeholders for player names, kingdoms, etc. You can include anything you want in the message string within single-quotes ('). You may also include placeholders from other plugins using [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). The placeholders are:
+The `core.chat.message` option in [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml) is used to define what player chat messages look like. The message string uses built-in tags for player names, kingdoms, etc. You can include anything you want in the message string within single-quotes ('). You may also include placeholders from other plugins using [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). The built-in tags are (must be in all capital letters):
 * **%NAME%** - Player's name
 * **%TITLE%** - Player's [accomplishment prefix](https://github.com/Rumsfield/konquest/wiki/Accomplishments) title, can be empty
 * **%KINGDOM%** - Player's kingdom name
 * **%PREFIX%** - LuckPerms meta prefix
 * **%SUFFIX%** - LuckPerms meta suffix
-
-**The placeholders must be in all capital letters.**
+* **%C1%** - Primary relation color
+* **%C2%** - Secondary relation color
+* **%CW%** - Kingdom web color
