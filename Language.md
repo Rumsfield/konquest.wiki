@@ -2,7 +2,7 @@
 All messages, notices and errors in Konquest are defined in a language file. Language files are kept in the "lang" folder, where the default file is **english.yml**. Select which language file to use with the `language` option in **core.yml**.
 
 ## Editing included language files
-You can change the messages, labels and other menu descriptions of Konquest by editing the **english.yml** file directly. All messages must by enclosed in quotation marks. Some messages contain placeholder markers (`%s`) that get replaced with things like kingdom names, player names or other information. Messages cannot add or remove any `%s` after edits. For example, given an original message:
+You can change the messages, labels and other menu descriptions of Konquest by editing the **english.yml** file directly. All messages must by enclosed in quotation marks. Some messages contain placeholder markers (`%s`) that get replaced with things like kingdom names, player names or other information. You can include color codes in messages, like the default &# codes or hex #FFFFFF codes. Messages cannot add or remove any `%s` after edits. For example, given an original message:
 ```
 generic:
   notice:
