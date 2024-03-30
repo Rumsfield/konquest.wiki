@@ -10,6 +10,18 @@ This page covers all details about towns in Konquest. On this page...
 ## Overview
 A Town is an area of claimed land with a Monument in the game world. Players create new towns for their kingdom with the command `/k settle (name)`. Kingdoms start with a special town, called the Capital, that has extra immunity conditions. When the capital is captured, the [kingdom is removed](https://github.com/Rumsfield/konquest/wiki/Kingdoms#kingdom-conquering). When a town is captured, it changes ownership to the attacking player's kingdom, which then has access to all chests and containers within town land.
 
+Here is a summary of town features:
+* Claim 16x16 block chunks of land in the game world.
+* Protection from monsters and container access by other players.
+* Captured by other kingdoms when critical blocks are broken in the Monument.
+* Travel (teleport) to any town in your kingdom.
+* Manage which players can join your towns as residents, and where they can build.
+* Each town has options to control different behavior, like allowing players to use redstone or making iron golems attack enemies.
+* Each town has upgrades to add buffs like extra health or blocking all TNT damage.
+* Add armor to a town to cancel a limited number of block breaks.
+* Add shields to a town to cancel all block breaks for a limited amount of time.
+* Set a trade specialization to make some villager professions give discounted trades.
+
 ## Town Features
 The main purpose of towns is to claim chunks of land in the world, which protect access to chests and containers, among other things. Players claim more land for the nearest town with the command `/k claim`. If `core.towns.allow_unclaim: true`, the town lord can unclaim chunks of land from a town with command `/k unclaim`.
 
@@ -36,6 +48,24 @@ There is a town option to make a town either open or closed. By default, new tow
 | --- | --- | --- | --- | --- |
 Open | All kingdom members | All kingdom members | All kingdom members | All kingdom, trade, allied members
 Closed | Only residents | Only residents | Only residents | All kingdom, trade, allied members 
+
+### Town Protections
+Inside of claimed town land, a few things are protected against any players that are not residents.
+* Cannot open containers like chests, furnaces, etc.
+* Cannot interact or damage animal mobs, unless the animal is tamed and owned by the player.
+* Monster mobs do not spawn (see [MOBS property flag](https://github.com/Rumsfield/konquest/wiki/Properties)).
+* Restricts which players can break and place blocks based on [Diplomacy](https://github.com/Rumsfield/konquest/wiki/Kingdoms#diplomacy):
+  * When the town is open, all kingdom members are allowed.
+  * When the town is closed, only kingdom members that are residents are allowed.
+  * Players in enemy kingdoms (war) are allowed.
+  * Players in allied kingdoms (alliance) are allowed in towns with option [Allied Building](https://github.com/Rumsfield/konquest/wiki/Towns#town-options) set to true.
+  * Players in other kingdoms (trade, peace) are not allowed.
+* Liquids (water, lava, etc.) do not flow from outside of town land to the inside.
+* Cannot throw splash potions unless the player is a town kingdom member, or in an enemy kingdom.
+* Completely protected when either all kingdom members are offline, or the town has [Town Watch](https://github.com/Rumsfield/konquest/wiki/Town-Upgrades#town-watch) upgrade and enough town residents are offline:
+  * No block breaking or placing.
+  * No animal mob damage.
+  * Cannot use pistons outside of town land to push or pull blocks inside.
 
 ## Settling Towns
 Once a player is a member of a kingdom, they can create new towns with the `/k settle (name)` command. When the option `core.towns.settle_officer_only` is true, only the kingdom master and officers can settle new towns. Players can settle more than one town, but the cost increases for each town they settle (`core.favor.towns.cost_settle_increment`). There are constraints on the location for new towns, like ground flatness and distance from other towns. Towns must always be settled on the highest blocks of the chunk, and never underground or in caves. Towns cannot be created over water or lava, or in the Nether.
@@ -121,6 +151,7 @@ _Paper Icon, Lord_
 Every town has a set of options that each town lord can modify. Each option is either `true` or `false`, and clicking on the option icon changes it to the opposite value.
 | Option | Description | Default Value | Menu Icon |
 | --- | --- | --- | --- |
+Allied Building | Allied players can build | False | Brick Stairs
 Open | All kingdom members can build and use chests | False | Dark Oak Door
 Plot | Residents can only build and use chests in plots | False | Diamond Shovel
 Friendly Redstone | Kingdom members can use redstone switches and doors | True | Lever
