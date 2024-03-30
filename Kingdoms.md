@@ -134,14 +134,15 @@ When a kingdom is created, it must use an available [monument template](https://
 There are 4 diplomatic relationships: peace, war, trade and alliance. A kingdom officer or master can change relationships with any other (non-peaceful) kingdom. The default relation between kingdoms is peace. For an Admin kingdom, admins can set the relationships with other kingdoms and not promote any officers if they wish to keep the kingdom always at war, for instance.
 
 Here are the features of each relationship.
-| Relationship | Allow Town Capture | Allow PvP | Use Town Trade Specializations | Travel to Towns | Defensive Pact |
-| --- | --- | --- | --- | --- | --- |
-Peace    | No | No* | No | No | No
-War      | Yes | Yes | No | No | No
-Trade    | No | No | Yes | No | No
-Alliance | No | No | Yes | Yes | Yes*
+| Relationship | Allow Town Capture | Allow PvP | Use Town Trade Specializations | Travel to Towns | Defensive Pact | Build in Towns
+| --- | --- | --- | --- | --- | --- | --- |
+Peace    | No | No* | No | No | No | No
+War      | Yes | Yes | No | No | No | Yes
+Trade    | No | No | Yes | No | No | No
+Alliance | No | No | Yes | Yes | Yes* | Yes*
 * PvP during peace depends on core.yml option `core.kingdoms.allow_peaceful_pvp`
 * Allied defensive pact depends on core.yml option `core.kingdoms.ally_defense_pact`
+* Allied building in towns depends on both core.yml option `core.kingdoms.ally_build`, and each town's [Allied Building](https://github.com/Rumsfield/konquest/wiki/Towns#town-options) option.
 
 Kingdom officers and the master can change diplomacy relationships in the kingdom menu, with command `/k kingdom`, and click on the Golden Sword for Relationships. Then, choose the kingdom to change diplomacy. The kingdom's current status is displayed on the helmet on the left. The 4 relationship options are in the center:
 * War - TNT
