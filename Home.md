@@ -61,9 +61,11 @@ Soft Dependencies - Optional add-ons
 **When `online-mode` is changed after Konquest is installed and players have already joined, the [data storage files](https://github.com/Rumsfield/konquest/wiki/Configuration) become corrupted. You must then shut down the server and delete the plugins/Konquest folder. Upon server start, Konquest will create new default files.**
 
 ## Installing Updates
-1. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
-2. Run the server and then stop the server. Konquest should rename your original core.yml and upgrades.yml files to include the original version in the name. The plugin also saves new core.yml and upgrades.yml files with current default values.
-3. Edit the new core.yml and upgrades.yml configuration files to your liking.
+1. Stop the server.
+2. Replace the previous Konquest JAR file in the "plugins" folder with the newer version.
+3. Run the server and then stop the server. Konquest backs up your original core.yml and other config files to include the original version in the name. The plugin also saves new core.yml and other config files with your non-default values.
+4. Edit core.yml and other configuration files to your liking if there are new settings.
+5. Start the server.
 
 ### WARNING! Updating to version 0.11.0 requires extra review!
 Konquest version 0.11.0 changes a lot of features and internal data related to kingdoms. Konquest will attempt to migrate old data, but some things may break! **You MUST ensure that the server is still set up the way you want.** It is recommended to start fresh and move/remove your `plugins/Konquest` folder. The following will change when you update an existing server to 0.11.0:
