@@ -1,6 +1,17 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 1.4.2
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.4.2)
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+* Minor Features
+  * Players now can always interact with tamed animals that they own, as well as boats and minecarts without containers, in any town land.
+  * Added config option `core.kingdoms.ally_build` to enable kingdom allies to build in each other's towns.
+  * Added town option "Allied Building" (default false) to allow kingdom allies to build in the town (not including containers).
+
 ## 1.4.1
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.4.1)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4
