@@ -85,6 +85,7 @@ The `core.chat.message` and `core.chat.divider` options in [core.yml](https://gi
 * **%NAME%** - Player's name
 * **%TITLE%** - Player's [accomplishment prefix](https://github.com/Rumsfield/konquest/wiki/Accomplishments) title, can be empty
 * **%KINGDOM%** - Player's kingdom name
+* **%RANK%** - Player's kingdom role (master, officer, member)
 * **%PREFIX%** - LuckPerms meta prefix
 * **%SUFFIX%** - LuckPerms meta suffix
 * **%C1%** - Primary relation color
