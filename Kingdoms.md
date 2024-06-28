@@ -1,3 +1,5 @@
+> Updated for version 1.5.0
+
 This page covers all details about kingdoms in Konquest. On this page...
 1. [Overview](#overview)
 2. [Kingdom Types](#kingdom-types)
@@ -75,6 +77,8 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 ### Membership Restrictions
 Players cannot join a kingdom if it has more members than the smallest kingdom by an amount set by `core.kingdoms.max_player_diff` (set to 0 to disable). For example, if it's set to 4, then no kingdom will be able to have more than 4 members greater than any other kingdom. This feature allows the server to control the membership size of kingdoms by not letting a single kingdom grow too large relative to the others. This setting works best when players cannot create their own kingdoms (`core.kingdoms.create_admin_only: true`).
 
+In addition, players cannot join a kingdom if it has reached the maximum number of members, set by `core.kingdom.max_player_limit` (set to 0 to disable). This member limit applies to all kingdoms in the server.
+
 ### Switching Kingdoms
 If `core.kingdoms.allow_exile_switch: false`, then players cannot change kingdoms after they join their first kingdom as a new barbarian player. They may only re-join their original kingdom after becoming a barbarian, and an admin would have to manually add them to another kingdom. This setting is intended for servers where players must choose a fixed admin kingdom and stick with it.
 
@@ -117,6 +121,7 @@ Change diplomatic relations with other kingdoms | Yes | Yes | `/k kingdom menu` 
 Respond to requests by other players to join | Yes | Yes | `/k kingdom menu` | Glass Bottle
 Promote and demote kingdom officers | No | Yes | `/k kingdom menu` | Diamond/Leather Horse Armor
 Transfer master to another member/officer | No | Yes | `/k kingdom menu` | Elytra
+Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom menu` | TNT
 Change to open (anyone can join) or closed (requires invite) | No | Yes | `/k kingdom menu` | Iron Door
 Change the kingdom's monument template | No | Yes | `/k kingdom menu` | Anvil
 Disband the kingdom and remove all towns | No | Yes | `/k kingdom menu` | Creeper Head
@@ -124,6 +129,9 @@ Disband the kingdom and remove all towns | No | Yes | `/k kingdom menu` | Creepe
 When the player is only a member, only the first menu row is visible. When the player is an officer, the first two rows are visible. When the player is the kingdom master, all 3 rows are visible.
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/8ec52f08-7cfd-4b80-8629-8286264c93bb)
+
+### Destroying Towns in the Kingdom
+When the core.yml option `core.towns.allow_destroy_master` is true, the kingdom master can choose to destroy and remove any town in their kingdom, even if they are not a resident of the town. This allows players to remove towns from their kingdom, which is useful when there is a town limit. When a town is destroyed, the monument structure and all land claims are removed. No blocks outside of the monument are modified, so a new town could be settled in its place.
 
 ### Monument Template
 When a kingdom is created, it must use an available [monument template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates). The kingdom master can later change the template in the kingdom menu, shown below. Changing the template costs favor. The kingdom capital and all towns have a Monument structure that is copied from the template. Changing the template will update the Monument in the capital and all towns of the kingdom.
