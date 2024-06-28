@@ -23,6 +23,7 @@
 * [:wrench: Configuration](https://github.com/Rumsfield/konquest/wiki/Configuration)
   * [:star: Core](https://github.com/Rumsfield/konquest/wiki/Core)
   * [:alien: Language](https://github.com/Rumsfield/konquest/wiki/Language)
+  * [:memo: Examples](https://github.com/Rumsfield/konquest/wiki/Example-Cases)
 * [:construction_worker: Setup](https://github.com/Rumsfield/konquest/wiki/Setup)
   * [:church: Sanctuaries](https://github.com/Rumsfield/konquest/wiki/Sanctuaries)
   * [:statue_of_liberty: Monument Templates](https://github.com/Rumsfield/konquest/wiki/Monument-Templates)
