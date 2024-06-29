@@ -112,7 +112,7 @@ Display the player's own stats book. The pages detail each stat and stat categor
 * /k stats
 
 ### Town
-Manages towns which the player has access to. Also lets players join and leave towns as residents. Uses:
+Manages towns/capitals which the player has access to. Also lets players join and leave towns as residents. Uses:
 * /k town [menu] - Opens the general town menu, where you can join towns, leave towns, respond to town invites, list all towns, and open town management menus.
 * /k town invites - List towns that have invited you to join as a resident.
 * /k town requests - List towns that you can manage which have requests by other players to join them.
@@ -120,46 +120,17 @@ Manages towns which the player has access to. Also lets players join and leave t
 * /k town leave (town) - Leave a town and stop being a resident.
 * /k town lord (town) - Claim lordship of an abandoned town.
 * /k town manage (town) ... - Manage a town as a lord or knight, see details below.
-  * /k town manage (town) [menu]
-  * /k town manage (town) plots
-  * /k town manage (town) destroy
-  * /k town manage (town) rename (name)
-  * /k town manage (town) upgrade [(name)]
-  * /k town manage (town) shield [(name)]
-  * /k town manage (town) armor [(name)]
-  * /k town manage (town) specialize [(name)]
-  * /k town manage (town) option (name) [true|false]
-  * /k town manage (town) requests [(player)] accept|deny
-  * /k town manage (town) resident invite|kick|promote|demote|lord (player)
-
-
-* **/k town**: Opens the general town membership menu, where you can:
-  * Join other towns in your kingdom
-  * Leave towns in your kingdom
-  * Respond to invites to join towns in your kingdom
-  * View your towns that have pending join requests from other players
-  * List towns in your kingdom
-* **/k town (town)** or **/k town (town) menu**: Opens the town management menu for a specific town that you have access to, where you can:
-  * Respond to player requests to join your town (knights/lord only)
-  * Manage town plots (knights/lord only)
-  * Purchase Town Shields to protect your town for a limited time (knights/lord only)
-  * Purchase Town Armor to protect your town for a limited number of block breaks (knights/lord only)
-  * Promote town residents to knights (lord only)
-  * Demote town knights to residents (lord only)
-  * Transfer town lord to another resident (lord only)
-  * Change town options (lord only)
-    * Open - Make a Town open, where any Kingdom member may join
-    * Plot - Allow residents to only build within plots
-    * Friendly Redstone - Allow non-resident kingdom members to use redstone switches and doors
-    * Enemy Redstone - Allow enemy kingdom members to use redstone switches and doors
-  * Purchase Town Upgrades (lord only)
-  * Purchase a Town Specialization to grant villager trade discounts for a single profession (lord only)
-* **/k town (town) join**: Request to join a town in your kingdom.
-* **/k town (town) leave**: Leave a town and stop being a resident.
-* **/k town (town) invite (player)**: Invite a Kingdom member to become a Resident of the Town. The other player must accept. (knights/lord only)
-* **/k town (town) kick (player)**: Kick a Resident from the Town. (knights/lord only)
-* **/k town (town) lord**: Claim Lordship of a town if it is partially or fully abandoned.
-* **/k town (town) rename (name)**: Changes the name of the Town. (lord only)
+  * /k town manage (town) [menu] - Opens the town management menu for a specific town that you have access to.
+  * /k town manage (town) plots - Opens the town plots menu to manage plots for town residents.
+  * /k town manage (town) destroy - Deletes the town and all land claims.
+  * /k town manage (town) rename (name) - Gives the town a new name. Cannot rename the capital.
+  * /k town manage (town) upgrade [(name)] - Display available town upgrades, or apply new upgrades by name.
+  * /k town manage (town) shield [(name)] - Display the current remaining shield time, or apply new shields.
+  * /k town manage (town) armor [(name)] - Display the current remaining armor blocks, or apply new armor.
+  * /k town manage (town) specialize [(name)] - Display the current trade specialization, or apply a new specialization.
+  * /k town manage (town) option (name) [true|false] - Show the current value of a town option, or set a new value.
+  * /k town manage (town) requests [(player)] accept|deny - Show player join requests, or accept/deny a specific player's request to join the town.
+  * /k town manage (town) resident invite|kick|promote|demote|lord (player) - Manage town residents by inviting new players, kicking existing residents, promoting/demoting town knights, and giving town lord to another resident.
 
 ### Travel
 Teleport to the given Town, Kingdom Capital, Sanctuary, or your own Kingdom's capital, or to your bed respawn home, or to your Barbarian Camp, or to a random Wild location near the center of the world. Uses:
@@ -174,6 +145,8 @@ Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk
 * /k unclaim radius (value)
 
 ## Admin Commands
+** Needs to be updated still **
+
 ### **/k admin bypass**
 Toggle admin bypass mode on/off, which allows the player to ignore certain plugin protections like block edits in capital territory.
 
