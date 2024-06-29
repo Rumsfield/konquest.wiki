@@ -237,7 +237,7 @@ Manage any town or capital. Uses:
 
 ### Admin Travel
 Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. You may have to be in admin bypass mode before using this command to travel into territories with blocked entry. Uses:
-**/k admin travel town|kingdom|camp|ruin|sanctuary|monument (name)**
+* **/k admin travel town|kingdom|camp|ruin|sanctuary|monument (name)**
 
 ### Admin Unclaim
 Unclaim a chunk for the nearest territory. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k admin unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k admin unclaim auto" to unclaim chunks as you move.
