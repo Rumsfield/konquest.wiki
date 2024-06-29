@@ -92,4 +92,6 @@ The `core.chat.message` and `core.chat.divider` options in [core.yml](https://gi
 * **%C2%** - Secondary relation color
 * **%CW%** - Kingdom web color
 
+When core.yml option `core.chat.always_show_title` is true, the player's prefix title **%TITLE%** will always show in their chat message. When the option is false, the player may choose to turn off their prefix title with the `/k prefix` command, so that their chat messages may not show any title.
+
 To disable all chat formatting by Konquest, set option `core.chat.enable_format: false`. This will allow other plugins to modify chat messages. When Konquest formats chat, it cancels the player chat event and sends different colored messages to each player, depending on their relationship to the sender. You can modify the priority that Konquest listens to the chat event with option `core.chat.priorty`. When priority is HIGH or HIGHEST, Konquest acts last so other plugins have a chance to modify the chat message. When priority is LOW or LOWEST, Konquest acts first so other plugins cannot modify the chat message.
