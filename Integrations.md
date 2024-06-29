@@ -1,7 +1,13 @@
-> Updated for 1.2.0
+> Updated for 1.5.0
 
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
+
+## EssentialsX
+[EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) provides many useful commands and economy features to the server. Konquest integrates with EssentialsX by controlling where players can set their homes, and where they can teleport using EssentialsX commands. The Konquest core.yml configuration file has the following options:
+* `core.integration.essentialsx` - When true, players can only set homes inside of friendly town and capital territory of their kingdom.
+* `core.integration.essentialsx_options.enable_wild_homes` - When true, players can also set homes in the wild.
+* `core.integration.essentialsx_options.enable_teleport_protection` - When true, players cannot use EssentialsX teleport commands to teleport into or out of enemy territory, as well as no teleporting when combat tagged.
 
 ## WorldGuard
 [WorldGuard](https://dev.bukkit.org/projects/worldguard) allows players to define regions in the game world with different flag settings. **Note that WorldGuard also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit) as a dependency.** Konquest can integrate with WorldGuard (`core.integration.worldguard`) to provide custom flags that can be set to control how players claim land and travel in WorldGuard regions.
