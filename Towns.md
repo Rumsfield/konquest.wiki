@@ -1,3 +1,5 @@
+> Updated for version 1.5.0
+
 This page covers all details about towns in Konquest. On this page...
 1. [Overview](#overview)
 2. [Town Features](#town-features)
@@ -102,6 +104,9 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/936e7aed-f0b9-4470-8339-5144eaebc151)
 
+### Residency Restrictions
+Players cannot join a town as a resident if it has reached the maximum number of residents, set by `core.town.max_resident_limit` (set to 0 to disable). This resident limit applies to all towns and capitals in the server. When the option is set to 0 in core.yml, there is no limit for how many players can join a town.
+
 ### Abandoned Towns
 When a town has no lord, either because they left or got pruned while offline, it is considered abandoned. Players can use the command `/k town (name) lord` to take over as the new town lord. There are some restrictions on which players can do this:
 * When the town has knights, only the knights may take over as lord.
@@ -122,6 +127,7 @@ Add shields | Yes | Yes | `/k town (name) menu` | Shield
 Add armor | Yes | Yes | `/k town (name) menu` | Diamond Chestplate
 Promote and demote town knights | No | Yes | `/k town (name) menu` | Diamond/Leather Horse Armor
 Transfer lord to another resident/knight | No | Yes | `/k town (name) menu` | Elytra
+Destroy the town and remove its land claims | No | Yes | `/k town (name) menu` | TNT
 Add upgrades | No | Yes | `/k town (name) menu` | Golden Apple
 Manage options | No | Yes | `/k town (name) menu` | Paper
 Change specialization | No | Yes | `/k town (name) menu` | Emerald
@@ -129,6 +135,9 @@ Change specialization | No | Yes | `/k town (name) menu` | Emerald
 Only the town lord and knights can use the Town Management Menu, by specifying a town name in the command `/k town (name)` or `/k town (name) menu`. When the player is a knight, only the first row are visible (knight management icons). When the player is the town lord, both rows are visible (knight and master management icons).
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/bbddae37-6007-46ab-8b8a-29bbe4e9c736)
+
+### Destroying a Town
+When the core.yml option `core.towns.allow_destroy_lord` is true, any town lord can choose to destroy and remove their towns, except for the kingdom capital. This allows players to remove towns from their kingdom, which is useful when there is a town limit. When a town is destroyed, the monument structure and all land claims are removed. No blocks outside of the monument are modified, so a new town could be settled in its place. **Note that the kingdom capital cannot be destroyed in this way.**
 
 ### Town Plots
 _Grass Block Icon, Knights & Lord_
