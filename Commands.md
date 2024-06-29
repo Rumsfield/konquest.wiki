@@ -1,7 +1,5 @@
 > Updated for version 1.5.0
 
-### ⚠️ Update in progress
-
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
 
