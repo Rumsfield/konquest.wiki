@@ -55,3 +55,9 @@ This table shows the default item drops for monument loot chests. Konquest will 
 | Projectile Protection | 1 | 2 |
 | Sweeping Edge | 1 | 2 |
 | Thorns | 1 | 2 |
+
+## Specifying Potions
+In the loot.yml file, you can put any potion into the loot table. The name of the potion must match the [PotionType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) name for the API version of your server. For example, to put a Fire Resistance potion into the loot table, use the name `FIRE_RESISTANCE`.
+
+## Specifying Enchanted Books
+In the loot.yml file, you can put enchanted books into the loot table. The name of the enchantment must match the [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) name for the API version of your server. For example, in a Minecraft 1.21 server, you would specify `AQUA_AFFINITY` for an enchanted book with Aqua Affinity. However in a 1.19.4 server, you would specify `WATER_WORKER`. Although, you can use newer enchantment names from the latest API, and Konquest will attempt to match the names to the appropriate version.
