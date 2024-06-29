@@ -1,4 +1,4 @@
-> Updated for version 1.4.0
+> Updated for version 1.5.0
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
@@ -94,7 +94,6 @@ konquest.admin.claim| Claim land chunks | OP
 konquest.admin.flag| Set kingdom flags | OP
 konquest.admin.help| Display the admin help message | OP
 konquest.admin.kingdom| Manage player and server Kingdoms | OP
-konquest.admin.list| Display all Kingdoms or Towns of a Kingdom | OP
 konquest.admin.monument| Creates, removes or shows the Monument Template for a Kingdom | OP
 konquest.admin.reload| Reloads configuration files | OP
 konquest.admin.ruin| Manage a Ruin territory | OP
