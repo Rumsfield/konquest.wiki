@@ -1,5 +1,7 @@
 > Updated for version 1.5.0
 
+### ⚠️ Update in progress
+
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
 
@@ -92,22 +94,45 @@ Apply prefix titles to the in-chat player name, unlocked from different stat lev
 Display the tutorial quest log book. Uses:
 * /k quest
 
-### **/k score [(player)|all]**
+### Score
 Displays an inventory GUI menu with pages detailing the player's Kingdom score, player score, stats and Kingdom leaderboard. Use no arguments to display the score menu for yourself. Use "/k score all" to print a summary of all Kingdom scores in chat. Uses:
 * /k score [all] - Display a summary of all Kingdom scores in chat
 * /k score (player) - Show the Score GUI menu of a specific player.
 
-### **/k settle (name)**
-Settle a new Town with the given name. Spawns the Kingdom's Monument Template in the chunk where the player is located.
+### Settle
+Settle a new Town with the given name. Spawns the Kingdom's Monument Template in the chunk where the player is located. Uses:
+* /k settle (name)
 
-### **/k spy**
-Generate an unexplored map centered on the nearest enemy Town. This may cost Favor.
+### Spy
+Generate an unexplored map centered on the nearest enemy Town. This may cost Favor. Uses:
+* /k spy
 
-### **/k stats**
-Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock.
+### Stats
+Display the player's own stats book. The pages detail each stat and stat category, with unlocked prefix titles and progression towards the next title to unlock. Uses:
+* /k stats
 
-### **/k town [(town)] [menu|join|leave|invite|kick|lord|rename] [(name)]**
-Manages towns which the player has access to.
+### Town
+Manages towns which the player has access to. Also lets players join and leave towns as residents. Uses:
+* /k town [menu] - Opens the general town menu, where you can join towns, leave towns, respond to town invites, list all towns, and open town management menus.
+* /k town invites - List towns that have invited you to join as a resident.
+* /k town requests - List towns that you can manage which have requests by other players to join them.
+* /k town join (town) - Request to join a town as a resident.
+* /k town leave (town) - Leave a town and stop being a resident.
+* /k town lord (town) - Claim lordship of an abandoned town.
+* /k town manage (town) ... - Manage a town as a lord or knight, see details below.
+  * /k town manage (town) [menu]
+  * /k town manage (town) plots
+  * /k town manage (town) destroy
+  * /k town manage (town) rename (name)
+  * /k town manage (town) upgrade [(name)]
+  * /k town manage (town) shield [(name)]
+  * /k town manage (town) armor [(name)]
+  * /k town manage (town) specialize [(name)]
+  * /k town manage (town) option (name) [true|false]
+  * /k town manage (town) requests [(player)] accept|deny
+  * /k town manage (town) resident invite|kick|promote|demote|lord (player)
+
+
 * **/k town**: Opens the general town membership menu, where you can:
   * Join other towns in your kingdom
   * Leave towns in your kingdom
@@ -136,11 +161,17 @@ Manages towns which the player has access to.
 * **/k town (town) lord**: Claim Lordship of a town if it is partially or fully abandoned.
 * **/k town (town) rename (name)**: Changes the name of the Town. (lord only)
 
-### **/k travel (town)|(kingdom)|(sanctuary)|capital|home|wild|camp**
-Teleport to the given Town, Kingdom Capital, Sanctuary, or your own Kingdom's capital, or to your bed respawn home, or to your Barbarian Camp, or to a random Wild location near the center of the world.
+### Travel
+Teleport to the given Town, Kingdom Capital, Sanctuary, or your own Kingdom's capital, or to your bed respawn home, or to your Barbarian Camp, or to a random Wild location near the center of the world. Uses:
+* /k travel town (name) - Travel to a town's monument.
+* /k travel kingdom (name) - Travel to a kingdom's capital monument.
+* /k travel sanctuary (name) - Travel to a sanctuary.
+* /k travel capital|home|camp|wild - Travel to your own capital, your bed respawn location, your barbarian camp, or a random wild location.
 
-### **/k unclaim [radius|auto] [(value)]**
-Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k unclaim auto" to unclaim chunks as you move through the town. Only town lords can use this command on their own towns.
+### Unclaim
+Unclaim a chunk for the current Town. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k unclaim auto" to unclaim chunks as you move through the town. Only town lords can use this command on their own towns. Uses:
+* /k unclaim [auto]
+* /k unclaim radius (value)
 
 ## Admin Commands
 ### **/k admin bypass**
