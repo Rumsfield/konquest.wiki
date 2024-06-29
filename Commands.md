@@ -1,75 +1,101 @@
-> Updated for version 1.2.0
+> Updated for version 1.5.0
 
 # Konquest Commands
-Below are all commands and their usage for Konquest. Every command begins with /k <command>. Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
+Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
 
 ## Console Commands
-### **konquest reload**
-Reloads plugin configuration files and updates the plugin with their current settings.
+These commands can only be used in the server console command line. Console commands do not have a forward slash "/".
+
+### Reload
+Reloads plugin configuration files and updates the plugin with their current settings. **NEVER use the "/reload" command!** Uses:
+* k reload
+
+### Save
+Saves all plugin data files. Uses:
+* k save
+
+### Version
+Displays version information about Konquest. Uses:
+* k version
 
 ## Player Commands
-### **/k**
-Displays an inventory GUI menu for every command, and a page with tips about Konquest.
+All commands can begin with "/k" or "/konquest".
 
-### **/k border**
-Toggle border particles on or off.
+### Konquest
+Displays an inventory GUI menu for every command, and a page with tips about Konquest. Uses:
+* /k
+* /konquest
 
-### **/k chat**
-Switch between global and Kingdom-only chat. While in Kingdom-only chat mode, your chat messages can only be seen by your fellow kingdom members. Kingdom chat is formatted in italics.
+### Border
+Toggle border particles on or off. Uses:
+* /k border [on|off]
 
-### **/k claim [radius|auto] [(value)]**
-Claim a chunk for the adjacent Town. Use no arguments to claim only the chunk in which the player’s standing. Use "/k claim radius (value)" to claim a region of chunks centered around the player. Use "/k claim auto" to claim chunks as you move through the wild.
+### Chat
+Switch between global and Kingdom-only chat. While in Kingdom-only chat mode, your chat messages can only be seen by your fellow kingdom members. Kingdom chat is formatted in italics. Uses:
+* /k chat [global|kingdom]
 
-### **/k favor**
-Display your current amount of Favor. Also displays the various costs of Konquest commands.
+### Claim
+Claim a chunk for the adjacent Town. Use no arguments to claim only the chunk in which the player’s standing. Use "/k claim radius (value)" to claim a region of chunks centered around the player. Use "/k claim auto" to claim chunks as you move through the wild. Uses:
+* /k claim [radius|auto] [(value)]
 
-### **/k fly**
-Enables flight. You must be in survival mode, and inside friendly territory. If you leave your kingdom land, the flying will be disabled and you will be teleported to the ground.
+### Favor
+Display your current amount of Favor. The server economy's currency is referred to as Favor by Konquest. Also displays the various costs of Konquest commands. Uses:
+* /k favor
 
-### **/k help [(page)]**
-Prints all commands, arguments and descriptions into chat.
+### Fly
+Enables flight. You must be in survival mode, and inside friendly territory. If you leave your kingdom land, the flying will be disabled and you will be teleported to the ground. Uses:
+* /k fly
 
-### **/k info [player|kingdom|capital|town|ruin|sanctuary <name>]**
-Display info about different things. Use no argument for info on your own Kingdom. Else provide the category of info and the name of the target.
+### Help
+Prints all commands, arguments and descriptions into chat. Specify a command name to get more detailed usage information. Uses:
+* /k help [(page)]
+* /k help (command) [(page)] - Display detailed help for a specific command.
 
-### **/k kingdom [menu|create|join|exile|invite|kick|rename|templates|webcolor] [(template)] [(name)]**
-Manage a kingdom.
-* **/k kingdom** or **/k kingdom menu**: Opens the kingdom management menu, where you can:
-  * Join other kingdoms
-  * Exile from your current kingdom to become a barbarian
-  * Respond to invites to join other kingdoms
-  * List all kingdoms in the server
-  * Manage your kingdom's diplomatic relationships with other kingdoms (officers/master only)
-  * Respond to player requests to join your kingdom (officers/master only)
-  * Promote kingdom members to officers (master only)
-  * Demote kingdom officers to members (master only)
-  * Transfer kingdom master to another member (master only)
-  * Change your kingdom to open (anyone can join) or closed (requires invite) (master only)
-  * Change your kingdom's monument template (master only)
-  * Disband your kingdom and remove all towns (master only)
-* **/k kingdom create (template) (name)**: Create a new kingdom using a monument template
-* **/k kingdom join (name)**: Request to join another kingdom
-* **/k kingdom exile**: Leave your current kingdom to become a barbarian
-* **/k kingdom invite (name)**: Invites a player to join your kingdom
-* **/k kingdom kick (name)**: Removes a player from your kingdom
-* **/k kingdom rename (name)**: Changes the name of your kingdom
-* **/k kingdom templates**: Lists all monument templates in a GUI menu
-* **/k kingdom webcolor (color)**: Display current web map color when color is omitted, set new color when provided.
+### Info
+Display info about different things. Use no argument for info on your own Kingdom. Else provide the category of info and the name of the target. Uses:
+* /k info [player|kingdom|capital|town|sanctuary|ruin] [(name)]
 
-### **/k list [kingdom|town|ruin|sanctuary] [(page)]**
-List all territories of a given type.
+### Kingdom
+Create, join, or manage a kingdom. Uses:
+* /k kingdom [menu] - Opens the kingdom GUI menu for managing a kingdom, with the same options as the below commands.
+* /k kingdom create (template) (name) - Create a new kingdom using a monument template.
+* /k kingdom join (kingdom) - Request to join another kingdom.
+* /k kingdom invites - View pending invitations for you to join other kingdoms.
+* /k kingdom exile - Leave your current kingdom to become a barbarian.
+* /k kingdom templates - Lists all monument templates in a GUI menu.
+* /k kingdom manage ... - Manage your kingdom as an officer or master. See details below.
+  * /k kingdom manage disband - Delete your kingdom (master only).
+  * /k kingdom manage destroy (town) - Delete a town in your kingdom (master only).
+  * /k kingdom manage rename (name) - Give your kingdom a new name (master only).
+  * /k kingdom manage webcolor [(color)] - Show the current color used on web maps, or set a new color (master only).
+  * /k kingdom manage template [(name)] - Show the current monument template, or set a new one (master only).
+  * /k kingdom manage access open|closed - Set join access to open (anyone can join) or closed (invites required) (master only).
+  * /k kingdom manage diplomacy (kingdom) [(relation)] - Show the current diplomacy relationship with another kingdom, or request a new one (officer or master).
+  * /k kingdom manage requests [player] accept|deny - Show all player requests to join, or accept/deny a specific player's request (officer or master).
+  * /k kingdom manage member invite|kick|promote|demote|master (player) - Manage kingdom members by inviting players to join, kicking members from the kingdom, promoting or demoting officers, or giving kingdom master to another member (officer or master).
 
-### **/k map [far|auto]**
-Display a map in chat of chunks surrounding the player. Use no arguments to display a map of 9x9 chunks. Use "/k map far" to display a map of 19x19 chunks. Use "/k map auto" to display a 9x9 map every time you enter a new chunk (toggle on/off).
+### List
+List all occurrences of a given category. Uses:
+* /k list [kingdom|town|camp|sanctuary|ruin|template] [(page)]
 
-### **/k prefix**
-Apply prefix titles to the in-chat player name, unlocked from different stat levels. Opens a GUI menu to select from unlocked prefix titles, or choose to disable your prefix.
+### Map
+Display a map in chat of chunks surrounding the player. Use no arguments to display a map of 9x9 chunks. Use "/k map far" to display a map of 19x19 chunks. Use "/k map auto" to display a 9x9 map every time you enter a new chunk (toggle on/off). Uses:
+* /k map [far|auto]
 
-### **/k quest**
-Display the tutorial quest log book.
+### Prefix
+Apply prefix titles to the in-chat player name, unlocked from different stat levels. Opens a GUI menu to select from unlocked prefix titles, or choose to disable your prefix. Uses:
+* /k prefix [menu] - Opens the Prefix GUI menu to choose or disable a prefix title.
+* /k prefix clear - Disables your prefix title.
+* /k prefix set (title) - Choose a new unlocked prefix title.
+
+### Quest
+Display the tutorial quest log book. Uses:
+* /k quest
 
 ### **/k score [(player)|all]**
-Displays an inventory GUI menu with pages detailing the player's Kingdom score, player score, stats and Kingdom leaderboard. Use no arguments to display the score menu for yourself. Use "/k score all" to print a summary of all Kingdom scores in chat.
+Displays an inventory GUI menu with pages detailing the player's Kingdom score, player score, stats and Kingdom leaderboard. Use no arguments to display the score menu for yourself. Use "/k score all" to print a summary of all Kingdom scores in chat. Uses:
+* /k score [all] - Display a summary of all Kingdom scores in chat
+* /k score (player) - Show the Score GUI menu of a specific player.
 
 ### **/k settle (name)**
 Settle a new Town with the given name. Spawns the Kingdom's Monument Template in the chunk where the player is located.
