@@ -1,4 +1,4 @@
-> Updated for version 1.4.0
+> Updated for version 1.5.0
 # Konquest Placeholders
 Konquest acts as a Placeholders Expansion with the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. This page lists all available placeholders in Konquest. You must include the PlaceholderAPI plugin JAR in your server's plugins folder to use these placeholders.
 
@@ -32,6 +32,7 @@ Example hologram:
 %konquest_land% | Player's current location territory name
 %konquest_lordships% | Number of player's lordships
 %konquest_prefix% | Player's current accomplishment prefix
+%konquest_rank% | Player's current kingdom role (master, officer, member)
 %konquest_residencies% | Number of player's total residencies, including lordships
 %konquest_score% | Player's score value
 %konquest_territory% | Player's current location territory type [WILD,CAPITAL,TOWN,CAMP,RUIN,NEUTRAL,OTHER]
