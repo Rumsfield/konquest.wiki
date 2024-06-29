@@ -174,63 +174,73 @@ Prints all admin commands, arguments and descriptions into chat. Specify a comma
 * **/k admin help [(page)]** - Display general command help.
 * **/k admin help (command) [(page)]** - Display detailed help for a specific command.
 
-### ⚠️ Updating Work In Progress...
+### Admin Kingdom
+Manage any kingdom as an admin. Uses:
+* **/k admin kingdom menu (kingdom)** - Opens the Kingdom GUI menu in admin mode to manage the specified kingdom.
+* **/k admin kingdom create (template) (name)** - Create a new Admin Kingdom using a monument template.
+* **/k admin kingdom remove (kingdom)** - Remove the kingdom and all towns that belong to it.
+* **/k admin kingdom exile (player)** - Remove a player from their kingdom and turns them into a barbarian, as if they are new to the server.
+* **/k admin kingdom rename (kingdom) (name)** - Change the name of a kingdom.
+* **/k admin kingdom access (kingdom) open|closed** - Change a kingdom's join access to open (anyone can join) or closed (joining requires invite).
+* **/k admin kingdom type (kingdom) admin|player** - Change a kingdom's type to admin (no master, managed by admins) or player (players manage the kingdom).
+* **/k admin kingdom template (kingdom) [(monument)]** - Display or change a kingdom's monument template, and update all of the towns to use the new monument.
+* **/k admin kingdom webcolor (kingdom) [(color)]** - Display or change a kingdom's color shown on web maps. Can use "&" color codes or hex codes, or default color names.
+* **/k admin kingdom diplomacy (kingdom1) (kingdom2) [(relation)]** - Display or set the diplomatic relation (war, peace, trade, alliance) between two kingdoms.
+* **/k admin kingdom member (kingdom) add|kick|promote|demote|master (player)** - Manage the members of a kingdom.
 
-### **/k admin kingdom menu|create|destroy|add|kick|rename|admin|webcolor (kingdom) [(name)]**
-Manage any kingdom, similar to the regular command "/k kingdom".
-* **/k admin kingdom menu (kingdom)**: Opens the kingdom management menu, identical to the regular command
-* **/k admin kingdom create (kingdom) (template)**: Create a new Admin Kingdom using a monument template
-* **/k admin kingdom destroy (kingdom)**: Removes the kingdom and all towns that belong to it
-* **/k admin kingdom add (player)**: Forces a player to join a kingdom
-* **/k admin kingdom kick (player)**: Removes a player from a kingdom
-* **/k admin kingdom rename (name)**: Changes the name of a kingdom
-* **/k admin kingdom admin (kingdom)**: Switches a kingdom between being an Admin Kingdom and a regular kingdom
-* **/k admin kingdom webcolor (color)**: Display current web map color when color is omitted, set new color when provided.
+### Admin Monument
+Manage monument templates inside of Sanctuary territories. Uses:
+* **/k admin monument create (name) (cost)** - Begins the process to create a new monument template using the given name and cost.
+* **/k admin monument reset (monument) (cost)** - Resets the given monument template without removing it, allowing you to re-define the cost and region corners.
+* **/k admin monument rename (monument) (name)** - Changes the name of a monument template.
+* **/k admin monument remove|show|status (monument)** - Delete a monument template, or show the outline in colored particles of a monument template, or display detailed status in shat about a monument template.
 
-### **/k admin monument create|remove|reset|show|status (name) [(cost)]**
-Manage monument templates inside of Sanctuary territories.
-* **/k admin monument create (name) (cost)**: Begins the process to create a new monument template using the given name and cost
-* **/k admin monument remove (name)**: Removes the given monument template by name
-* **/k admin monument reset (name) (cost)**: Resets the given monument template without removing it, allowing you to re-define the cost and region corners
-* **/k admin monument show (name)**: Outlines an existing monument template in green particles for a limited duration of time
-* **/k admin monument status (name)**: Prints details in chat about the given monument template
+### Admin Reload
+Reloads plugin configuration files and updates the plugin with their current settings. Uses:
+* **/k admin reload**
 
-### **/k admin reload**
-Reloads plugin configuration files and updates the plugin with their current settings.
+### Admin Ruin
+Manage Ruin territories in any world. Create, remove, rename or reset Ruins by name, or set the Critical and Spawn block locations within a specific Ruin. Resetting a Ruin will re-generate all critical blocks, re-spawn all Ruin Golems, and makes it ready to be captured. Uses:
+* **/k admin ruin create (name)** - Create a new ruin territory.
+* **/k admin ruin rename (ruin) (name)** - Change the name of a ruin.
+* **/k admin ruin reset|remove|criticals|spawns (ruin)** - Manage a ruin.
 
-### **/k admin ruin create|remove|rename|reset|criticals|spawns [(ruin)] [(name)]**
-Manage Ruin territories in any world. Create, remove, rename or reset Ruins by name, or set the Critical and Spawn block locations within a specific Ruin. Resetting a Ruin will re-generate all critical blocks, re-spawn all Ruin Golems, and makes it ready to be captured.
+### Admin Sanctuary
+Manage Sanctuary territories in any world. Create, remove or rename Sanctuaries by name. Uses:
+* **/k admin sanctuary create (name)** - Create a new sanctuary territory.
+* **/k admin sanctuary rename (sanctuary) (name)** - Change the name of a sanctuary.
+* **/k admin sanctuary remove (sanctuary)** - Remove a sanctuary.
 
-### **/k admin sanctuary create|remove|rename (sanctuary) [(name)]**
-Manage Sanctuary territories in any world. Create, remove or rename Sanctuaries by name.
+### Admin Save
+Save all Kingdom and player data to file. Uses:
+* **/k admin save**
 
-### **/k admin save**
-Save all Kingdom and player data to file.
+### Admin Settravel
+Set the travel teleport location for the currently occupied territory to the player’s current location. Uses:
+* **/k admin settravel**
 
-### **/k admin settravel**
-Set the travel teleport location for the currently occupied territory to the player’s current location.
+### Admin Stat
+Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0. Uses:
+* **/k admin stat show|set|add|clear (player) (stat) [(value)]**
 
-### **/k admin stat (player) (stat) show|set|add|clear [(value)]**
-Manage an individual player's stats. Specify a player name and stat name, and then either show its current value, set it to a new value, add onto its current value, or clear it to 0.
+### Admin Town
+Manage any town or capital. Uses:
+* **/k admin town menu (town)** - Open the Town Management GUI menu in admin mode to manage the specified town or capital.
+* **/k admin town create (name) (kingdom)** - Create a new town for the specified kingdom at the player's current location. You must be standing on the ground.
+* **/k admin town remove (town) (kingdom)** - Delete a town in the specified kingdom. Removes the monument structure and all land claims.
+* **/k admin town rename (town) (name)** - Give a town a new name.
+* **/k admin town plots (town)** - Open the plot editor GUI menu to manage town plots.
+* **/k admin town specialize (town) [(profession)]** - Display or set a town trade specialization to the given villager profession.
+* **/k admin town upgrade (town) [(name)] (level)** - Display available upgrades, or set an upgrade level for the given town.
+* **/k admin town option (town) [(name)] [true|false]** - Display or set town options.
+* **/k admin town shield (town) [clear|set|add] (amount)** - Manage town shields by clearing time to zero, setting a new time, or adding time to existing shields.
+* **/k admin town armor (town) [clear|set|add] (amount)** - Manage town armor by clearing block count to zero, setting a new count, or adding blocks to existing armor.
+* **/k admin town resident (town) add|kick|promote|demote|lord (player)** - Manage town residents by adding or kicking players, promoting or demoting residents as knights, or giving lord to a player in the same kingdom as the town.
 
-### **/k admin town create|destroy|add|kick|lord|knight|rename|upgrade|shield|armor|plots|options|specialize (town) [(name)] [(arg)]**
-Manage any town using sub-commands.
-* **/k admin town create (town)**: Creates a new town at the players location without a lord
-* **/k admin town destroy (town)**: Removes a town and its monument from the world
-* **/k admin town add (town) (player)**: Forces a player to join the given town as a resident
-* **/k admin town kick (town) (player)**: Kicks a player from the given town
-* **/k admin town lord (town) (player)**: Forces a player to become the lord of the given town
-* **/k admin town knight (town) (player)**: Switches a player between being a knight or a resident of the given town
-* **/k admin town rename (town) (name)**: Renames a town to a new name
-* **/k admin town upgrade (town) (upgrade) (level)**: Sets a town's upgrade level, setting level to 0 effectively disables the upgrade
-* **/k admin town shield (town) clear|set|add (amount)**: Clear all shields, set a shield time amount, or add a shield time amount to a town
-* **/k admin town armor (town) clear|set|add (amount)**: Clear all armor, set an armor block amount, or add an armor block amount to a town
-* **/k admin town plots (town)**: Open the town plot menu to manage plots
-* **/k admin town options (town)**: Open the town options menu to manage options
-* **/k admin town specialize(town)**: Open the town specialization menu to select a villager profession specialization
+### Admin Travel
+Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. You may have to be in admin bypass mode before using this command to travel into territories with blocked entry. Uses:
+**/k admin travel town|kingdom|camp|ruin|sanctuary|monument (name)**
 
-### **/k admin travel (name)**
-Teleport to the given territory. Ignores Favor cost and allows travel to enemy Towns. May require admin bypass mode.
-
-### **/k admin unclaim [radius|auto] [(radius)]**
+### Admin Unclaim
 Unclaim a chunk for the nearest territory. Use no arguments to unclaim only the chunk in which the player’s standing. Use "/k admin unclaim radius (value)" to unclaim a region of chunks centered around the player. Use "/k admin unclaim auto" to unclaim chunks as you move.
+* **/k unclaim [radius|auto] [(value)]**
