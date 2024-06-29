@@ -1,4 +1,4 @@
-> Updated for version 1.4.0
+> Updated for version 1.5.0
 
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
