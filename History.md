@@ -1,6 +1,17 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 1.5.1
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.5.1)
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4, 1.20.6, 1.21
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+* Bug Fixes
+  * Updated compatibility support for all Minecraft versions between 1.16.5 and 1.21.
+  * Added plots sub-command to admin town command argument help.
+  * Fixed exception in console version command for Minecraft versions 1.20.6 and later.
+
 ## 1.5.0
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.5.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4, 1.20.6, 1.21
