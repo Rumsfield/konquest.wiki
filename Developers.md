@@ -9,7 +9,7 @@ Add these lines to the `dependencies` section of your POM:
     <dependency>
         <groupId>com.github.Rumsfield</groupId>
         <artifactId>konquest</artifactId>
-        <version>v1.5.0</version>
+        <version>v1.4.3</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -25,22 +25,30 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.Rumsfield:konquest:v1.5.0'
+    compileOnly'com.github.Rumsfield:konquest:v1.4.3'
 }
 ```
 
 **Kotlin DSL**
-```gradle.kts
+```gradle
 repositories {
-    maven("https://jitpack.io")
+    mavenCentral()
+    maven {
+        name = "jitpack"
+        url = "https://jitpack.io"
+    }
 }
 
 dependencies {
-    implementation("com.github.Rumsfield:konquest:v1.5.0")
+    compileOnly "com.github.Rumsfield:konquest:v1.4.3"
 }
 ```
 
 Refer to the [Javadoc](https://rumsfield.github.io/konquest/) for API details.
+
+## Example Plugin
+See this example plugin for how to use the API:
+https://github.com/Rumsfield/KonquestAddonExample
 
 ## Using the API
 In your plugin, get an instance of the KonquestAPI class to access the rest of the API methods. For example:
