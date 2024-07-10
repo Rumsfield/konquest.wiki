@@ -36,7 +36,7 @@ Admin | Admins, with `/k admin kingdom create` | No | Yes, promoted by admins | 
 Standard | Default | Yes | Yes | Yes | Yes
 Peaceful | Admins, with `/k admin flag` | No | No | No | No
 
-The type and behavior of a kingdom can be viewed in-game through the kingdom info menu, `/k info (kingdom)`. The paper icon for kingdom properties shows **Admin Kingdom** and **Peaceful** indicators.
+The type and behavior of a kingdom can be viewed in-game through the kingdom info menu, `/k info kingdom`. The paper icon for kingdom properties shows **Admin Kingdom** and **Peaceful** indicators.
 
 ![](https://github.com/Rumsfield/konquest-doc/assets/13357300/8f98695c-4e4a-42d3-b33e-c13ca321f665)
 
@@ -112,19 +112,20 @@ A kingdom's capital can be set up to prevent it from being captured. Use the com
 ## Management
 Kingdoms have the following management features:
 
-| Feature | Officer Access | Master Access | Command | Menu Icon |
+| Feature | Officer Access | Master Access | Command | Kingdom Menu Icon |
 | --- | --- | --- | --- | --- |
-Invite players to join and become members | Yes | Yes | `/k kingdom invite (player)`
-Kick members from the kingdom to exile them into Barbarians | Yes | Yes | `/k kingdom kick (player)`
-Rename the kingdom | No | Yes | `/k kingdom rename (name)`
-Change diplomatic relations with other kingdoms | Yes | Yes | `/k kingdom menu` | Gold Sword
-Respond to requests by other players to join | Yes | Yes | `/k kingdom menu` | Glass Bottle
-Promote and demote kingdom officers | No | Yes | `/k kingdom menu` | Diamond/Leather Horse Armor
-Transfer master to another member/officer | No | Yes | `/k kingdom menu` | Elytra
-Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom menu` | TNT
-Change to open (anyone can join) or closed (requires invite) | No | Yes | `/k kingdom menu` | Iron Door
-Change the kingdom's monument template | No | Yes | `/k kingdom menu` | Anvil
-Disband the kingdom and remove all towns | No | Yes | `/k kingdom menu` | Creeper Head
+Invite players to join and become members | Yes | Yes | `/k kingdom manage member invite (player)` | None
+Kick members from the kingdom to exile them into Barbarians | Yes | Yes | `/k kingdom manage member kick (player)` | None
+Rename the kingdom | No | Yes | `/k kingdom manage rename (name)` | None
+Change the color of kingdom land on web maps (Dynmap) | No | Yes | `/k kingdom manage webcolor [(color)]` | None
+Change diplomatic relations with other kingdoms | Yes | Yes | `/k kingdom manage diplomacy (kingdom) [(relation)]` | Gold Sword
+Respond to requests by other players to join | Yes | Yes | `/k kingdom manage requests [player] accept\|deny` | Glass Bottle
+Promote and demote kingdom officers | No | Yes | `/k kingdom manage member promote\|demote (player)` | Diamond/Leather Horse Armor
+Transfer master to another member/officer | No | Yes | `/k kingdom manage member master (player)` | Elytra
+Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom manage destroy (town)` | TNT
+Change to open (anyone can join) or closed (requires invite) | No | Yes | `/k kingdom manage access open\|closed` | Iron Door
+Change the kingdom's monument template | No | Yes | `/k kingdom manage template [(name)]` | Anvil
+Disband the kingdom and remove all towns | No | Yes | `/k kingdom manage disband` | Creeper Head
 
 When the player is only a member, only the first menu row is visible. When the player is an officer, the first two rows are visible. When the player is the kingdom master, all 3 rows are visible.
 
