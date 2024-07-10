@@ -108,7 +108,7 @@ Clicking on the saddle brings you to the Join page, where you can choose from av
 Players cannot join a town as a resident if it has reached the maximum number of residents, set by `core.town.max_resident_limit` (set to 0 to disable). This resident limit applies to all towns and capitals in the server. When the option is set to 0 in core.yml, there is no limit for how many players can join a town.
 
 ### Abandoned Towns
-When a town has no lord, either because they left or got pruned while offline, it is considered abandoned. Players can use the command `/k town (name) lord` to take over as the new town lord. There are some restrictions on which players can do this:
+When a town has no lord, either because they left or got pruned while offline, it is considered abandoned. Players can use the command `/k town lord (name)` to take over as the new town lord. There are some restrictions on which players can do this:
 * When the town has knights, only the knights may take over as lord.
 * When the town has no knights but has residents, only the residents may take over as lord.
 * When the town has no residents, any kingdom member may take over as lord.
@@ -116,23 +116,23 @@ When a town has no lord, either because they left or got pruned while offline, i
 ## Management
 Towns have the following management features:
 
-| Feature | Knight Access | Lord Access | Command | Menu Icon |
+| Feature | Knight Access | Lord Access | Command | Town Management Menu Icon |
 | --- | --- | --- | --- | --- |
-Invite players to join and become residents | Yes | Yes | `/k town (name) invite (player)`
-Kick residents from the town | Yes | Yes | `/k town (name) kick (player)`
-Rename the town | No | Yes | `/k town (name) rename (name)`
-Respond to requests by other players to join | Yes | Yes | `/k town (name) menu` | Glass Bottle
-Manage Town Plots | Yes | Yes | `/k town (name) menu` | Grass Block
-Add shields | Yes | Yes | `/k town (name) menu` | Shield
-Add armor | Yes | Yes | `/k town (name) menu` | Diamond Chestplate
-Promote and demote town knights | No | Yes | `/k town (name) menu` | Diamond/Leather Horse Armor
-Transfer lord to another resident/knight | No | Yes | `/k town (name) menu` | Elytra
-Destroy the town and remove its land claims | No | Yes | `/k town (name) menu` | TNT
-Add upgrades | No | Yes | `/k town (name) menu` | Golden Apple
-Manage options | No | Yes | `/k town (name) menu` | Paper
-Change specialization | No | Yes | `/k town (name) menu` | Emerald
+Invite players to join and become residents | Yes | Yes | `/k town manage (town) resident invite (player)` | None
+Kick residents from the town | Yes | Yes | `/k town manage (town) resident kick (player)` | None
+Rename the town | No | Yes | `/k town manage (town) rename (name)` | None
+Respond to requests by other players to join | Yes | Yes | `/k town manage (town) requests [(player)] accept\|deny` | Glass Bottle
+Manage Town Plots | Yes | Yes | `/k town manage (town) plots` | Grass Block
+Add shields | Yes | Yes | `/k town manage (town) shield [(name)]` | Shield
+Add armor | Yes | Yes | `/k town manage (town) armor [(name)]` | Diamond Chestplate
+Promote and demote town knights | No | Yes | `/k town manage (town) resident promote\|demote (player)` | Diamond/Leather Horse Armor
+Transfer lord to another resident/knight | No | Yes | `/k town manage (town) resident lord (player)` | Elytra
+Destroy the town and remove its land claims | No | Yes | `/k town manage (town) destroy` | TNT
+Add upgrades | No | Yes | `/k town manage (town) upgrade [(name)]` | Golden Apple
+Manage options | No | Yes | `/k town manage (town) option (name) [true\|false]` | Paper
+Change specialization | No | Yes | `/k town manage (town) specialize [(name)]` | Emerald
 
-Only the town lord and knights can use the Town Management Menu, by specifying a town name in the command `/k town (name)` or `/k town (name) menu`. When the player is a knight, only the first row are visible (knight management icons). When the player is the town lord, both rows are visible (knight and master management icons).
+Only the town lord and knights can use the Town Management Menu, by specifying a town name in the command `/k town manage (name)` or `/k town manage (name) menu`. When the player is a knight, only the first row are visible (knight management icons). When the player is the town lord, both rows are visible (knight and master management icons).
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/bbddae37-6007-46ab-8b8a-29bbe4e9c736)
 
