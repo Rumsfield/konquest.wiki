@@ -181,6 +181,12 @@ Payments are based on:
 * Player's total land of their towns: `core.favor.kingdoms.pay_per_chunk` core.yml config option
 * Player's total population of their towns: `core.favor.kingdoms.pay_per_resident` core.yml config option 
 
+### Payment Requirements
+A player will only receive a kingdom payment if they meet any of these following requirements:
+* They must be the lord of at least 1 town, OR
+* They must be a kingdom officer, OR
+* They must be the kingdom master
+
 ### Payment Equation
 Every kingdom member receives a payment calculated below based on the towns which the player is the lord of, up to a maximum of `core.favor.kingdoms.pay_limit`, every `core.favor.kingdoms.pay_interval_seconds` seconds.
 ```
