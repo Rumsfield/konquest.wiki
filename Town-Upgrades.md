@@ -1,5 +1,9 @@
-# Town Upgrade Table
+> Updated for version 1.6.0
+
+# Town Upgrades
 Every town can be upgraded, assuming the feature is enabled in the core.yml config (`core.towns.enable_upgrades`). All upgrades and their levels are fixed within the Konquest plugin, that is, you cannot create your own upgrades. You can, however, configure each upgrade's cost and population requirement in upgrades.yml. Setting an upgrade's cost to "-1" disables that upgrade level. All costs and populations in the tables below are default config values.
+
+When the core.yml option `core.towns.upgrade_while_attacked` is true, upgrades cannot be purchased while a town is under attack. When a town is captured by an enemy kingdom, its upgrades can remain if option `core.towns.capture_upgrades` is true.
 
 ### Monument Loot
 | Level | Cost | Population | Description |
@@ -38,6 +42,7 @@ Every town can be upgraded, assuming the feature is enabled in the core.yml conf
 | 2 | 250 | 8 | Prevents all fire spread and explosions |
 
 ### Town Watch
+The town watch protection has an optional warmup time from when the last resident quits the server, given by option `core.kingdoms.no_enemy_edit_offline_warmup`.
 | Level | Cost | Population | Description |
 | --- | --- | --- | --- |
 | 1 | 300 | 3 | Prevents enemy raids unless at least 1 resident is online |
