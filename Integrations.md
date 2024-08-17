@@ -5,7 +5,7 @@ The Konquest plugin optionally integrates with other plugins to offer added feat
 
 ## EssentialsX
 [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) provides many useful commands and economy features to the server. Konquest integrates with EssentialsX by controlling where players can set their homes, and where they can teleport using EssentialsX commands. The Konquest core.yml configuration file has the following options:
-* `core.integration.essentialsx` - When true, players can only set homes inside of friendly town and capital territory of their kingdom.
+* `core.integration.essentialsx` - When true, players can only set homes inside of friendly town and capital territory of their kingdom, and barbarians can only set homes inside of their own camps.
 * `core.integration.essentialsx_options.enable_wild_homes` - When true, players can also set homes in the wild.
 * `core.integration.essentialsx_options.enable_teleport_protection` - When true, players cannot use EssentialsX teleport commands to teleport into or out of enemy territory, as well as no teleporting when combat tagged.
 * `core.integration.essentialsx_options.enable_afk_payments` - When true, players will receive kingdom payments while AFK, otherwise they will not get payments when AFK.
