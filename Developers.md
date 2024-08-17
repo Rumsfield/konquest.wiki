@@ -9,7 +9,7 @@ Add these lines to the `dependencies` section of your POM:
     <dependency>
         <groupId>com.github.Rumsfield</groupId>
         <artifactId>konquest</artifactId>
-        <version>v1.4.3</version>
+        <version>v1.6.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly'com.github.Rumsfield:konquest:v1.4.3'
+    compileOnly'com.github.Rumsfield:konquest:v1.6.0'
 }
 ```
 
@@ -40,7 +40,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "com.github.Rumsfield:konquest:v1.4.3"
+    compileOnly "com.github.Rumsfield:konquest:v1.6.0"
 }
 ```
 
