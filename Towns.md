@@ -1,4 +1,4 @@
-> Updated for version 1.5.0
+> Updated for version 1.6.0
 
 This page covers all details about towns in Konquest. On this page...
 1. [Overview](#overview)
@@ -68,9 +68,12 @@ Inside of claimed town land, a few things are protected against any players that
   * No block breaking or placing.
   * No animal mob damage.
   * Cannot use pistons outside of town land to push or pull blocks inside.
+* Cannot ignite TNT, or cause TNT to explode, inside of town claimed land (`core.enable_advanced_tnt_protection`).
 
 ## Settling Towns
-Once a player is a member of a kingdom, they can create new towns with the `/k settle (name)` command. When the option `core.towns.settle_officer_only` is true, only the kingdom master and officers can settle new towns. Players can settle more than one town, but the cost increases for each town they settle (`core.favor.towns.cost_settle_increment`). There are constraints on the location for new towns, like ground flatness and distance from other towns. Towns must always be settled on the highest blocks of the chunk, and never underground or in caves. Towns cannot be created over water or lava, or in the Nether.
+Once a player is a member of a kingdom, they can create new towns with the `/k settle (name)` command. When the option `core.towns.settle_officer_only` is true, only the kingdom master and officers can settle new towns. Players can settle more than one town, but the cost increases for each town they settle (`core.favor.towns.cost_settle_increment`). The cost increase can either be based on the number of towns the player is the lord in, or the number of total towns in the kingdoms (`core.favor.towns.settle_increment_kingdom`).
+
+There are constraints on the location for new towns, like ground flatness and distance from other towns. Towns must always be settled on the highest blocks of the chunk, and never underground or in caves. Towns cannot be created over water or lava, or in the Nether.
 
 There is a configuration option, `core.kingdoms.max_town_limit`, to limit the number of towns that players can settle for their kingdom. This does not affect capturing towns from enemy kingdoms. When this option is 0, there is no limit. Another option, `core.kingdoms.max_town_limit_per_world`, controls whether the limit only applies to towns in the same world, or across all worlds (global). For example, if the global max town limit is 10, then players can only settle new towns while there are less than 10 towns in their kingdom, including the capital. Players could still capture enemy towns so that the total number of towns is greater than 10, but they will still not be able to settle new ones.
 
