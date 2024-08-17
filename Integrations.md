@@ -1,4 +1,4 @@
-> Updated for 1.5.0
+> Updated for 1.6.0
 
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
@@ -8,6 +8,7 @@ The Konquest plugin optionally integrates with other plugins to offer added feat
 * `core.integration.essentialsx` - When true, players can only set homes inside of friendly town and capital territory of their kingdom.
 * `core.integration.essentialsx_options.enable_wild_homes` - When true, players can also set homes in the wild.
 * `core.integration.essentialsx_options.enable_teleport_protection` - When true, players cannot use EssentialsX teleport commands to teleport into or out of enemy territory, as well as no teleporting when combat tagged.
+* `core.integration.essentialsx_options.enable_afk_payments` - When true, players will receive kingdom payments while AFK, otherwise they will not get payments when AFK.
 
 ## WorldGuard
 [WorldGuard](https://dev.bukkit.org/projects/worldguard) allows players to define regions in the game world with different flag settings. **Note that WorldGuard also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit) as a dependency.** Konquest can integrate with WorldGuard (`core.integration.worldguard`) to provide custom flags that can be set to control how players claim land and travel in WorldGuard regions.
