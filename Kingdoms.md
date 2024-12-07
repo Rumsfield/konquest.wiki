@@ -1,4 +1,4 @@
-> Updated for version 1.5.0
+> Updated for version 1.7.0
 
 This page covers all details about kingdoms in Konquest. On this page...
 1. [Overview](#overview)
@@ -123,6 +123,7 @@ Respond to requests by other players to join | Yes | Yes | `/k kingdom manage re
 Promote and demote kingdom officers | No | Yes | `/k kingdom manage member promote\|demote (player)` | Diamond/Leather Horse Armor
 Transfer master to another member/officer | No | Yes | `/k kingdom manage member master (player)` | Elytra
 Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom manage destroy (town)` | TNT
+Change the capital to another town | No | Yes | `/k kingdom manage capital (town)` | Piston
 Change to open (anyone can join) or closed (requires invite) | No | Yes | `/k kingdom manage access open\|closed` | Iron Door
 Change the kingdom's monument template | No | Yes | `/k kingdom manage template [(name)]` | Anvil
 Disband the kingdom and remove all towns | No | Yes | `/k kingdom manage disband` | Creeper Head
@@ -133,6 +134,12 @@ When the player is only a member, only the first menu row is visible. When the p
 
 ### Destroying Towns in the Kingdom
 When the core.yml option `core.towns.allow_destroy_master` is true, the kingdom master can choose to destroy and remove any town in their kingdom, even if they are not a resident of the town. This allows players to remove towns from their kingdom, which is useful when there is a town limit. When a town is destroyed, the monument structure and all land claims are removed. No blocks outside of the monument are modified, so a new town could be settled in its place.
+
+### Capital Swap
+When the core.yml option `core.kingdoms.capital_swap_enable` is true, the kingdom master can move the capital to another town in the kingdom. When the town becomes the new capital, it keeps all of its land, upgrades, residents, and other attributes. The only thing that changes is its name. The old capital also stays the same except it gets the name of the other town. There are several options to control how swapping capitals works:
+* `core.kingdoms.capital_swap_war` - Allows capitals to be swapped while a kingdom is at war.
+* `core.kingdoms.capital_swap_warmup` - The time in seconds to wait before swapping a capital after the command has been entered. If this is zero, then the swap happens instantly. During a warmup, if either capital or town have a monument critical block broken by attacking enemy players, then the swap is cancelled.
+* `core.favor.kingdoms.cost_capital_swap` - The cost in favor to do a capital swap. The player that initiates the swap must pay this cost. If there is a warmup, and the swap is cancelled, the cost is **not** refunded.
 
 ### Monument Template
 When a kingdom is created, it must use an available [monument template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates). The kingdom master can later change the template in the kingdom menu, shown below. Changing the template costs favor. The kingdom capital and all towns have a Monument structure that is copied from the template. Changing the template will update the Monument in the capital and all towns of the kingdom.
