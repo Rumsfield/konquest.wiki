@@ -1,4 +1,4 @@
-> Updated for 1.7.0
+> Updated for version 1.7.0
 
 # Barbarian Players & Gameplay
 Barbarians are the default group of players. Every new player is a barbarian before they join a kingdom. When players use the exile command to leave a kingdom, they again become barbarians. Barbarian players have some unique gameplay elements.
