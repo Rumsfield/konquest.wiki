@@ -1,4 +1,5 @@
-> Updated for version 1.5.0
+> Updated for version 1.7.0
+
 # Konquest Placeholders
 Konquest acts as a Placeholders Expansion with the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. This page lists all available placeholders in Konquest. You must include the PlaceholderAPI plugin JAR in your server's plugins folder to use these placeholders.
 
@@ -85,3 +86,12 @@ Example hologram:
 %konquest_land_(kingdom)% | The number of land chunks in the given (kingdom)
 %konquest_favor_(kingdom)% | The amount of favor owned by all players in the given (kingdom)
 %konquest_score_(kingdom)% | The score of the given (kingdom)
+
+## Ruin Info Placeholders
+
+| Placeholder | Description |
+| --- | --- |
+%konquest_ruin_cooldown_(ruin)% | The time until the given (ruin) is available to capture
+%konquest_ruin_capture_(ruin)% | True/False whether the given (ruin) can be captured
+%konquest_ruin_criticals_(ruin)% | The number of critical hits a given (ruin) has
+%konquest_ruin_spawns_(ruin)% | The number of Ruin Golem spawners a given (ruin) has
