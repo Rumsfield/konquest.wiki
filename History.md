@@ -1,6 +1,32 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 1.7.0
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.7.0)
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.x, 1.21.x
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+* Minecraft Version
+  * Added support for Minecraft versions up to 1.21.4.
+* Bug Fixes
+  * Reduced iron golem search radius for enemy players in towns, which is no longer dependent on the max town size setting.
+  * Fixed town protection logic to only broadcast warmup messages when a town starts its warmup timer, not every time a player leaves the server.
+  * Updated compatibility check for enchantments to exclude those from custom data packs.
+  * Fixed kingdom stat to correctly decrease when players disband a kingdom.
+  * Changed camp bed placement conditions to allow multiple beds to be placed within a camp, where breaking any bed will destroy the camp.
+  * Updated ChestShop integration to display error messages when an invalid ChestShop plugin is loaded.
+* New Features
+  * Added placeholders for Ruins: cooldown time, capture status, number of criticals, and number of spawns.
+  * Added integration support for QuickShop-Hikari, replacing the integration for QuickShop.
+  * Added core options to make barbarian players peaceful, controlling whether they can attack kingdoms, camps, or pvp.
+  * Added ability to swap kingdom capitals with other towns, after an optional warmup and for an optional cost in currency.
+  * Improved DiscordSRV integration
+    * Added auto roles feature for automatically managing and assigning roles for each kingdom in the Discord server.
+    * Updated Konquest events to work better with DiscordSRV Alerts system.
+* Konquest API
+  * Added more events for kingdom actions and improved existing event documentation.
+
 ## 1.6.0
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.6.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.4, 1.20.6, 1.21.1
