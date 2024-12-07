@@ -1,4 +1,4 @@
-> Updated for 1.6.0
+> Updated for 1.7.0
 
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
@@ -22,8 +22,8 @@ The Konquest plugin optionally integrates with other plugins to offer added feat
 `konquest-travel-exit` | Allow or deny all players to teleport **out of** the region using Konquest's [travel command](https://github.com/Rumsfield/konquest/wiki/Commands#k-travel-townkingdomsanctuarycapitalhomewildcamp).
 `konquest-arena` | Allow or deny players to PvP with any other player, regardless of kingdom relationship.
 
-## QuickShop & ChestShop
-[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) and [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) are chest shop plugins which allow players to make customs shops to buy/sell their items for favor. Only the shop owner may access the contents of the associated chest. Konquest can integrate with QuickShop (`core.integration.quickshop`) and ChestShop (`core.integration.chestshop`) to offer the following features:
+## QuickShop-Hikari & ChestShop
+[QuickShop-Hikari](https://www.spigotmc.org/resources/quickshop-hikari-a-powerful-user-friendly-and-reliable-chestshop-plugin-1-18-2-1-21.100125/) and [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) are chest shop plugins which allow players to make customs shops to buy/sell their items for favor. Only the shop owner may access the contents of the associated chest. Konquest can integrate with QuickShop-Hikari (`core.integration.quickshop`) and ChestShop (`core.integration.chestshop`) to offer the following features:
 * Players may only create shops within friendly town land. Shops cannot be created in The Wild.
 * Players can only trade with shops in their own kingdom's land, or other kingdoms with a diplomatic relationship of Trade or Alliance. Players can also trade with shops within Sanctuary land.
 * Upon town capture, all shops within the town land are removed, leaving behind the chests and items to be taken.
@@ -51,14 +51,99 @@ Every town and capital area in a kingdom are displayed on the web map using a de
 To reset the color back to the default name-based color, use "default" instead of a color value: **/k kingdom webcolor default**.
 
 ## DiscordSRV
-[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and vice-versa. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
+[DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) allows the chat in your Minecraft server to go to your Discord server, and back from your Discord server to the Minecraft chat. Follow the detailed instructions on the [DiscordSRV wiki](https://docs.discordsrv.com/Installation/) on how to set it up. Konquest will hook into DiscordSRV when the core.yml option `core.integration.discordsrv` is **true**.
 
 ### Features
 Konquest can support the following features when DiscordSRV is installed on your server:
 * All chat is sent to DiscordSRV's "global" linked channel.
 * Kingdom chat is sent to linked channels that match the name of the kingdom (case-sensitive).
-* Conquered town status messages are sent to the "global" linked channel.
-* Core config options send town raid alerts as direct messages (`core.integration.discordsrv_options.raid_alert_direct`) and as mentions to linked kingdom chat channels (`core.integration.discordsrv_options.raid_alert_channel`).
+* Use [Konquest API events](https://rumsfield.github.io/konquest/com/github/rumsfield/konquest/api/event/package-summary.html) with [DiscordSRV Alerts](https://docs.discordsrv.com/alerts/) for messages when specific actions happen in the game.
+* Send town raid alerts as direct messages (`core.integration.discordsrv_options.raid_alert_direct`) and as mentions to linked kingdom chat channels (`core.integration.discordsrv_options.raid_alert_channel`).
+* Automatically manage and assign Discord roles for every kingdom to linked players (`core.integration.discordsrv_options.auto_roles`).
+
+### DiscordSRV Alerts
+Here are some example triggers for the DiscordSRV `alerts.yml` file. These triggers use the Konquest API events.
+```yaml
+Alerts:
+
+  # Kingdom create
+  - Trigger: KonquestKingdomCreateEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':crown: New Kingdom Created'
+      Description: '${#event.getPlayer().getBukkitPlayer().getName() + " has created the Kingdom of " + #event.getKingdom().getName()}'
+      
+      
+  # Kingdom disband
+  - Trigger: KonquestKingdomDisbandEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':skull: Kingdom Disbanded'
+      Description: '${"The Kingdom of " + #event.getName() + " has been disbanded."}'
+      
+  # Kingdom conquer
+  - Trigger: KonquestKingdomConquerEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':headstone: Kingdom Conquered'
+      Description: '${"The Kingdom of " + #event.getName() + " has been conquered by " + #event.getConqueror().getName()}'
+      
+  # Town settle
+  - Trigger: KonquestTownSettleEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':cityscape: New Town Settled'
+      Description: '${#event.getPlayer().getBukkitPlayer().getName() + " has settled the Town of " + #event.getTown().getName()}'
+      
+  # Town capture
+  - Trigger: KonquestTownCapturePostEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':link: Town Captured'
+      Description: '${"The Town of " + #event.getTown().getName() + " has been captured by " + #event.getTown().getKingdom().getName()}'
+      
+  # Ruin capture
+  - Trigger: KonquestRuinCapturePostEvent
+    Channel: global
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':bomb: Ruin Captured'
+      Description: '${#event.getPlayer().getBukkitPlayer().getName() + " has captured the Ruin " + #event.getRuin().getName()}'
+
+  # Kingdom diplomacy - peace
+  - Trigger: KonquestKingdomDiplomacyEvent
+    Channel: global
+    Conditions:
+      - '#event.isPeace() == true'
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':dove: Kingdoms at Peace'
+      Description: '${"The Kingdoms of " + #event.getKingdom().getName() + " and " + #event.getTargetKingdom().getName() + " are now at peace!"}'
+
+  # Kingdom diplomacy - war
+  - Trigger: KonquestKingdomDiplomacyEvent
+    Channel: global
+    Conditions:
+      - '#event.isWar() == true'
+    Embed:
+      Color: "#440044"
+      Title:
+        Text: ':dagger: Kingdoms at War'
+      Description: '${"The Kingdoms of " + #event.getKingdom().getName() + " and " + #event.getTargetKingdom().getName() + " are now at war!"}'
+
+```
 
 ### Kingdom Chat
 When players change to kingdom chat with the `/k chat` command, their chat messages are only visible to their fellow kingdom members. When DiscordSRV is installed on your server, kingdom chat messages also get sent to a special linked channel in Discord. Each kingdom's link channel is named after the kingdom. For example, the kingdom called "Rome" sends kingdom chat messages to DiscordSRV on the "Rome" channel.
