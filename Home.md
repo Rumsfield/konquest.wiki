@@ -21,9 +21,10 @@ The [latest](https://github.com/Rumsfield/konquest/wiki/History) Konquest versio
 1.17.1 | Yes
 1.18.2 | Yes
 1.19.4 | Yes
+1.20.1 | Yes
 1.20.4 | Yes
 1.20.6 | Yes
-1.21.1 | Yes
+1.21.4 | Yes
 
 **It is highly recommended to use [Paper](https://papermc.io/downloads) servers, which improve chunk load times especially in Minecraft 1.17.**
 
@@ -40,7 +41,7 @@ Any [economy](https://github.com/Rumsfield/konquest/wiki/Economy) plugin which u
 Soft Dependencies - Optional add-ons
 | Plugin | Recommended Version |
 | --- | --- |
-[QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-20-1-ready-multi-currency.62575/) | 5.1.*
+[QuickShop-Hikari](https://www.spigotmc.org/resources/quickshop-hikari-a-powerful-user-friendly-and-reliable-chestshop-plugin-1-18-2-1-21.100125/) | 6.2.*
 [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) | 3.12.*
 [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | 5.4.*
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Latest
