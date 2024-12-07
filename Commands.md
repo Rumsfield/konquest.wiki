@@ -1,4 +1,4 @@
-> Updated for version 1.5.0
+> Updated for version 1.7.0
 
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
@@ -66,6 +66,7 @@ Create, join, or manage a kingdom. Uses:
 * **/k kingdom manage ...** - Manage your kingdom as an officer or master. See details below.
   * **/k kingdom manage disband** - Delete your kingdom (master only).
   * **/k kingdom manage destroy (town)** - Delete a town in your kingdom (master only).
+  * **/k kingdom manage capital (town)** - Change the capital to another town (master only).
   * **/k kingdom manage rename (name)** - Give your kingdom a new name (master only).
   * **/k kingdom manage webcolor [(color)]** - Show the current color used on web maps, or set a new color (master only).
   * **/k kingdom manage template [(name)]** - Show the current monument template, or set a new one (master only).
@@ -179,6 +180,7 @@ Manage any kingdom as an admin. Uses:
 * **/k admin kingdom remove (kingdom)** - Remove the kingdom and all towns that belong to it.
 * **/k admin kingdom exile (player)** - Remove a player from their kingdom and turns them into a barbarian, as if they are new to the server.
 * **/k admin kingdom rename (kingdom) (name)** - Change the name of a kingdom.
+* **/k admin kingdom capital (kingdom) (town)** - Change the capital of a kingdom to another town.
 * **/k admin kingdom access (kingdom) open|closed** - Change a kingdom's join access to open (anyone can join) or closed (joining requires invite).
 * **/k admin kingdom type (kingdom) admin|player** - Change a kingdom's type to admin (no master, managed by admins) or player (players manage the kingdom).
 * **/k admin kingdom template (kingdom) [(monument)]** - Display or change a kingdom's monument template, and update all of the towns to use the new monument.
