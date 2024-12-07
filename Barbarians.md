@@ -1,13 +1,23 @@
+> Updated for 1.7.0
+
 # Barbarian Players & Gameplay
 Barbarians are the default group of players. Every new player is a barbarian before they join a kingdom. When players use the exile command to leave a kingdom, they again become barbarians. Barbarian players have some unique gameplay elements.
 
 ## Appearance and Relationships
-Barbarian players appear as yellow, and are enemies, to every other player, even other barbarians. Barbarians may attack any other player. However, they are limited in some Konquest features:
+Barbarian players appear as yellow by default, and are enemies, to every other player, even other barbarians. Barbarians may attack any other player. However, they are limited in some Konquest features:
 * Cannot gain any [stats](https://github.com/Rumsfield/konquest/wiki/Stats)
 * Cannot apply any [accomplishment prefixes](https://github.com/Rumsfield/konquest/wiki/Accomplishments)
 * Cannot settle towns
 
 Barbarians can optionally attack towns (`core.towns.barbarians_destroy` in [core.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#coreyml)). When a Barbarian attacks a town and destroys the last monument critical block, the town is destroyed and the monument and all land claims are removed.
+
+## Peaceful Options
+Some settings in **core.yml** control how barbarians can attack other players.
+* `core.barbarians.allow_attack_kingdoms` - Allow barbarian players to modify blocks inside town land
+* `core.barbarians.allow_attack_camps` - Allow barbarian players to modify blocks inside other barbarian camps
+* `core.barbarians.allow_pvp` - Allow barbarian players to damage other players
+
+Note that barbarian players will always be treated as enemies to other players, regardless of attack or pvp options.
 
 ## Camps and Clans
 ### Camps
