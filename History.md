@@ -1,6 +1,35 @@
 # Konquest Plugin History
 This is the change log for every public release of Konquest.
 
+## 1.8.0
+* [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.8.0)
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.x, 1.21.4
+* **Supported server(s):** Spigot, Paper, Purpur
+* **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
+* **Change Notes:**
+* GUI Menus
+  * Changed layouts, format and appearances of all menus.
+  * Added Main Menu with links to all other menus, accessed with new command `/k menu`.
+    * Includes dashboard page for controlling toggle settings.
+    * Includes secret page.
+  * Added Travel menu, accessed with `/k travel`.
+  * Reworked Prefix and Score menus.
+  * Added Info menu pages for camps and monument templates.
+* Kingdom Town Purchases
+  * Added the ability to purchase towns from other kingdoms, enabled by core.yml option `core.kingdoms.purchase_towns`.
+  * Added chat commands for making town purchase offers, and responding to offers.
+    * `/k kingdom manage purchase <town> <amount>`
+    * `/k kingdom manage offers [<town>] [<player>] [accept|deny]`
+  * Added pages to the Kingdom Menu for the kingdom master and officers to make purchase offers for other towns, and to respond to offers on their own towns.
+* Languages
+  * Updated, added and removed many messages.
+  * Added Turkish and German language files included by default.
+* API
+  * Added KonquestUpgradeManager method getAllUpgrades for returning a list of all upgrade enums.
+* Bug Fixes
+  * Fixed console errors when fighting monsters in Minecraft versions 1.18 and older.
+
+
 ## 1.7.0
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.7.0)
 * **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.x, 1.21.4
