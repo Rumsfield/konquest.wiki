@@ -1,4 +1,4 @@
-> Updated for version 1.7.0
+> Updated for version 1.8.0
 
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
@@ -52,8 +52,9 @@ Prints all commands, arguments and descriptions into chat. Specify a command nam
 * **/k help (command) [(page)]** - Display detailed help for a specific command.
 
 ### Info
-Display info about different things. Use no argument for info on your own Kingdom. Else provide the category of info and the name of the target. Uses:
-* **/k info [player|kingdom|capital|town|sanctuary|ruin] [(name)]**
+Display info about different things. Use no argument to open the Info Menu. Else provide the category of info and the name of the target. Uses:
+* **/k info [menu]**
+* **/k info [player|kingdom|capital|town|sanctuary|ruin|camp|template] [(name)]**
 
 ### Kingdom
 Create, join, or manage a kingdom. Uses:
@@ -67,6 +68,8 @@ Create, join, or manage a kingdom. Uses:
   * **/k kingdom manage disband** - Delete your kingdom (master only).
   * **/k kingdom manage destroy (town)** - Delete a town in your kingdom (master only).
   * **/k kingdom manage capital (town)** - Change the capital to another town (master only).
+  * **/k kingdom manage purchase (town) (amount)** - Offer to purchase a town from another kingdom. (officer or master)
+  * **/k kingdom manage offers [(town)] [(player)] accept|deny** - Respond to an offer by another kingdom to purchase your towns. (officer or master)
   * **/k kingdom manage rename (name)** - Give your kingdom a new name (master only).
   * **/k kingdom manage webcolor [(color)]** - Show the current color used on web maps, or set a new color (master only).
   * **/k kingdom manage template [(name)]** - Show the current monument template, or set a new one (master only).
@@ -82,6 +85,10 @@ List all occurrences of a given category. Uses:
 ### Map
 Display a map in chat of chunks surrounding the player. Use no arguments to display a map of 9x9 chunks. Use "/k map far" to display a map of 19x19 chunks. Use "/k map auto" to display a 9x9 map every time you enter a new chunk (toggle on/off). Uses:
 * **/k map [far|auto]**
+
+### Menu
+Open the Konquest Main Menu GUI, which has links to all other menus. It also includes a Dashboard page, which is used to control player settings. Uses:
+* **/k menu [dashboard]** - Open the Main Menu, or directly open the Dashboard page.
 
 ### Prefix
 Apply prefix titles to the in-chat player name, unlocked from different stat levels. Opens a GUI menu to select from unlocked prefix titles, or choose to disable your prefix. Uses:
@@ -133,6 +140,7 @@ Manages towns/capitals which the player has access to. Also lets players join an
 
 ### Travel
 Teleport to the given Town, Kingdom Capital, Sanctuary, or your own Kingdom's capital, or to your bed respawn home, or to your Barbarian Camp, or to a random Wild location near the center of the world. Uses:
+* **/k travel** - Open the travel menu.
 * **/k travel town (name)** - Travel to a town's monument.
 * **/k travel kingdom (name)** - Travel to a kingdom's capital monument.
 * **/k travel sanctuary (name)** - Travel to a sanctuary.
