@@ -48,11 +48,11 @@ By default, players belong to no kingdom and are [barbarians](https://github.com
 2. Officer - Member gets promoted by master.
 3. Master - Created the kingdom, or transferred by previous master.
 
-| Player | Settle Towns | Invite/Requests | Kick | Change Diplomacy | Promote/Demote Officers | Transfer Master | Open/Closed | Change Template | Disband |
+| Player | Settle Towns | Invite/Requests | Kick | Change Diplomacy | Purchase Towns | Promote/Demote Officers | Transfer Master | Open/Closed | Change Template | Disband |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-Member  | Yes | No | No | No | No | No | No | No | No |
-Officer | Yes | Yes | Yes | Yes | No | No | No | No | No |
-Master  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+Member  | Yes | No | No | No | No | No | No | No | No | No |
+Officer | Yes | Yes | Yes | Yes | Yes | No | No | No | No | No |
+Master  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 
 ### Creating a Kingdom
 If core.yml setting `core.kingdoms.create_admin_only: false`, players can create their own kingdoms using command `/k kingdom create (template) (name)`. There must be at least 1 valid [monument template](https://github.com/Rumsfield/konquest/wiki/Setup) available to choose from when creating a kingdom. Once the kingdom is created, the player becomes the kingdom master. Creating a new kingdom also creates a new Capital territory (similar to a Town) with land claims and a [Monument](https://github.com/Rumsfield/konquest/wiki/Concepts#konquest-core-concepts).
@@ -119,14 +119,16 @@ Kick members from the kingdom to exile them into Barbarians | Yes | Yes | `/k ki
 Rename the kingdom | No | Yes | `/k kingdom manage rename (name)` | None
 Change the color of kingdom land on web maps (Dynmap) | No | Yes | `/k kingdom manage webcolor [(color)]` | None
 Change diplomatic relations with other kingdoms | Yes | Yes | `/k kingdom manage diplomacy (kingdom) [(relation)]` | Gold Sword
+Make purchase offers to buy towns from other kingdoms | Yes | Yes | `/k kingdom manage purchase (town) (amount)` | Gold Hoe
+Respond to offers to purchase this kingdom's towns | Yes | Yes | `/k kingdom manage offers [(town)] [(player)] accept|deny` | Gold Ingot
 Respond to requests by other players to join | Yes | Yes | `/k kingdom manage requests [player] accept\|deny` | Glass Bottle
-Promote and demote kingdom officers | No | Yes | `/k kingdom manage member promote\|demote (player)` | Diamond/Leather Horse Armor
-Transfer master to another member/officer | No | Yes | `/k kingdom manage member master (player)` | Elytra
-Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom manage destroy (town)` | TNT
+Promote and demote kingdom officers | No | Yes | `/k kingdom manage member promote\|demote (player)` | Iron Horse Armor / Leather Chestplate
+Transfer master to another member/officer | No | Yes | `/k kingdom manage member master (player)` | Iron Helmet
+Destroy towns in the kingdom and remove their land claims | No | Yes | `/k kingdom manage destroy (town)` | Flint and Steel
 Change the capital to another town | No | Yes | `/k kingdom manage capital (town)` | Piston
 Change to open (anyone can join) or closed (requires invite) | No | Yes | `/k kingdom manage access open\|closed` | Iron Door
-Change the kingdom's monument template | No | Yes | `/k kingdom manage template [(name)]` | Anvil
-Disband the kingdom and remove all towns | No | Yes | `/k kingdom manage disband` | Creeper Head
+Change the kingdom's monument template | No | Yes | `/k kingdom manage template [(name)]` | Crafting Table
+Disband the kingdom and remove all towns | No | Yes | `/k kingdom manage disband` | Bone
 
 When the player is only a member, only the first menu row is visible. When the player is an officer, the first two rows are visible. When the player is the kingdom master, all 3 rows are visible.
 
@@ -134,6 +136,9 @@ When the player is only a member, only the first menu row is visible. When the p
 
 ### Destroying Towns in the Kingdom
 When the core.yml option `core.towns.allow_destroy_master` is true, the kingdom master can choose to destroy and remove any town in their kingdom, even if they are not a resident of the town. This allows players to remove towns from their kingdom, which is useful when there is a town limit. When a town is destroyed, the monument structure and all land claims are removed. No blocks outside of the monument are modified, so a new town could be settled in its place.
+
+### Purchasing Towns from Other Kingdoms
+When the core.yml option `core.kingdoms.purchase_towns` is true, the kingdom master and officers can make offers to purchase towns from any other kingdom. The player that makes the offer must pay the amount from their own Favor account. If the offer is accepted by the other kingdom's master or officers, then the town transfers ownership to the new kingdom. The player that made the offer becomes the new town lord. The offer amount of Favor is paid to the kingdom master of the town's original kingdom. If the original kingdom was an Admin Kingdom, then the Favor is paid to the kingdom officer that accepted the offer.
 
 ### Capital Swap
 When the core.yml option `core.kingdoms.capital_swap_enable` is true, the kingdom master can move the capital to another town in the kingdom. When the town becomes the new capital, it keeps all of its land, upgrades, residents, and other attributes. The only thing that changes is its name. The old capital also stays the same except it gets the name of the other town. There are several options to control how swapping capitals works:
@@ -163,7 +168,7 @@ Alliance | No | No | Yes | Yes | Yes* | Yes*
 Kingdom officers and the master can change diplomacy relationships in the kingdom menu, with command `/k kingdom`, and click on the Golden Sword for Relationships. Then, choose the kingdom to change diplomacy. The kingdom's current status is displayed on the helmet on the left. The 4 relationship options are in the center:
 * War - TNT
 * Peace - Quartz Pillar
-* Trade - Gold Block
+* Trade - Emerald Block
 * Alliance - Diamond Block
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/86b7b1e5-a552-4d6b-bf2b-e7929b700336)
