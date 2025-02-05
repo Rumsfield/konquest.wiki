@@ -1,4 +1,4 @@
-> Updated for version 1.7.0
+> Updated for version 1.8.0
 
 # core.yml Configuration
 
@@ -428,6 +428,9 @@ core:
     
     # Allow players to build in the wild (true/false)
     wild_build: true
+
+    # Allow kingdom masters and officers to make offers to purchase towns from other kingdoms (true/false)
+    purchase_towns: true
     
   # //// CORE.TOWNS \\\\
   towns:
