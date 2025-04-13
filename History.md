@@ -3,7 +3,7 @@ This is the change log for every public release of Konquest.
 
 ## 1.9.0
 * [**Release JAR**](https://github.com/Rumsfield/konquest/releases/tag/v1.9.0)
-* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.x, 1.21.x
+* **Supported Minecraft version(s):** 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20 - 1.20.6, 1.21 - 1.21.5
 * **Supported server(s):** Spigot, Paper, Purpur
 * **Dependencies:** ProtocolLib, Vault, *Economy Provider Plugin*
 * **Change Notes:**
