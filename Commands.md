@@ -1,4 +1,4 @@
-> Updated for version 1.8.0
+> Updated for version 1.9.0
 
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
@@ -199,6 +199,7 @@ Manage any kingdom as an admin. Uses:
 ### Admin Monument
 Manage monument templates inside of Sanctuary territories. Uses:
 * **/k admin monument create (name) (cost)** - Begins the process to create a new monument template using the given name and cost.
+* **/k admin monument loot (monument) (loot)** - Sets the [loot table](https://github.com/Rumsfield/konquest/wiki/Loot-Table), from loot.yml, used for all loot chests inside of this monument template.
 * **/k admin monument reset (monument) (cost)** - Resets the given monument template without removing it, allowing you to re-define the cost and region corners.
 * **/k admin monument rename (monument) (name)** - Changes the name of a monument template.
 * **/k admin monument remove|show|status (monument)** - Delete a monument template, or show the outline in colored particles of a monument template, or display detailed status in shat about a monument template.
@@ -210,6 +211,7 @@ Reloads plugin configuration files and updates the plugin with their current set
 ### Admin Ruin
 Manage Ruin territories in any world. Create, remove, rename or reset Ruins by name, or set the Critical and Spawn block locations within a specific Ruin. Resetting a Ruin will re-generate all critical blocks, re-spawn all Ruin Golems, and makes it ready to be captured. Uses:
 * **/k admin ruin create (name)** - Create a new ruin territory.
+* **/k admin ruin loot (ruin) (loot)** - Sets the [loot table](https://github.com/Rumsfield/konquest/wiki/Loot-Table), from loot.yml, used for all loot chests inside of this ruin territory.
 * **/k admin ruin rename (ruin) (name)** - Change the name of a ruin.
 * **/k admin ruin reset|remove|criticals|spawns (ruin)** - Manage a ruin.
 
