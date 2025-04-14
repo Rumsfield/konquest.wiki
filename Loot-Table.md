@@ -1,4 +1,19 @@
-# Monument Loot Table
+> Updated for 1.9.0
+
+# Konquest Loot Tables
+
+Chest loot in town monuments and ruins is randomly chosen from lists of items in the [`loot.yml`](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) config file. You can modify these lists to customize the items that spawn in loot chests. There are 3 categories of items: regular items, potion bottles, and enchanted books.
+
+These are the different lists of loot tables in the loot.yml file.
+| Loot Table | Used For | Description |
+| --- | --- | --- |
+| `loot` | Monuments | The default loot for town monuments.
+| `loot_special` | Monuments | Loot for each villager profession chosen by town trade specializations.
+| `loot_custom` | Monuments | Loot used for custom settings in monument templates. Use the command `/k admin monument loot (monument) (name)` to set the custom loot table used for specific monument templates, which are applied to all kingdom towns using the template.
+| `ruins` | Ruins | The default loot for ruins.
+| `ruins_custom` | Ruins | Loot used for custom settings in ruins. Use the command `/k admin ruin loot (ruin) (name)` to set the custom loot table used for specific ruins.
+
+## Town Monument Loot
 This table shows the default item drops for monument loot chests. Konquest will periodically (`core.monuments.loot_refresh`) place a number (`core.monuments.loot_count`) of items from this table into each monument loot chest. The loot table is configurable, and defined in the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) configuration file. The probability of an entry being picked is equal to its weight divided by the sum of all entry's weights, times 100. For example, Gold Ingot with weight of 4 has a 100*(4/150) = 2.67%.
 
 
