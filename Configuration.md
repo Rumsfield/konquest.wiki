@@ -1,4 +1,4 @@
-> Updated for version 1.5.0
+> Updated for version 1.9.0
 
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
@@ -130,7 +130,8 @@ See the [Core](https://github.com/Rumsfield/konquest/wiki/Core) wiki page for de
 # Instructions: There are 3 categories of loot: items, potions and enchanted_books. Modify, add or remove entries
 #    from each category. You may remove all entries from a category. The format is:
 # 
-#   loot/ruins:
+#   loot:
+#     name: <display name>          # The name that players see for this loot table
 #     items:
 #       <MATERIAL>:                 # Must be from this list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 #         amount: <integer>         # The number of items in the stack
@@ -151,6 +152,19 @@ See the [Core](https://github.com/Rumsfield/konquest/wiki/Core) wiki page for de
 # is (4/150) * 100 = 2.67%. Entries with larger weights are more likely to be chosen as loot.
 #
 # The total weight for the loot section's items/potions/enchanted_books is independent from the ruins section's total weight.
+#
+# Here are the loot table sections. Each section defines items, potions, and enchanted_books.
+#   loot:             The default town monument loot.
+#   loot_special:
+#     <Profession>:   Town monument loot for every villager profession.
+#     ...
+#   loot_custom:
+#     <Custom Name>:  Town monument loot for your own custom named sections.
+#     ...
+#   ruins:            The default ruin loot.
+#   ruins_custom:
+#     <Custom Name>:  Ruin loot for your own custom named sections.
+#     ...
 #
 # /!\ DO NOT MODIFY VERSION /!\
 ```
