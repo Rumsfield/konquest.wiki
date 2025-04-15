@@ -11,6 +11,7 @@
     * [:triangular_flag_on_post: Plots](https://github.com/Rumsfield/konquest/wiki/Plots)
   * [:100: Stats](https://github.com/Rumsfield/konquest/wiki/Stats)
   * [:trophy: Accomplishments](https://github.com/Rumsfield/konquest/wiki/Accomplishments)
+  * [:video_game: Scores](https://github.com/Rumsfield/konquest/wiki/Scores)
 * [:electric_plug: Integrations](https://github.com/Rumsfield/konquest/wiki/Integrations)
 * [:money_with_wings: Monetization](https://github.com/Rumsfield/konquest/wiki/Monetization)
 * [:book: History](https://github.com/Rumsfield/konquest/wiki/History)
