@@ -25,7 +25,7 @@ Here is a summary of town features:
 * Set a trade specialization to make some villager professions give discounted trades.
 
 ## Town Features
-The main purpose of towns is to claim chunks of land in the world, which protect access to chests and containers, among other things. Players claim more land for the nearest town with the command `/k claim`. If `core.towns.allow_unclaim: true`, the town lord can unclaim chunks of land from a town with command `/k unclaim`.
+The main purpose of towns is to claim chunks of land in the world, which protect access to chests and containers, among other things. Players claim more land for the nearest town with the command `/k claim`. If `core.towns.allow_unclaim: true`, the town lord can unclaim chunks of land from a town with command `/k unclaim`. If `core.towns.allow_claim_residents_only: true`, only town residents can claim land for their towns.
 
 ### The Monument
 Every kingdom uses a [monument template](https://github.com/Rumsfield/konquest/wiki/Monument-Templates), which is a structure that gets copied into every new town to become the Town Monument. The chunk that contains the Monument has special features:
@@ -67,7 +67,7 @@ Inside of claimed town land, a few things are protected against any players that
 * Completely protected when either all kingdom members are offline, or the town has [Town Watch](https://github.com/Rumsfield/konquest/wiki/Town-Upgrades#town-watch) upgrade and enough town residents are offline:
   * No block breaking or placing.
   * No animal mob damage.
-  * Cannot use pistons outside of town land to push or pull blocks inside.
+  * Cannot use pistons inside of town land (`core.kingdoms.protect_pistons_use`).
 * Cannot ignite TNT, or cause TNT to explode, inside of town claimed land (`core.enable_advanced_tnt_protection`).
 
 ## Settling Towns
