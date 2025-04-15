@@ -13,9 +13,60 @@ These are the different lists of loot tables in the loot.yml file.
 | `ruins` | Ruins | The default loot for ruins.
 | `ruins_custom` | Ruins | Loot used for custom settings in ruins. Use the command `/k admin ruin loot (ruin) (name)` to set the custom loot table used for specific ruins.
 
-## Town Monument Loot
-This table shows the default item drops for monument loot chests. Konquest will periodically (`core.monuments.loot_refresh`) place a number (`core.monuments.loot_count`) of items from this table into each monument loot chest. The loot table is configurable, and defined in the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) configuration file. The probability of an entry being picked is equal to its weight divided by the sum of all entry's weights, times 100. For example, Gold Ingot with weight of 4 has a 100*(4/150) = 2.67%.
+### Monument Loot
+There are 3 ways to customize the loot tables in town monuments.
+* The default `loot` table applies to all monument templates.
+* A different loot table for each [Villager Profession](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Villager.Profession.html) under the `loot_special` section can be used to give towns with a [trade specialization](https://github.com/Rumsfield/konquest/wiki/Towns#trade-specialization) unique loot that matches the specialized villager profession.
+* Any number of custom loot tables under the `loot_custom` section can be applied to any monument template using the command `/k admin monument loot (monument) (table name)`. This can allow you to define different monument templates that each provide different types of loot which kingdoms can choose from for their towns.
+  * The included examples of custom monument loot tables are `CUSTOM_MILITARY` and `CUSTOM_BUILDER`.
 
+### Ruin Loot
+There are 2 ways to customize the loot tables in ruins.
+* The default `ruins` table applies to all ruin territories.
+* Any number of custom loot tables under the `ruins_custom` section can be applied to any ruin using the command `/k admin ruin loot (ruin) (table name)`. This can allow you to define different ruins that each provide different types of loot to players that capture them.
+  * The included examples of custom ruin loot tables are `CUSTOM_TEMPLE` and `CUSTOM_MINESHAFT`.
+
+## Loot Table Format
+A loot table has the following structure:
+```yaml
+<Loot Table>:
+  name: The display name that players see for this loot table
+  items: (Optional) The set of items that can be chosen from this loot table
+  potions: (Optional) The set of potion bottles that can be chosen from this loot table
+  enchanted_books: (Optional) The set of enchanted books that can be chosen from this loot table
+```
+
+### Items
+The entries under the `items` section must use a [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name, and uses the following structure:
+```yaml
+<Material>:
+  amount: The number of items in the stack
+  weight: The relative probability weight, set to 0 to disable the item from being chosen
+```
+
+### Potions
+The entries under the `potions` section must use a [PotionType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) name, and uses the following structure:
+```yaml
+<PotionType>:
+  upgraded: True/False, is this potion level 2?
+  extended: True/False, does this potion have a longer duration?
+  weight: The relative probability weight, set to 0 to disable the potion from being chosen
+```
+Not all potions can be upgraded or extended. If you specify a potion that cannot be made, there will be an error in console and the basic version of the potion will be used.
+
+### Enchanted Books
+The entries under the `enchanted_books` section must use an [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) name, and uses the following structure:
+```yaml
+<Enchantment>:
+  level: The enchantment level, 0 to randomly choose any level
+  weight: The relative probability weight, set to 0 to disable the enchantment from being chosen
+```
+
+## Loot Weight
+Loot is chosen from a table using the weight value. The higher the weight, the more likely it will be chosen. The probability that a loot entry will be chosen is equal to its weight divided by the sum of all weights of the loot in that table, times 100. For example, if there are 10 items and they all have a weight of 2, then the probability is the same for all items, as 100*(2/20) = 10%.
+
+## Town Monument Loot
+This table shows the default item drops for monument loot chests. Konquest will periodically (`core.monuments.loot_refresh`) place a number (`core.monuments.loot_count`) of items from this table into each monument loot chest. The loot table is configurable, and defined in the [loot.yml](https://github.com/Rumsfield/konquest/wiki/Configuration#lootyml) configuration file.
 
 | Item | Amount | Weight |
 | --- | --- | --- |
@@ -71,8 +122,3 @@ This table shows the default item drops for monument loot chests. Konquest will 
 | Sweeping Edge | 1 | 2 |
 | Thorns | 1 | 2 |
 
-## Specifying Potions
-In the loot.yml file, you can put any potion into the loot table. The name of the potion must match the [PotionType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) name for the API version of your server. For example, to put a Fire Resistance potion into the loot table, use the name `FIRE_RESISTANCE`.
-
-## Specifying Enchanted Books
-In the loot.yml file, you can put enchanted books into the loot table. The name of the enchantment must match the [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) name for the API version of your server. For example, in a Minecraft 1.21 server, you would specify `AQUA_AFFINITY` for an enchanted book with Aqua Affinity. However in a 1.19.4 server, you would specify `WATER_WORKER`. Although, you can use newer enchantment names from the latest API, and Konquest will attempt to match the names to the appropriate version.
