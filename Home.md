@@ -45,6 +45,7 @@ Soft Dependencies - Optional add-ons
 [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/) | 3.12.*
 [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | 5.4.*
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Latest
+[squaremap](https://modrinth.com/plugin/squaremap) | 1.3.*
 [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) | 3.4.*
 [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) | 2.6.*
 [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | 1.27.*
