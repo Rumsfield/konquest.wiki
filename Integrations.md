@@ -1,4 +1,4 @@
-> Updated for 1.7.0
+> Updated for 1.9.0
 
 # Konquest Integrations
 The Konquest plugin optionally integrates with other plugins to offer added features.
@@ -36,12 +36,23 @@ You can set permission groups in LuckPerms to have their own prefix and suffix. 
 * Set a dark red prefix with standard codes: &4Admin
 * Set a custom hex color, ff00ff: #ff00ffMod
 
-## Dynmap & BlueMap
-[Dynmap](https://www.spigotmc.org/resources/dynmap.274/) and [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) are like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. Konquest will automatically draw all territory areas on the Dynmap and/ore BlueMap web map in a browser, when enabled in the core.yml configuration file.
+## Squaremap, Dynmap & BlueMap
+[Squaremap](https://modrinth.com/plugin/squaremap), [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) and [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/) are like the Google Earth of Minecraft. It's a plugin that renders the Minecraft world as a map in your web browser. Konquest will automatically draw all territory areas on the maps in a browser, when enabled in the core.yml configuration file.
 * `core.integration.map_options.enable_kingdoms` - Render kingdom capitals and towns on the web-based map view.
 * `core.integration.map_options.enable_camps` - Render barbarian camps on the web-based map view.
 * `core.integration.map_options.enable_sanctuaries` - Render sanctuaries on the web-based map view.
 * `core.integration.map_options.enable_ruins` - Render ruins on the web-based map view.
+* `core.integration.map_options.show_banners` - Display banner images from the `plugins/Konquest/banners/` folder on territory labels.
+
+### Banner Images
+You can put custom PNG image files in the `plugins/Konquest/banners/` folder and have them displayed on the web map in territory labels (`core.integration.map_options.show_banners`). The following image file names can be used:
+* `default.png` - The default image used for all territories, when a specific territory type or kingdom image is missing.
+* `camp.png` - The banner image used for all barbarian camps.
+* `ruin.png` - The banner image used for all ruins.
+* `sanctuary.png` - The banner image used for all sanctuaries.
+* `<kingdom name>.png` - The banner image used for a specific kingdom with a matching name.
+
+Refer to the [banner instructions](https://github.com/Rumsfield/konquest/blob/main/core/src/main/resources/banners/banner-instructions-readme.txt) for more details.
 
 ### Custom Map Colors
 Every town and capital area in a kingdom are displayed on the web map using a default random color. More technically, the color is derived from the letters of the kingdom's name. Players can use commands to override the colors used for kingdoms on the web map. The color can be a named preset (e.g. red, blue, purple, etc.), or it can be a hex value (e.g. #00ffb5).
