@@ -1,4 +1,4 @@
-> Updated for version 1.6.0
+> Updated for version 1.9.0
 
 This page covers all details about towns in Konquest. On this page...
 1. [Overview](#overview)
