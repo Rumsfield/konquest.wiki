@@ -8,6 +8,81 @@ This is the core.yml configuration file for Konquest, which contains almost all 
 * [EXPERIMENTAL] means a setting is new and has had limited testing, use with caution.
 
 ```YAML
+# (*) Language file selection, must match a file name in the /lang folder (e.g. english for lang/english.yml)
+language: english
+
+# //// CORE Configuration \\\\
+core:
+
+  # (*) Enable debug messages for verbose console messages (true/false)
+  debug: false
+  
+  # [LEGACY] (*) Primary world name for kingdoms and towns created before v0.3.0 (string)
+  world_name: world
+  
+  # (*) World names where kingdoms and towns cannot exist (string list, use [] to disable)
+  world_blacklist:
+  - world_nether
+  - world_the_end
+  
+  # (*) Reverse world_blacklist into a whitelist, where listed world names become the only worlds where kingdoms and towns can exist (true/false)
+  world_blacklist_reverse: false
+  
+  # [EXPERIMENTAL] (*) World names that ignore most Konquest features (string list, use [] to disable)
+  world_ignorelist: []
+
+  # [EXPERIMENTAL] (*) Track which players ignite TNT to protect specific territories against those TNT explosions (true/false)
+  enable_advanced_tnt_protection: true
+  
+  # (*) Save interval in minutes, 0 to disable (integer >= 0)
+  save_interval: 60
+  
+  # URL which will appear in the "/k" community link icon (string)
+  community_link: www.google.com
+  
+  # (*) Enable the usage of accomplishment prefixes applied to player names (true/false)
+  accomplishment_prefix: true
+  
+  # Enable the "/k quest" command and built-in quest rewards (true/false)
+  directive_quests: true
+  
+  # Reset player hearts to 20 if base value is greater than 20 on player join (true/false)
+  reset_legacy_health: false
+  
+  # Minimum time in seconds between placeholder requests, use lower values for faster update rates but more lag (0 to disable, integer >= 0)
+  placeholder_request_limit: 60
+  
+  # (*) Enable player nametag formatting. This may override other plugin nametag formatting (true/false)
+  player_nametag_format: true
+
+  # (*) Display the relationship of a player (friendly, enemy, etc) as a suffix of their nametag. Requires player_nametag_format to be true (true/false)
+  player_nametag_suffix_relation: true
+
+  # The number of automatic data backups to keep before deleting the oldest ones (0 to disable creating any backups, integer >= 0)
+  backup_data_amount: 10
+  
+  # //// CORE.CHAT \\\\
+  chat:
+  
+    # Text tag for all Konquest plugin messages. Use '' to disable. Use & for color codes, or hex #000000. ('string')
+    tag: '&7[&6Konquest&7]&f '
+    
+    # Chat message format that appears before the divider. Use built-in tags or PAPI placeholders. Use & for color codes, or hex #000000. ('string')
+    # Built-In Konquest Message Tags:
+    # %PREFIX%    Permissions group meta prefix
+    # %SUFFIX%    Permissions group meta suffix
+    # %KINGDOM%   Kingdom name
+    # %RANK%      Kingdom rank (master, officer, member)
+    # %TITLE%     Accomplishment title
+    # %NAME%      Player's name
+    # %C1%        Primary relationship color
+    # %C2%        Secondary relationship color
+    # %CW%        Kingdom webcolor
+    message: '%PREFIX% %C1%%KINGDOM% %RANK% &7| %C2%%TITLE% %C1%%NAME% %SUFFIX% '
+
+    # Text that divides the chat message format from the player's text. Use '' to disable. Use & for color codes, or hex #000000. ('string')
+    divider: '&8»&r '
+
     # (*) Should the TITLE tag always be shown (true), or can players disable their own title (false) (true/false)
     always_show_title: false
     
