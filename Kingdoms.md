@@ -49,9 +49,9 @@ By default, players belong to no kingdom and are [barbarians](https://github.com
 3. Master - Created the kingdom, or transferred by previous master.
 
 | Player | Settle Towns | Invite/Requests | Kick | Change Diplomacy | Purchase Towns | Promote/Demote Officers | Transfer Master | Open/Closed | Change Template | Disband |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-Member  | Yes | No | No | No | No | No | No | No | No | No |
-Officer | Yes | Yes | Yes | Yes | Yes | No | No | No | No | No |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+Member  | Yes | No  | No  | No  | No  | No  | No  | No  | No  | No |
+Officer | Yes | Yes | Yes | Yes | Yes | No  | No  | No  | No  | No |
 Master  | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 
 ### Creating a Kingdom
