@@ -1,4 +1,4 @@
-> Updated for version 1.7.0
+> Updated in version 1.10.0
 
 # Konquest Placeholders
 Konquest acts as a Placeholders Expansion with the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. This page lists all available placeholders in Konquest. You must include the PlaceholderAPI plugin JAR in your server's plugins folder to use these placeholders.
@@ -28,6 +28,8 @@ Example hologram:
 %konquest_claimed% | True if the player's current location is claimed, else false
 %konquest_combat% | True if player is combat tagged, else false
 %konquest_combat_tag% | The combat tag text from core.yml, core.combat.placeholder_tag
+%konquest_events% | List of active global events
+%konquest_event_effects% | List of active global event effects
 %konquest_exile% | Player's exile kingdom name
 %konquest_kingdom% | Player's kingdom name
 %konquest_land% | Player's current location territory name
