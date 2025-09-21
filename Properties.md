@@ -1,4 +1,4 @@
-> Updated for version 1.2.0
+> Updated in version 1.10.0
 # Konquest Property Flags
 Some territories and all kingdoms have their own properties that control gameplay mechanics. All property flags are managed using the command **/k admin flag**. See the command usage on the [commands page](Commands#k-admin-flag-name-flag-value).
 
@@ -44,6 +44,7 @@ CLAIM	|		Allow players to claim land. | Capital, Town
 UNCLAIM	|		Allow players to unclaim land. | Capital, Town
 UPGRADE	|		Allow players to upgrade this town. | Capital, Town
 PLOTS	|		Allow players to set town plots. | Capital, Town
+SPECIALIZE |		Allow players to change trade specialization. | Capital, Town
 
 ### Property Flags only for kingdoms
 | Flag Name | Description | Applies To |
