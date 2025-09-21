@@ -1,4 +1,4 @@
-> Updated for version 1.9.0
+> Updated in version 1.10.0
 
 This page covers all details about towns in Konquest. On this page...
 1. [Overview](#overview)
@@ -165,12 +165,15 @@ Every town has a set of options that each town lord can modify. Each option is e
 | --- | --- | --- | --- |
 Allied Building | Allied players can build | False | Brick Stairs
 Open | All kingdom members can build and use chests | False | Dark Oak Door
+Kingdom Residents | New kingdom members join as a resident | False in Towns, True in Capitals | Leather Helmet
 Plot | Residents can only build and use chests in plots | False | Diamond Shovel
 Friendly Redstone | Kingdom members can use redstone switches and doors | True | Lever
 Enemy Redstone | Enemies can use redstone switches and doors | False | Redstone Dust
 Iron Golem Offense | Iron Golems will attack all enemies who enter | False | Iron Sword
 
 ![image](https://github.com/Rumsfield/konquest-doc/assets/13357300/90dac4e0-50d7-4a3f-8961-6b319d0f2e5e)
+
+Town options can be overridden by the `town-options.yml` config file. If an option is specified in the file, either in the global section or a section for the specific town or capital, then that option cannot be changed in-game by players or admins.
 
 ### Trade Specialization
 _Emerald Icon, Lord_
@@ -195,6 +198,7 @@ Use the commands `/k admin flag town (name)` and `/k admin flag capital (name)` 
 * UNCLAIM
 * UPGRADE
 * PLOTS
+* SPECIALIZE
 * TRAVEL
 * PVP
 * PVE
