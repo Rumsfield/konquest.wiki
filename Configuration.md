@@ -1,4 +1,4 @@
-> Updated for version 1.9.0
+> Updated in version 1.10.0
 
 # Konquest Configuration and Data Files
 The Konquest plugin creates several files within the "plugins/Konquest" folder. Some are used for plugin configuration settings, and others are used to store data like Kingdom land or player stats. The files include:
@@ -14,6 +14,7 @@ The Konquest plugin creates several files within the "plugins/Konquest" folder. 
 * **prefix.yml** - Custom prefix list.
 * **properties.yml** - Default property flag values for new territories and kingdoms.
 * **shields.yml** - Supplemental plugin configuration settings for town shields and armors.
+* **town-options.yml** - Supplemental plugin configuration settings for town option overrides.
 * **upgrades.yml** - Supplemental plugin configuration settings for town upgrades.
 
 **Do not** modify files in the data folder. When the server is running, you can modify most settings and then use the **/k admin reload** command to have the changes take effect. Some config settings require a server restart. For details on the settings within the configuration YML files, refer to the comment header in each file. Copies of those comments are included below for convenience.
@@ -240,5 +241,42 @@ See the [Core](https://github.com/Rumsfield/konquest/wiki/Core) wiki page for de
 # For example, for a command that gives the player 5 gold ingots when they kill a Ruin golem:
 # ruin_golem_kill: 'give %PLAYER% gold_ingot 5'
 #
+# /!\ DO NOT MODIFY VERSION /!\
+```
+
+## town-options.yml
+```
+# Town Option Overrides
+# 
+# All towns and kingdom capitals have a set of options which affect how each town works.
+# By default, the town lords can modify these options in-game.
+# Use this config file to force any town options to a fixed value, and prevent
+# players from modifying the options in-game.
+#
+# The town options are
+#   OPEN                All kingdom members can build and use chests
+#   KINGDOM_RESIDENTS   New kingdom members join as a resident
+#   ALLIED_BUILDING     Allied players can build
+#   PLOTS_ONLY          Residents can only build and use chests in plots
+#   FRIENDLY_REDSTONE   Kingdom members can use redstone switches and doors
+#   ENEMY_REDSTONE      Enemies can use redstone switches and doors
+#   GOLEM_OFFENSE       Iron Golems will attack all enemies who enter
+#
+# Set options in the "global" section, or make a section for a specific town or kingdom capital.
+# Use the kingdom's name for its capital, or a town's name to override options (case sensitive).
+# Use the "global" section to override options for all towns and capitals in the server.
+#
+# Example settings
+# town-options:
+#   global:
+#     ENEMY_REDSTONE: true
+#   RomeKingdom:
+#     OPEN: true
+#   BigTown:
+#     PLOTS_ONLY: true
+#     GOLEM_OFFENSE: false
+#
+# Remember to use the "/k admin reload" command after modifying this file if the server is running.
+# 
 # /!\ DO NOT MODIFY VERSION /!\
 ```
