@@ -1,4 +1,4 @@
-> Updated for version 1.9.0
+> Updated in version 1.10.0
 
 # core.yml Configuration
 
@@ -36,7 +36,10 @@ core:
   
   # (*) Save interval in minutes, 0 to disable (integer >= 0)
   save_interval: 60
-  
+
+  # (*) Event refresh interval in seconds, 0 to disable all global events (integer >= 0)
+  event_interval: 30
+
   # URL which will appear in the "/k" community link icon (string)
   community_link: www.google.com
   
@@ -847,5 +850,44 @@ core:
     - k travel
     - k settle
     - k claim
+
+  # //// CORE.SCORE \\\\
+  score:
+
+    # //// CORE.SCORE.KINGDOM \\\\
+    kingdom:
+
+      # The amount of score points per town used for kingdom score (Any integer)
+      towns: 105
+
+      # The amount of score points per claimed land chunk used for kingdom score (Any integer)
+      land: 12
+
+      # The amount of score points per Favor held by all members used for kingdom score (Any integer)
+      favor: 1
+
+      # The amount of score points per member player used for kingdom score (Any integer)
+      population: 50
+
+    # //// CORE.SCORE.PLAYER \\\\
+    player:
+
+      # The amount of score points per town lordship used for player score (Any integer)
+      town_lords: 20
+
+      # The amount of score points per town knight used for player score (Any integer)
+      town_knights: 10
+
+      # The amount of score points per town resident used for player score (Any integer)
+      town_residents: 5
+
+      # The amount of score points per claimed land chunk of town lords used for player score (Any integer)
+      land_lords: 4
+
+      # The amount of score points per claimed land chunk of town knights used for player score (Any integer)
+      land_knights: 2
+
+      # The amount of score points per claimed land chunk of town residents used for player score (Any integer)
+      land_residents: 1
 
 ```
