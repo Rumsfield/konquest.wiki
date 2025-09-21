@@ -12,6 +12,7 @@
   * [:100: Stats](https://github.com/Rumsfield/konquest/wiki/Stats)
   * [:trophy: Accomplishments](https://github.com/Rumsfield/konquest/wiki/Accomplishments)
   * [:video_game: Scores](https://github.com/Rumsfield/konquest/wiki/Scores)
+  * [:date: Global Events](https://github.com/Rumsfield/konquest/wiki/Global-Events)
 * [:electric_plug: Integrations](https://github.com/Rumsfield/konquest/wiki/Integrations)
 * [:money_with_wings: Monetization](https://github.com/Rumsfield/konquest/wiki/Monetization)
 * [:book: History](https://github.com/Rumsfield/konquest/wiki/History)
