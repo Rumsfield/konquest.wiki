@@ -1,4 +1,4 @@
-> Updated for version 1.9.0
+> Updated in version 1.10.0
 
 # Konquest Commands
 Below are all commands and their usage for Konquest. Every command begins with "/k". Arguments enclosed in “[ ]” are optional; “( )” are user-provided, and no surrounding characters are literal. The bar character “|” means “OR”. Arguments are separated by spaces.
@@ -37,6 +37,13 @@ Switch between global and Kingdom-only chat. While in Kingdom-only chat mode, yo
 ### Claim
 Claim a chunk for the adjacent Town. Use no arguments to claim only the chunk in which the player’s standing. Use "/k claim radius (value)" to claim a region of chunks centered around the player. Use "/k claim auto" to claim chunks as you move through the wild. Uses:
 * **/k claim [radius|auto] [(value)]**
+
+### Event
+Display information about Global Events, both currently active and upcoming events. Open a GUI menu to display info, or use the test commands. View lists of global effects used during events, and detailed information about specific events.
+* **/k event [menu]**
+* **/k event effects**
+* **/k event list [<page>]**
+* **/k event info [<name>]**
 
 ### Favor
 Display your current amount of Favor. The server economy's currency is referred to as Favor by Konquest. Also displays the various costs of Konquest commands. Uses:
@@ -168,6 +175,14 @@ Force the given town to be captured by the given kingdom, just like if a player 
 ### Admin Claim
 Claim a chunk for the adjacent Town or Capital. Ignores Favor checks. Use no arguments to claim only the chunk in which the player’s standing. Use "/k admin claim radius (value)" to claim a region of chunks centered around the player. Use "/k admin claim auto" to claim chunks as you move through the wild. Use "/k admin claim undo" to remove the claimed land for the previous claim command, up to 10 times. Uses:
 * **/k admin claim [radius|auto|undo] [(value)]**
+
+### Admin Event
+Manage Global Events - create new events, set properties of existing events, control when events start and their schedules. Set which global effects are active during each event.
+* **/k admin event create|remove <name>** - Create or remove an event.
+* **/k admin event start <name> [now]|[<year> <month> <day> [<hour>] [minute]]** - Set the start of an event to now, or a specific date and time.
+* **/k admin event duration|repetition <name> days|hours|minutes <time>** - Set the duration or repetition interval of an event in the specified time units.
+* **/k admin event effect <name> add|remove <effect>** - Add or remove an effect from an event.
+* **/k admin event enable <name> true|false** - Enable or disable an event, which will pause the event and all of its effects.
 
 ### Admin Flag
 Manage property flags of various territories or kingdoms. See the [property flags page](https://github.com/Rumsfield/konquest/wiki/Properties) for details. Uses:
