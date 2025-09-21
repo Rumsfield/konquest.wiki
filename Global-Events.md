@@ -46,10 +46,40 @@ These are all effects that can be included with an event. Some effects are group
 * Multiple different events can include effects from the same group, but if those events are active at the same time, then the effect with the higher priority will become active, and the other effects with lower priority will not.
   * Example: Event A has effect NO_SHIELDS, and Event B has effect FREE_SHIELDS. When both A and B are active, only the NO_SHIELDS effect will be active because it has the higher priority in its group with FREE_SHIELDS.
 
+## How to Create and Manage Events
+1. Create a new event with command `/k admin event create <name>`. This new event will have no start date, and no effects. Use more commands to add details to the event.
+    ```
+    /k admin event create MyEvent
+    ```
+2. Set a duration for the event, for example, 4 hours.
+    ```
+    /k admin event duration MyEvent hours 4
+    ```
+3. Set a repetition for the event, for example, 7 days (1 week). Use 0 to set no repetition (single occurrence event).
+    ```
+    /k admin event repetition MyEvent days 7
+    ```
+4. Add effects to the event.
+    ```
+    /k admin event effect MyEvent add FREE_TRAVEL
+    /k admin event effect MyEvent add FAVOR_2
+    /k admin event effect MyEvent add EXP_BOOST_3
+    ```
+5. Lastly, set the start date for the event. You can start it right now, or at a specific date using Year, Month, Day, Hour (0 - 23), Minute (0 - 59). You can skip the hour and minute to make the event start at midnight on the specified day.
+    ```
+    /k admin event start MyEvent now
+    /k admin event start MyEvent 2025 12 25 12 00
+    ```
+
+### Other management commands
+* Remove an event to delete with `/k admin event remove <name>`.
+* Pause an event to temporarily disable its effects with `/k admin event enable <name> false`. Resume the event with `/k admin event enable <name> true`.
+* View the details about an event with `/k event info <name>`.
+
 ## View Event Details
 There are several ways to see the details about global events.
 
-### Chat Command
+### Chat Commands
 Use commands in-game to display information about events.
 * `/k event effects` - List all effects and see which ones are currently active.
 * `/k event list` - List all global events and when they start.
