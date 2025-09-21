@@ -1,4 +1,4 @@
-> Updated for version 1.5.0
+> Updated in version 1.10.0
 # Konquest Permissions
 The plugin includes permission nodes which can be used with any permissions plugin, however there are special integrations with the LuckPerms permissions plugin. All permissions are granted to OPs by default. Normal players must be given the specific nodes you want them to have.
 
@@ -53,6 +53,10 @@ konquest.join.\<kingdom\> | Allows players to join \<kingdom\>, when core.yml op
 konquest.discount.\<X\> | Applies a X% discount to all Favor withdraws, 0 < X < 100 | None
 konquest.prefix.\<label\> | Grants access to a custom prefix, as defined by labels in prefix.yml | None
 konquest.chatcolor | Allows players to use color format codes in chat messages | None
+konquest.raid.entry | Enables raid alerts upon entering enemy territory | Default
+konquest.raid.first | Enables raid alerts on first critical block break in town monuments | Default
+konquest.raid.half | Enables raid alerts on half of total critical block break in town monuments | Default
+konquest.raid.last | Enables raid alerts on second to last critical block break in town monuments | Default
 
 ## Command Permissions
 | Node | Description | Default Access
@@ -60,6 +64,7 @@ konquest.chatcolor | Allows players to use color format codes in chat messages |
 konquest.command.border | Toggle particle borders of territories and plots | Default
 konquest.command.chat | Switch between global and Kingdom-only chat | Default
 konquest.command.claim | Claim land for an adjacent town | Default
+konquest.command.event | Display details about global events | Default
 konquest.command.favor | Display your favor and costs | Default
 konquest.command.fly | Fly in friendly territory | OP
 konquest.command.help | Display help in chat | Default
@@ -91,6 +96,7 @@ konquest.admin.bypass| Toggle admin bypass mode | OP
 konquest.admin.camp| Manage player Barbarian camps | OP
 konquest.admin.capture| Force a town to be captured by another Kingdom | OP
 konquest.admin.claim| Claim land chunks | OP
+konquest.admin.event| Manage global events and their effects | OP
 konquest.admin.flag| Set kingdom flags | OP
 konquest.admin.help| Display the admin help message | OP
 konquest.admin.kingdom| Manage player and server Kingdoms | OP
